@@ -124,21 +124,35 @@ export function getDiscoverySession(slice: StoreSlice, count: number): Vocabular
     return da - db || levelIndex(a.cefrLevel) - levelIndex(b.cefrLevel);
   });
 
-  const result: VocabularyWord[] = [...inFlight];
-  const used = new Set(result.map((w) => w.id));
-  for (const w of fresh) {
-    if (result.length >= count) break;
-    if (!used.has(w.id)) {
-      result.push(w);
-      used.add(w.id);
-    }
+  // Backfill: once the focus has moved past a level, that level's still-unseen
+  // words would otherwise starve until the higher level runs dry (e.g. new B2
+  // words added after a learner already banked most of B2). Reserve a share of
+  // the fresh slots for them so foundations keep flowing alongside the focus.
+  const primary = fresh.length ? levelIndex(fresh[0].cefrLevel) : 0;
+  const below = fresh.filter((w) => levelIndex(w.cefrLevel) < primary);
+  const atFocus = fresh.filter((w) => levelIndex(w.cefrLevel) >= primary);
+  const slots = Math.max(0, count - inFlight.length);
+  const belowQuota = Math.min(below.length, Math.round(slots * BACKFILL_SHARE));
+  const picks = [
+    ...below.slice(0, belowQuota),
+    ...atFocus.slice(0, slots - belowQuota),
+  ];
+  // If the focus level ran short, top up from the remaining lower-level words.
+  for (const w of below.slice(belowQuota)) {
+    if (picks.length >= slots) break;
+    picks.push(w);
   }
-  return result.slice(0, count);
+
+  return [...inFlight, ...shuffle(picks)].slice(0, count);
 }
 
 /** Coverage of the below-target levels at which discovery fully centers on the
  *  target level. Half the sub-target vocabulary banked → focus reaches target. */
 const RAMP_FULL_AT = 0.5;
+
+/** Share of a discovery session's fresh slots reserved for unseen words from
+ *  levels below the focus level (when any remain). */
+const BACKFILL_SHARE = 2 / 3;
 
 /**
  * A fractional CEFR index that discovery centers new words on. Starts at the

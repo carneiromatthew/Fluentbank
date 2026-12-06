@@ -5333,6 +5333,3022 @@
     }
   },
   {
+    "id": "b2-130",
+    "languageCode": "es",
+    "word": "aclarar",
+    "definition": "to clarify, to clear up",
+    "exampleSentence": "Quiero aclarar un par de cosas antes de empezar.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "explicar",
+      "precisar"
+    ],
+    "usage": {
+      "note": "To clear up a doubt or misunderstanding; also literal 'to rinse' (hair, clothes) and 'aclararse' = to get one's head around something.",
+      "examples": [
+        "No me aclaro con este formulario."
+      ],
+      "collocations": [
+        "aclarar una duda",
+        "aclarar un malentendido"
+      ]
+    }
+  },
+  {
+    "id": "b2-131",
+    "languageCode": "es",
+    "word": "acostumbrarse",
+    "definition": "to get used to",
+    "exampleSentence": "Me costó acostumbrarse al horario español.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "habituarse",
+      "adaptarse"
+    ],
+    "usage": {
+      "grammar": "reflexive, + a",
+      "note": "'acostumbrarse a + noun/inf.' = to get used to; 'estar acostumbrado a' = to be used to. habituarse is more formal.",
+      "examples": [
+        "Ya me he acostumbrado a cenar tarde."
+      ],
+      "collocations": [
+        "acostumbrarse a algo",
+        "estar acostumbrado a"
+      ]
+    }
+  },
+  {
+    "id": "b2-132",
+    "languageCode": "es",
+    "word": "agradecer",
+    "definition": "to thank, to be grateful for",
+    "exampleSentence": "Quiero agradecer vuestra ayuda durante la mudanza.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "dar las gracias"
+    ],
+    "usage": {
+      "grammar": "irregular: agradezco",
+      "note": "Takes the THING as direct object: 'te agradezco la ayuda' (not 'por'). Very common in emails: 'Le agradecería que...' = I'd be grateful if...",
+      "examples": [
+        "Te agradezco mucho el detalle."
+      ],
+      "collocations": [
+        "agradecer la ayuda",
+        "le agradecería que"
+      ]
+    }
+  },
+  {
+    "id": "b2-133",
+    "languageCode": "es",
+    "word": "aguantar",
+    "definition": "to put up with, to stand, to bear",
+    "exampleSentence": "No puedo aguantar más este ruido.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "soportar",
+      "tolerar"
+    ],
+    "usage": {
+      "note": "Colloquial and very frequent: to stand/put up with (a person, heat, pain); also to hold (a weight, one's breath). soportar is slightly more formal.",
+      "examples": [
+        "Aguanta, que ya casi llegamos."
+      ],
+      "collocations": [
+        "no aguantar más",
+        "aguantar la respiración",
+        "aguantar el calor"
+      ]
+    }
+  },
+  {
+    "id": "b2-134",
+    "languageCode": "es",
+    "word": "apoyar",
+    "definition": "to support, to back; to lean",
+    "exampleSentence": "Sus padres siempre la han querido apoyar en todo.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "respaldar",
+      "ayudar"
+    ],
+    "usage": {
+      "note": "To support (a person, idea, cause) or physically lean/rest something ('apoyar la cabeza'). Noun: apoyo.",
+      "examples": [
+        "Apoyó la bicicleta contra la pared."
+      ],
+      "collocations": [
+        "apoyar una propuesta",
+        "apoyar a alguien"
+      ]
+    }
+  },
+  {
+    "id": "b2-135",
+    "languageCode": "es",
+    "word": "arriesgarse",
+    "definition": "to take a risk, to dare",
+    "exampleSentence": "A veces hay que arriesgarse para crecer.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "atreverse",
+      "aventurarse"
+    ],
+    "usage": {
+      "grammar": "reflexive, + a",
+      "note": "'arriesgarse a + inf.' = to risk doing; non-reflexive arriesgar = to put something at risk ('arriesgar la vida').",
+      "examples": [
+        "Se arriesgó a perderlo todo."
+      ],
+      "collocations": [
+        "arriesgarse a",
+        "no querer arriesgarse"
+      ]
+    }
+  },
+  {
+    "id": "b2-136",
+    "languageCode": "es",
+    "word": "aplazar",
+    "definition": "to postpone, to put off",
+    "exampleSentence": "Tuvieron que aplazar la reunión hasta el lunes.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "posponer",
+      "retrasar"
+    ],
+    "usage": {
+      "note": "To postpone to a later date (a meeting, exam, payment); posponer is a near-synonym. In Spain 'aplazar un pago' = defer a payment.",
+      "examples": [
+        "Aplazaron el partido por la lluvia."
+      ],
+      "collocations": [
+        "aplazar una reunión",
+        "aplazar un pago"
+      ]
+    }
+  },
+  {
+    "id": "b2-137",
+    "languageCode": "es",
+    "word": "atreverse",
+    "definition": "to dare",
+    "exampleSentence": "Nunca llegó a atreverse a decirle la verdad.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "osar",
+      "arriesgarse"
+    ],
+    "usage": {
+      "grammar": "reflexive, + a",
+      "note": "'atreverse a + inf.' = to dare to do; '¡no te atrevas!' = don't you dare. Adjective: atrevido (daring, cheeky).",
+      "examples": [
+        "¿Te atreves a saltar?"
+      ],
+      "collocations": [
+        "atreverse a hacer algo",
+        "no atreverse"
+      ]
+    }
+  },
+  {
+    "id": "b2-138",
+    "languageCode": "es",
+    "word": "estropearse",
+    "definition": "to break down, to go wrong, to spoil",
+    "exampleSentence": "El coche suele estropearse en invierno.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "averiarse",
+      "romperse"
+    ],
+    "usage": {
+      "grammar": "reflexive",
+      "note": "Machines break down, food goes off, plans get ruined. Transitive estropear = to ruin ('estropear la sorpresa').",
+      "examples": [
+        "Se nos estropeó la lavadora."
+      ],
+      "collocations": [
+        "estropearse el coche",
+        "estropear un plan"
+      ]
+    }
+  },
+  {
+    "id": "b2-139",
+    "languageCode": "es",
+    "word": "cumplir",
+    "definition": "to fulfil, to carry out; to turn (an age)",
+    "exampleSentence": "Siempre intenta cumplir sus promesas.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "realizar",
+      "acatar"
+    ],
+    "usage": {
+      "note": "To keep/fulfil (a promise, a rule, a deadline) and to turn an age ('cumplir 30 años'). 'cumplir con' = to meet (obligations).",
+      "examples": [
+        "Mañana cumplo cuarenta años."
+      ],
+      "collocations": [
+        "cumplir años",
+        "cumplir una promesa",
+        "cumplir con los requisitos"
+      ]
+    }
+  },
+  {
+    "id": "b2-140",
+    "languageCode": "es",
+    "word": "darse cuenta",
+    "definition": "to realize, to notice",
+    "exampleSentence": "Tardó una semana en darse cuenta del error.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "percatarse",
+      "notar"
+    ],
+    "usage": {
+      "grammar": "reflexive, + de",
+      "note": "THE everyday verb for 'to realize': 'darse cuenta de que...'. NOT realizar (= to carry out). percatarse is the formal equivalent.",
+      "examples": [
+        "Me di cuenta de que había perdido las llaves."
+      ],
+      "collocations": [
+        "darse cuenta de algo",
+        "sin darse cuenta"
+      ]
+    }
+  },
+  {
+    "id": "b2-141",
+    "languageCode": "es",
+    "word": "desconfiar",
+    "definition": "to distrust, to be suspicious of",
+    "exampleSentence": "Es normal desconfiar de ofertas tan baratas.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "sospechar",
+      "recelar"
+    ],
+    "usage": {
+      "grammar": "+ de; accent: desconfío",
+      "note": "'desconfiar de' = to distrust; opposite of confiar en. Adjective: desconfiado (wary).",
+      "examples": [
+        "Desconfío de la gente que no mira a los ojos."
+      ],
+      "collocations": [
+        "desconfiar de alguien"
+      ]
+    }
+  },
+  {
+    "id": "b2-142",
+    "languageCode": "es",
+    "word": "despedir",
+    "definition": "to dismiss, to fire; to see off",
+    "exampleSentence": "La empresa va a despedir a cincuenta trabajadores.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "echar",
+      "cesar"
+    ],
+    "usage": {
+      "grammar": "e→i: despido",
+      "note": "Two senses: to fire someone, and to see someone off. 'despedirse (de)' = to say goodbye. Noun: despido (dismissal).",
+      "examples": [
+        "Fuimos al aeropuerto a despedirla."
+      ],
+      "collocations": [
+        "despedir a un empleado",
+        "despedirse de alguien"
+      ]
+    }
+  },
+  {
+    "id": "b2-143",
+    "languageCode": "es",
+    "word": "encargarse",
+    "definition": "to take charge of, to see to",
+    "exampleSentence": "Marta va a encargarse de las reservas del hotel.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "ocuparse",
+      "hacerse cargo"
+    ],
+    "usage": {
+      "grammar": "reflexive, + de",
+      "note": "'encargarse de algo' = to be responsible for / see to it. encargar (non-reflexive) = to order or commission something.",
+      "examples": [
+        "Me encargo yo de la cena."
+      ],
+      "collocations": [
+        "encargarse de algo",
+        "encargar un pedido"
+      ]
+    }
+  },
+  {
+    "id": "b2-144",
+    "languageCode": "es",
+    "word": "enterarse",
+    "definition": "to find out, to hear about",
+    "exampleSentence": "Fue la última en enterarse de la noticia.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "saber",
+      "averiguar"
+    ],
+    "usage": {
+      "grammar": "reflexive, + de",
+      "note": "To find out / get to know (news, gossip); 'no me entero' (colloq.) = I don't get it. averiguar = to find out by investigating.",
+      "examples": [
+        "Me enteré por la radio."
+      ],
+      "collocations": [
+        "enterarse de algo",
+        "no enterarse de nada"
+      ]
+    }
+  },
+  {
+    "id": "b2-145",
+    "languageCode": "es",
+    "word": "equivocarse",
+    "definition": "to be wrong, to make a mistake",
+    "exampleSentence": "Todo el mundo puede equivocarse alguna vez.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "errar",
+      "confundirse"
+    ],
+    "usage": {
+      "grammar": "reflexive",
+      "note": "To be mistaken / get it wrong; 'equivocarse de + noun' = to get the wrong X ('me equivoqué de tren').",
+      "examples": [
+        "Perdona, me he equivocado de número."
+      ],
+      "collocations": [
+        "equivocarse de",
+        "si no me equivoco"
+      ]
+    }
+  },
+  {
+    "id": "b2-146",
+    "languageCode": "es",
+    "word": "fijarse",
+    "definition": "to notice, to pay attention",
+    "exampleSentence": "Hay que fijarse bien en los detalles.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "observar",
+      "notar"
+    ],
+    "usage": {
+      "grammar": "reflexive, + en",
+      "note": "'fijarse en' = to notice/look closely at; '¡fíjate!' = just imagine / look at that. fijar (non-reflexive) = to fix/set (a date).",
+      "examples": [
+        "¿Te fijaste en su cara?"
+      ],
+      "collocations": [
+        "fijarse en algo",
+        "fíjate que"
+      ]
+    }
+  },
+  {
+    "id": "b2-147",
+    "languageCode": "es",
+    "word": "involucrarse",
+    "definition": "to get involved",
+    "exampleSentence": "Decidió involucrarse en la asociación de vecinos.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "implicarse",
+      "participar"
+    ],
+    "usage": {
+      "grammar": "reflexive, + en",
+      "note": "To get (actively) involved in a cause or project; implicarse is near-identical. involucrar a alguien = to drag someone into something.",
+      "examples": [
+        "No quiero involucrarte en esto."
+      ],
+      "collocations": [
+        "involucrarse en un proyecto"
+      ]
+    }
+  },
+  {
+    "id": "b2-148",
+    "languageCode": "es",
+    "word": "justificar",
+    "definition": "to justify",
+    "exampleSentence": "No hay nada que pueda justificar ese comportamiento.",
+    "cefrLevel": "B2",
+    "category": "Academic",
+    "synonyms": [
+      "argumentar",
+      "explicar"
+    ],
+    "usage": {
+      "note": "To justify or give grounds for; at work 'justificar una ausencia' = provide proof for an absence. Noun: justificante (written proof/receipt).",
+      "examples": [
+        "Justificó su decisión con datos."
+      ],
+      "collocations": [
+        "justificar una ausencia",
+        "justificar una decisión"
+      ]
+    }
+  },
+  {
+    "id": "b2-149",
+    "languageCode": "es",
+    "word": "lamentar",
+    "definition": "to regret, to be sorry about",
+    "exampleSentence": "Vas a lamentar no haber reservado antes.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "sentir",
+      "arrepentirse"
+    ],
+    "usage": {
+      "note": "Formal 'to be sorry/regret': 'lamento informarle que...'. In speech 'lo siento' is far more common. lamentarse = to complain/moan.",
+      "examples": [
+        "Lamentamos las molestias."
+      ],
+      "collocations": [
+        "lamentar las molestias",
+        "lamentar una pérdida"
+      ]
+    }
+  },
+  {
+    "id": "b2-150",
+    "languageCode": "es",
+    "word": "malgastar",
+    "definition": "to waste, to squander",
+    "exampleSentence": "No quiero malgastar el dinero en caprichos.",
+    "cefrLevel": "B2",
+    "category": "Finance",
+    "synonyms": [
+      "derrochar",
+      "desperdiciar"
+    ],
+    "usage": {
+      "note": "To waste (money, time, energy) on something not worth it; derrochar = to splash out; desperdiciar = to let go to waste (food, opportunity).",
+      "examples": [
+        "Malgastó toda la tarde en el móvil."
+      ],
+      "collocations": [
+        "malgastar el tiempo",
+        "malgastar dinero"
+      ]
+    }
+  },
+  {
+    "id": "b2-151",
+    "languageCode": "es",
+    "word": "negociar",
+    "definition": "to negotiate",
+    "exampleSentence": "Intentaremos negociar un precio más bajo.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "pactar",
+      "tratar"
+    ],
+    "usage": {
+      "note": "To negotiate (a price, salary, deal); also 'to trade/deal in'. Noun: negociación; a 'negocio' is a business.",
+      "examples": [
+        "Negociaron durante horas."
+      ],
+      "collocations": [
+        "negociar un acuerdo",
+        "negociar el sueldo"
+      ]
+    }
+  },
+  {
+    "id": "b2-152",
+    "languageCode": "es",
+    "word": "ocuparse",
+    "definition": "to deal with, to look after",
+    "exampleSentence": "Alguien tiene que ocuparse de los niños.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "encargarse",
+      "atender"
+    ],
+    "usage": {
+      "grammar": "reflexive, + de",
+      "note": "'ocuparse de' = to deal with / look after; close to encargarse de. ocupar = to occupy/take up (space, time).",
+      "examples": [
+        "Ya me ocupo yo del papeleo."
+      ],
+      "collocations": [
+        "ocuparse de algo",
+        "ocuparse de alguien"
+      ]
+    }
+  },
+  {
+    "id": "b2-153",
+    "languageCode": "es",
+    "word": "opinar",
+    "definition": "to think, to have an opinion",
+    "exampleSentence": "Me gustaría opinar sobre este tema.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "pensar",
+      "considerar"
+    ],
+    "usage": {
+      "note": "'¿Qué opinas de...?' = what do you think of...?; 'opinar que' + indicative. Slightly more deliberate than pensar.",
+      "examples": [
+        "Opino que deberíamos esperar."
+      ],
+      "collocations": [
+        "opinar sobre algo",
+        "¿qué opinas?"
+      ]
+    }
+  },
+  {
+    "id": "b2-154",
+    "languageCode": "es",
+    "word": "posponer",
+    "definition": "to postpone",
+    "exampleSentence": "Prefiero posponer la decisión una semana.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "aplazar",
+      "retrasar"
+    ],
+    "usage": {
+      "grammar": "irregular like poner: pospuse",
+      "note": "To postpone; interchangeable with aplazar, slightly more formal. Conjugates exactly like poner.",
+      "examples": [
+        "Pospusieron el viaje por la huelga."
+      ],
+      "collocations": [
+        "posponer una cita",
+        "posponer una decisión"
+      ]
+    }
+  },
+  {
+    "id": "b2-155",
+    "languageCode": "es",
+    "word": "predecir",
+    "definition": "to predict, to forecast",
+    "exampleSentence": "Es imposible predecir el resultado.",
+    "cefrLevel": "B2",
+    "category": "Science",
+    "synonyms": [
+      "pronosticar",
+      "prever"
+    ],
+    "usage": {
+      "grammar": "irregular like decir: predigo",
+      "note": "To predict; prever = to foresee and plan for; pronosticar is used for weather/forecasts.",
+      "examples": [
+        "Nadie predijo la crisis."
+      ],
+      "collocations": [
+        "predecir el futuro",
+        "difícil de predecir"
+      ]
+    }
+  },
+  {
+    "id": "b2-156",
+    "languageCode": "es",
+    "word": "quejarse",
+    "definition": "to complain",
+    "exampleSentence": "Siempre encuentra un motivo para quejarse.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "protestar",
+      "lamentarse"
+    ],
+    "usage": {
+      "grammar": "reflexive, + de",
+      "note": "'quejarse de algo' = to complain about it (informally). For an official complaint use reclamar / poner una reclamación. Noun: queja.",
+      "examples": [
+        "Se quejó del ruido a los vecinos."
+      ],
+      "collocations": [
+        "quejarse de algo",
+        "quejarse por todo"
+      ]
+    }
+  },
+  {
+    "id": "b2-157",
+    "languageCode": "es",
+    "word": "recurrir",
+    "definition": "to resort to, to turn to; to appeal",
+    "exampleSentence": "Tuvo que recurrir a un préstamo para pagar la matrícula.",
+    "cefrLevel": "B2",
+    "category": "Law",
+    "synonyms": [
+      "acudir",
+      "apelar"
+    ],
+    "usage": {
+      "grammar": "+ a",
+      "note": "'recurrir a' = to resort to / turn to (help, a loan, violence); legally 'recurrir una sentencia' = to appeal a ruling.",
+      "examples": [
+        "Recurrieron la multa."
+      ],
+      "collocations": [
+        "recurrir a alguien",
+        "recurrir una multa"
+      ]
+    }
+  },
+  {
+    "id": "b2-158",
+    "languageCode": "es",
+    "word": "reclamar",
+    "definition": "to claim, to demand; to complain formally",
+    "exampleSentence": "Puedes reclamar el dinero si el vuelo se retrasa.",
+    "cefrLevel": "B2",
+    "category": "Law",
+    "synonyms": [
+      "exigir",
+      "pedir"
+    ],
+    "usage": {
+      "note": "To demand/claim what you're owed (a refund, rights) or lodge a formal complaint. Noun: reclamación ('hoja de reclamaciones').",
+      "examples": [
+        "Reclamaron una subida salarial."
+      ],
+      "collocations": [
+        "reclamar un reembolso",
+        "poner una reclamación"
+      ]
+    }
+  },
+  {
+    "id": "b2-159",
+    "languageCode": "es",
+    "word": "reconocer",
+    "definition": "to recognize; to admit",
+    "exampleSentence": "Hay que reconocer que tenía razón.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "admitir",
+      "identificar"
+    ],
+    "usage": {
+      "grammar": "irregular: reconozco",
+      "note": "To recognize (a face) and — very commonly — to admit ('reconozco que me equivoqué'). Also to acknowledge (merit).",
+      "examples": [
+        "No te reconocí con barba."
+      ],
+      "collocations": [
+        "reconocer un error",
+        "reconocer el mérito"
+      ]
+    }
+  },
+  {
+    "id": "b2-160",
+    "languageCode": "es",
+    "word": "rechazar",
+    "definition": "to reject, to turn down",
+    "exampleSentence": "Decidió rechazar la oferta de trabajo.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "denegar",
+      "descartar"
+    ],
+    "usage": {
+      "note": "To reject/turn down (an offer, proposal, invitation, payment). Noun: rechazo. denegar = to deny officially (a visa, a request).",
+      "examples": [
+        "El banco rechazó la tarjeta."
+      ],
+      "collocations": [
+        "rechazar una oferta",
+        "rechazar una propuesta"
+      ]
+    }
+  },
+  {
+    "id": "b2-161",
+    "languageCode": "es",
+    "word": "relacionarse",
+    "definition": "to socialize, to interact; to be related",
+    "exampleSentence": "Le cuesta relacionarse con gente nueva.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "tratar",
+      "socializar"
+    ],
+    "usage": {
+      "grammar": "reflexive, + con",
+      "note": "To mix/interact with people; also 'to be linked to' ('se relaciona con el estrés'). relacionar = to connect two things.",
+      "examples": [
+        "El insomnio se relaciona con la ansiedad."
+      ],
+      "collocations": [
+        "relacionarse con los demás"
+      ]
+    }
+  },
+  {
+    "id": "b2-162",
+    "languageCode": "es",
+    "word": "renunciar",
+    "definition": "to give up, to resign, to waive",
+    "exampleSentence": "Prefirió renunciar a su puesto antes que mentir.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "dimitir",
+      "abandonar"
+    ],
+    "usage": {
+      "grammar": "+ a",
+      "note": "'renunciar a' = to give up / renounce (a job, a right, a plan). dimitir = to resign specifically from a post (politics).",
+      "examples": [
+        "Renunció a la herencia."
+      ],
+      "collocations": [
+        "renunciar a un puesto",
+        "renunciar a un derecho"
+      ]
+    }
+  },
+  {
+    "id": "b2-163",
+    "languageCode": "es",
+    "word": "resolver",
+    "definition": "to solve, to resolve",
+    "exampleSentence": "Necesitamos resolver este problema cuanto antes.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "solucionar",
+      "arreglar"
+    ],
+    "usage": {
+      "grammar": "o→ue; participle: resuelto",
+      "note": "To solve/resolve (problems, doubts, conflicts); solucionar is near-identical. Participle is irregular: resuelto.",
+      "examples": [
+        "Ya está todo resuelto."
+      ],
+      "collocations": [
+        "resolver un problema",
+        "resolver una duda"
+      ]
+    }
+  },
+  {
+    "id": "b2-164",
+    "languageCode": "es",
+    "word": "sospechar",
+    "definition": "to suspect",
+    "exampleSentence": "Empezó a sospechar que algo no iba bien.",
+    "cefrLevel": "B2",
+    "category": "Law",
+    "synonyms": [
+      "desconfiar",
+      "intuir"
+    ],
+    "usage": {
+      "note": "'sospechar que' = to suspect that; 'sospechar de alguien' = to suspect someone. Noun: sospecha; person: sospechoso.",
+      "examples": [
+        "La policía sospecha del vecino."
+      ],
+      "collocations": [
+        "sospechar de alguien",
+        "sospechar algo"
+      ]
+    }
+  },
+  {
+    "id": "b2-165",
+    "languageCode": "es",
+    "word": "tener en cuenta",
+    "definition": "to take into account, to bear in mind",
+    "exampleSentence": "Hay que tener en cuenta el coste del transporte.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "considerar"
+    ],
+    "usage": {
+      "note": "To bear in mind / take into account; 'teniendo en cuenta que...' = considering that... Extremely common in speech and writing.",
+      "examples": [
+        "Ten en cuenta que cierran a las ocho."
+      ],
+      "collocations": [
+        "tener en cuenta que",
+        "teniendo en cuenta"
+      ]
+    }
+  },
+  {
+    "id": "b2-166",
+    "languageCode": "es",
+    "word": "tratarse de",
+    "definition": "to be about, to be a matter of",
+    "exampleSentence": "En este caso parece tratarse de un simple error.",
+    "cefrLevel": "B2",
+    "category": "Academic",
+    "synonyms": [
+      "ser cuestión de"
+    ],
+    "usage": {
+      "grammar": "impersonal: se trata de",
+      "note": "Impersonal: 'se trata de...' = it's about / it's a question of. Never has a personal subject — not 'el libro se trata de' (use 'el libro trata de').",
+      "examples": [
+        "No se trata de dinero, se trata de respeto."
+      ],
+      "collocations": [
+        "se trata de",
+        "si se trata de"
+      ]
+    }
+  },
+  {
+    "id": "b2-167",
+    "languageCode": "es",
+    "word": "valer la pena",
+    "definition": "to be worth it",
+    "exampleSentence": "Este esfuerzo va a valer la pena.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "merecer la pena",
+      "compensar"
+    ],
+    "usage": {
+      "note": "To be worth it: 'vale la pena + inf.' = it's worth doing. In Spain 'merece la pena' is equally common.",
+      "examples": [
+        "No vale la pena discutir."
+      ],
+      "collocations": [
+        "vale la pena",
+        "no vale la pena"
+      ]
+    }
+  },
+  {
+    "id": "b2-168",
+    "languageCode": "es",
+    "word": "animar",
+    "definition": "to encourage, to cheer up",
+    "exampleSentence": "Sus amigos intentaron animar al equipo antes del partido.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "alentar",
+      "motivar"
+    ],
+    "usage": {
+      "note": "To cheer up or encourage ('animar a alguien a + inf.'); 'animarse' = to cheer up / decide to join in ('¿te animas?').",
+      "examples": [
+        "¿Te animas a venir esta noche?"
+      ],
+      "collocations": [
+        "animar a alguien a",
+        "¡anímate!"
+      ]
+    }
+  },
+  {
+    "id": "b2-169",
+    "languageCode": "es",
+    "word": "comprometerse",
+    "definition": "to commit oneself; to get engaged",
+    "exampleSentence": "No quiere comprometerse a nada todavía.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "obligarse",
+      "prometer"
+    ],
+    "usage": {
+      "grammar": "reflexive, + a / con",
+      "note": "'comprometerse a + inf.' = to commit to doing; 'comprometerse con alguien' = to get engaged. Adj. comprometido = committed/engaged.",
+      "examples": [
+        "Se comprometieron en verano."
+      ],
+      "collocations": [
+        "comprometerse a hacer algo",
+        "comprometerse con una causa"
+      ]
+    }
+  },
+  {
+    "id": "b2-170",
+    "languageCode": "es",
+    "word": "convencer",
+    "definition": "to convince, to persuade",
+    "exampleSentence": "Me resulta difícil convencer a mi padre.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "persuadir"
+    ],
+    "usage": {
+      "grammar": "irregular: convenzo",
+      "note": "To convince; 'no me convence' = I'm not sold on it (of an idea, a dress). persuadir is more formal.",
+      "examples": [
+        "Ese plan no me convence."
+      ],
+      "collocations": [
+        "convencer a alguien de",
+        "no acabar de convencer"
+      ]
+    }
+  },
+  {
+    "id": "b2-171",
+    "languageCode": "es",
+    "word": "disculparse",
+    "definition": "to apologize",
+    "exampleSentence": "Debería disculparse por lo que dijo.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "pedir perdón",
+      "excusarse"
+    ],
+    "usage": {
+      "grammar": "reflexive, + por",
+      "note": "'disculparse por algo' = to apologize for it; 'disculpe' = excuse me (polite). pedir perdón is warmer/more personal.",
+      "examples": [
+        "Se disculpó por el retraso."
+      ],
+      "collocations": [
+        "disculparse por algo",
+        "disculpe las molestias"
+      ]
+    }
+  },
+  {
+    "id": "b2-172",
+    "languageCode": "es",
+    "word": "enfrentarse",
+    "definition": "to face, to confront",
+    "exampleSentence": "Tendrá que enfrentarse a un rival muy duro.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "afrontar",
+      "encarar"
+    ],
+    "usage": {
+      "grammar": "reflexive, + a",
+      "note": "'enfrentarse a' = to face/confront (a rival, a problem, a fine). afrontar is transitive and more about tackling a situation.",
+      "examples": [
+        "Se enfrenta a una multa de 600 euros."
+      ],
+      "collocations": [
+        "enfrentarse a un problema",
+        "enfrentarse a alguien"
+      ]
+    }
+  },
+  {
+    "id": "b2-173",
+    "languageCode": "es",
+    "word": "insistir",
+    "definition": "to insist",
+    "exampleSentence": "No hace falta insistir, ya lo he entendido.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "empeñarse",
+      "porfiar"
+    ],
+    "usage": {
+      "grammar": "+ en",
+      "note": "'insistir en + noun/inf.' (NOT 'insistir que' in careful Spanish): 'insistió en pagar'. empeñarse = to be stubbornly set on.",
+      "examples": [
+        "Insistió en pagar la cuenta."
+      ],
+      "collocations": [
+        "insistir en algo"
+      ]
+    }
+  },
+  {
+    "id": "b2-174",
+    "languageCode": "es",
+    "word": "mantener",
+    "definition": "to maintain, to keep; to support financially",
+    "exampleSentence": "Es importante mantener la calma.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "conservar",
+      "sostener"
+    ],
+    "usage": {
+      "grammar": "irregular like tener: mantengo",
+      "note": "To keep (calm, contact, a position), to maintain (a machine) and to support financially ('mantener a una familia').",
+      "examples": [
+        "Mantiene a toda su familia con un sueldo."
+      ],
+      "collocations": [
+        "mantener la calma",
+        "mantener el contacto"
+      ]
+    }
+  },
+  {
+    "id": "b2-175",
+    "languageCode": "es",
+    "word": "adaptarse",
+    "definition": "to adapt, to adjust",
+    "exampleSentence": "Los niños suelen adaptarse rápido a los cambios.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "acostumbrarse",
+      "ajustarse"
+    ],
+    "usage": {
+      "grammar": "reflexive, + a",
+      "note": "'adaptarse a' = to adapt to (a place, change); 'adaptar' = to adapt something (a text, a film version). Noun: adaptación.",
+      "examples": [
+        "Se adaptó enseguida al nuevo trabajo."
+      ],
+      "collocations": [
+        "adaptarse a los cambios",
+        "adaptarse al entorno"
+      ]
+    }
+  },
+  {
+    "id": "b2-176",
+    "languageCode": "es",
+    "word": "acordarse",
+    "definition": "to remember",
+    "exampleSentence": "No consigo acordarme de su nombre.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "recordar"
+    ],
+    "usage": {
+      "grammar": "o→ue; reflexive, + de",
+      "note": "'acordarse de' = to remember (more colloquial than recordar, which takes a direct object: 'recuerdo su nombre').",
+      "examples": [
+        "¿Te acuerdas de aquel verano?"
+      ],
+      "collocations": [
+        "acordarse de algo",
+        "si mal no me acuerdo"
+      ]
+    }
+  },
+  {
+    "id": "b2-177",
+    "languageCode": "es",
+    "word": "agobiarse",
+    "definition": "to get overwhelmed, to feel stressed",
+    "exampleSentence": "Intenta no agobiarse con tantos exámenes.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "estresarse",
+      "angustiarse"
+    ],
+    "usage": {
+      "grammar": "reflexive",
+      "note": "Spain-colloquial staple: to feel overwhelmed/suffocated by pressure, crowds or heat. Adj. agobiado; noun agobio ('¡qué agobio!').",
+      "examples": [
+        "No te agobies, hay tiempo."
+      ],
+      "collocations": [
+        "agobiarse con algo",
+        "¡qué agobio!"
+      ]
+    }
+  },
+  {
+    "id": "b2-178",
+    "languageCode": "es",
+    "word": "desahogarse",
+    "definition": "to vent, to let off steam",
+    "exampleSentence": "A veces solo necesitas desahogarse con un amigo.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "liberarse",
+      "explayarse"
+    ],
+    "usage": {
+      "grammar": "reflexive",
+      "note": "To unburden oneself / vent emotions, often by talking or crying. Noun desahogo; 'vivir con desahogo' = to live comfortably (financially).",
+      "examples": [
+        "Lloró hasta desahogarse."
+      ],
+      "collocations": [
+        "desahogarse con alguien"
+      ]
+    }
+  },
+  {
+    "id": "b2-179",
+    "languageCode": "es",
+    "word": "atender",
+    "definition": "to serve, to attend to, to pay attention",
+    "exampleSentence": "El médico no puede atender a más pacientes hoy.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "ocuparse",
+      "servir"
+    ],
+    "usage": {
+      "grammar": "e→ie: atiendo",
+      "note": "To serve/attend to (customers, patients, calls) or pay attention in class. NOT 'to attend an event' — that's asistir a.",
+      "examples": [
+        "¿Le atienden ya?"
+      ],
+      "collocations": [
+        "atender al cliente",
+        "atender una llamada"
+      ]
+    }
+  },
+  {
+    "id": "b2-180",
+    "languageCode": "es",
+    "word": "cobrar",
+    "definition": "to charge; to get paid",
+    "exampleSentence": "¿Cuánto te van a cobrar por la reparación?",
+    "cefrLevel": "B2",
+    "category": "Finance",
+    "synonyms": [
+      "percibir",
+      "recaudar"
+    ],
+    "usage": {
+      "note": "From the seller's side: to charge ('me cobraron 20 €'); from the worker's: to get paid ('cobro a final de mes'). '¿Me cobra?' = can I pay?",
+      "examples": [
+        "Cobro el día uno de cada mes."
+      ],
+      "collocations": [
+        "cobrar el sueldo",
+        "cobrar de más"
+      ]
+    }
+  },
+  {
+    "id": "b2-181",
+    "languageCode": "es",
+    "word": "contratar",
+    "definition": "to hire; to take out (a service)",
+    "exampleSentence": "La tienda quiere contratar a dos dependientes.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "emplear",
+      "fichar"
+    ],
+    "usage": {
+      "note": "To hire staff or contract a service ('contratar un seguro / la fibra'). Noun: contrato; contratación = hiring.",
+      "examples": [
+        "Contratamos un seguro de viaje."
+      ],
+      "collocations": [
+        "contratar a alguien",
+        "contratar un seguro"
+      ]
+    }
+  },
+  {
+    "id": "b2-182",
+    "languageCode": "es",
+    "word": "solicitar",
+    "definition": "to apply for, to request",
+    "exampleSentence": "Puedes solicitar la beca hasta el viernes.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "pedir",
+      "requerir"
+    ],
+    "usage": {
+      "note": "Formal 'to request/apply for' (a job, visa, grant, appointment). Noun: solicitud (application form). In speech, pedir.",
+      "examples": [
+        "Solicitó un aplazamiento del pago."
+      ],
+      "collocations": [
+        "solicitar un empleo",
+        "solicitar información"
+      ]
+    }
+  },
+  {
+    "id": "b2-183",
+    "languageCode": "es",
+    "word": "tramitar",
+    "definition": "to process, to handle (paperwork)",
+    "exampleSentence": "Tardaron un mes en tramitar mi permiso de residencia.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "gestionar",
+      "diligenciar"
+    ],
+    "usage": {
+      "note": "To process or go through the official steps for a document (visa, licence, claim). Noun: trámite. Everyday bureaucratic verb in Spain.",
+      "examples": [
+        "Ya hemos tramitado la solicitud."
+      ],
+      "collocations": [
+        "tramitar un permiso",
+        "tramitar una baja"
+      ]
+    }
+  },
+  {
+    "id": "b2-184",
+    "languageCode": "es",
+    "word": "dejar de",
+    "definition": "to stop (doing), to quit",
+    "exampleSentence": "Quiere dejar de fumar este año.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "abandonar",
+      "cesar de"
+    ],
+    "usage": {
+      "grammar": "+ infinitive",
+      "note": "'dejar de + inf.' = to stop doing; 'no dejar de' = to keep on / not fail to ('no dejes de visitarlo').",
+      "examples": [
+        "Por fin ha dejado de llover."
+      ],
+      "collocations": [
+        "dejar de fumar",
+        "no dejar de"
+      ]
+    }
+  },
+  {
+    "id": "b2-185",
+    "languageCode": "es",
+    "word": "hacerse cargo",
+    "definition": "to take charge of, to take responsibility for",
+    "exampleSentence": "¿Quién va a hacerse cargo del perro en verano?",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "encargarse",
+      "responsabilizarse"
+    ],
+    "usage": {
+      "grammar": "+ de",
+      "note": "'hacerse cargo de' = to take on responsibility for (a task, costs, a person); 'me hago cargo' also = I understand (your situation).",
+      "examples": [
+        "La empresa se hace cargo de los gastos."
+      ],
+      "collocations": [
+        "hacerse cargo de los gastos",
+        "me hago cargo"
+      ]
+    }
+  },
+  {
+    "id": "b2-186",
+    "languageCode": "es",
+    "word": "trámite",
+    "definition": "procedure, formality, paperwork step",
+    "exampleSentence": "Solo falta un trámite para firmar el contrato.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "gestión",
+      "diligencia"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "One bureaucratic step; plural 'los trámites' = the paperwork. 'de trámite' = routine/formality. Verb: tramitar.",
+      "collocations": [
+        "hacer un trámite",
+        "trámites burocráticos"
+      ]
+    }
+  },
+  {
+    "id": "b2-187",
+    "languageCode": "es",
+    "word": "malentendido",
+    "definition": "misunderstanding",
+    "exampleSentence": "Todo fue un malentendido sin importancia.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "confusión",
+      "equívoco"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A misunderstanding between people; 'aclarar un malentendido' = clear it up. equívoco is more formal.",
+      "collocations": [
+        "aclarar un malentendido",
+        "un simple malentendido"
+      ]
+    }
+  },
+  {
+    "id": "b2-188",
+    "languageCode": "es",
+    "word": "queja",
+    "definition": "complaint",
+    "exampleSentence": "Hemos recibido una queja de los vecinos.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "reclamación",
+      "protesta"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "A complaint (informal or formal); reclamación is the official written one. Verb: quejarse.",
+      "collocations": [
+        "presentar una queja",
+        "motivo de queja"
+      ]
+    }
+  },
+  {
+    "id": "b2-189",
+    "languageCode": "es",
+    "word": "propuesta",
+    "definition": "proposal, suggestion",
+    "exampleSentence": "La propuesta fue aprobada por unanimidad.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "proposición",
+      "oferta"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "A proposal/suggestion (business, political, romantic); from proponer. proposición is more formal/legal.",
+      "collocations": [
+        "hacer una propuesta",
+        "rechazar una propuesta"
+      ]
+    }
+  },
+  {
+    "id": "b2-190",
+    "languageCode": "es",
+    "word": "aumento",
+    "definition": "increase, rise",
+    "exampleSentence": "Pidió un aumento de sueldo a su jefa.",
+    "cefrLevel": "B2",
+    "category": "Finance",
+    "synonyms": [
+      "subida",
+      "incremento"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A rise/increase (in salary, prices, temperature); subida is the everyday equivalent, incremento the technical one.",
+      "collocations": [
+        "aumento de sueldo",
+        "en aumento"
+      ]
+    }
+  },
+  {
+    "id": "b2-191",
+    "languageCode": "es",
+    "word": "nómina",
+    "definition": "payslip; payroll",
+    "exampleSentence": "Necesito mi última nómina para alquilar el piso.",
+    "cefrLevel": "B2",
+    "category": "Finance",
+    "synonyms": [
+      "salario",
+      "sueldo"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "The payslip (or the salary itself), and 'estar en nómina' = to be on the payroll. Landlords and banks ask for 'las tres últimas nóminas'.",
+      "collocations": [
+        "cobrar la nómina",
+        "estar en nómina"
+      ]
+    }
+  },
+  {
+    "id": "b2-192",
+    "languageCode": "es",
+    "word": "jubilación",
+    "definition": "retirement; pension",
+    "exampleSentence": "Está ahorrando para la jubilación.",
+    "cefrLevel": "B2",
+    "category": "Finance",
+    "synonyms": [
+      "retiro",
+      "pensión"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "Retirement and also the pension itself. Verb jubilarse; person jubilado. 'jubilación anticipada' = early retirement.",
+      "collocations": [
+        "jubilación anticipada",
+        "plan de jubilación"
+      ]
+    }
+  },
+  {
+    "id": "b2-193",
+    "languageCode": "es",
+    "word": "alquiler",
+    "definition": "rent; renting",
+    "exampleSentence": "El alquiler sube cada año en esta ciudad.",
+    "cefrLevel": "B2",
+    "category": "Finance",
+    "synonyms": [
+      "arrendamiento",
+      "renta"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "Both the act of renting and the monthly rent; 'de alquiler' = for rent/rented ('coche de alquiler'). Verb: alquilar.",
+      "collocations": [
+        "pagar el alquiler",
+        "piso de alquiler"
+      ]
+    }
+  },
+  {
+    "id": "b2-194",
+    "languageCode": "es",
+    "word": "hipoteca",
+    "definition": "mortgage",
+    "exampleSentence": "Pidieron una hipoteca a treinta años.",
+    "cefrLevel": "B2",
+    "category": "Finance",
+    "synonyms": [
+      "préstamo hipotecario"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "A mortgage; figuratively a long-term burden. Verb hipotecar (also = to compromise the future).",
+      "collocations": [
+        "pagar la hipoteca",
+        "pedir una hipoteca"
+      ]
+    }
+  },
+  {
+    "id": "b2-195",
+    "languageCode": "es",
+    "word": "préstamo",
+    "definition": "loan",
+    "exampleSentence": "El banco le concedió un préstamo personal.",
+    "cefrLevel": "B2",
+    "category": "Finance",
+    "synonyms": [
+      "crédito"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A loan (of money or an object); 'pedir un préstamo' = take out a loan. crédito is a credit line. Verb: prestar.",
+      "collocations": [
+        "pedir un préstamo",
+        "conceder un préstamo"
+      ]
+    }
+  },
+  {
+    "id": "b2-196",
+    "languageCode": "es",
+    "word": "beca",
+    "definition": "scholarship, grant; paid internship",
+    "exampleSentence": "Consiguió una beca para estudiar en Italia.",
+    "cefrLevel": "B2",
+    "category": "Education",
+    "synonyms": [
+      "ayuda",
+      "subvención"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "A study grant/scholarship; in Spain also a (low-paid) internship — a becario is an intern.",
+      "collocations": [
+        "solicitar una beca",
+        "beca Erasmus"
+      ]
+    }
+  },
+  {
+    "id": "b2-197",
+    "languageCode": "es",
+    "word": "carrera",
+    "definition": "university degree; career; race",
+    "exampleSentence": "Terminó la carrera de Derecho el año pasado.",
+    "cefrLevel": "B2",
+    "category": "Education",
+    "synonyms": [
+      "licenciatura",
+      "trayectoria"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "Three senses: a degree course ('estudiar una carrera'), a professional career, and a race. Context decides.",
+      "collocations": [
+        "hacer la carrera",
+        "carrera profesional"
+      ]
+    }
+  },
+  {
+    "id": "b2-198",
+    "languageCode": "es",
+    "word": "plantilla",
+    "definition": "staff, workforce; template; insole",
+    "exampleSentence": "La plantilla está formada por cuarenta personas.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "personal",
+      "equipo"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "In Spain: the workforce/staff and a sports squad; also a document template and a shoe insole.",
+      "collocations": [
+        "reducir la plantilla",
+        "estar en plantilla"
+      ]
+    }
+  },
+  {
+    "id": "b2-199",
+    "languageCode": "es",
+    "word": "ascenso",
+    "definition": "promotion; ascent",
+    "exampleSentence": "Después de cinco años le dieron un ascenso.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "promoción",
+      "subida"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A promotion at work, a team's promotion to a higher league, or a climb. Verb: ascender. Opposite: descenso.",
+      "collocations": [
+        "conseguir un ascenso",
+        "ascenso a primera"
+      ]
+    }
+  },
+  {
+    "id": "b2-200",
+    "languageCode": "es",
+    "word": "jornada",
+    "definition": "working day; day (of an event)",
+    "exampleSentence": "Trabaja a jornada completa desde enero.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "día",
+      "turno"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "The working day/hours ('jornada completa / media jornada' = full/part time) and one day of a conference or league round.",
+      "collocations": [
+        "jornada completa",
+        "media jornada",
+        "jornada laboral"
+      ]
+    }
+  },
+  {
+    "id": "b2-201",
+    "languageCode": "es",
+    "word": "desempleo",
+    "definition": "unemployment",
+    "exampleSentence": "El desempleo juvenil sigue siendo muy alto.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "paro"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "Unemployment (formal/statistical); in everyday Spain 'el paro' ('estar en paro' = to be unemployed).",
+      "collocations": [
+        "tasa de desempleo",
+        "prestación por desempleo"
+      ]
+    }
+  },
+  {
+    "id": "b2-202",
+    "languageCode": "es",
+    "word": "ambiente",
+    "definition": "atmosphere, mood; environment",
+    "exampleSentence": "En la oficina hay muy buen ambiente.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "clima",
+      "atmósfera"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "The feel of a place or group ('buen ambiente' = good vibe); 'medio ambiente' = the natural environment.",
+      "collocations": [
+        "buen ambiente",
+        "ambiente de trabajo"
+      ]
+    }
+  },
+  {
+    "id": "b2-203",
+    "languageCode": "es",
+    "word": "entorno",
+    "definition": "surroundings, environment, setting",
+    "exampleSentence": "Creció en un entorno rural muy tranquilo.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "medio",
+      "contexto"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "The surroundings/context someone lives in (social, family, work, digital); 'en el entorno de' = around (a figure).",
+      "collocations": [
+        "entorno familiar",
+        "entorno laboral"
+      ]
+    }
+  },
+  {
+    "id": "b2-204",
+    "languageCode": "es",
+    "word": "recuerdo",
+    "definition": "memory; souvenir",
+    "exampleSentence": "Guardo un recuerdo precioso de aquel viaje.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "memoria",
+      "souvenir"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A specific memory (memoria = the faculty of memory) and a souvenir; 'recuerdos a tu madre' = say hi to your mother.",
+      "collocations": [
+        "buenos recuerdos",
+        "dar recuerdos a"
+      ]
+    }
+  },
+  {
+    "id": "b2-205",
+    "languageCode": "es",
+    "word": "rato",
+    "definition": "a while, a short time",
+    "exampleSentence": "Espérame un rato, ahora vuelvo.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "momento",
+      "tiempo"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "An indefinite stretch of time: 'un rato' = a while; 'a ratos' = at times; 'ratos libres' = free time; 'pasar un buen rato' = have a good time.",
+      "collocations": [
+        "un buen rato",
+        "a ratos",
+        "ratos libres"
+      ]
+    }
+  },
+  {
+    "id": "b2-206",
+    "languageCode": "es",
+    "word": "lío",
+    "definition": "mess, trouble, muddle",
+    "exampleSentence": "Se ha armado un lío enorme con las reservas.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "follón",
+      "desorden",
+      "embrollo"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "Colloquial: a mess/confusion or trouble ('meterse en un lío'); also an affair. 'hacerse un lío' = to get mixed up.",
+      "collocations": [
+        "meterse en un lío",
+        "hacerse un lío"
+      ]
+    }
+  },
+  {
+    "id": "b2-207",
+    "languageCode": "es",
+    "word": "hecho",
+    "definition": "fact; event",
+    "exampleSentence": "El hecho de que no llame me preocupa.",
+    "cefrLevel": "B2",
+    "category": "Academic",
+    "synonyms": [
+      "dato",
+      "suceso"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A fact/event; 'el hecho de que' + subjunctive = the fact that. Also the participle of hacer. 'de hecho' = in fact.",
+      "collocations": [
+        "el hecho de que",
+        "los hechos"
+      ]
+    }
+  },
+  {
+    "id": "b2-208",
+    "languageCode": "es",
+    "word": "rasgo",
+    "definition": "trait, feature",
+    "exampleSentence": "La paciencia es su rasgo más admirable.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "característica",
+      "facción"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A feature/trait (of personality, a face, a style). 'a grandes rasgos' = broadly speaking.",
+      "collocations": [
+        "rasgo de carácter",
+        "rasgos físicos"
+      ]
+    }
+  },
+  {
+    "id": "b2-209",
+    "languageCode": "es",
+    "word": "apoyo",
+    "definition": "support, backing",
+    "exampleSentence": "Agradezco mucho tu apoyo en estos meses.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "respaldo",
+      "ayuda"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "Emotional, political or practical support; 'en apoyo de' = in support of. Verb: apoyar.",
+      "collocations": [
+        "dar apoyo",
+        "contar con el apoyo de"
+      ]
+    }
+  },
+  {
+    "id": "b2-210",
+    "languageCode": "es",
+    "word": "confianza",
+    "definition": "trust, confidence",
+    "exampleSentence": "Tengo plena confianza en mi equipo.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "fe",
+      "seguridad"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "Trust in others and self-confidence ('confianza en uno mismo'); 'de confianza' = trustworthy; 'tener confianza con' = be close to.",
+      "collocations": [
+        "confianza en sí mismo",
+        "persona de confianza"
+      ]
+    }
+  },
+  {
+    "id": "b2-211",
+    "languageCode": "es",
+    "word": "culpa",
+    "definition": "fault, blame; guilt",
+    "exampleSentence": "No fue culpa tuya, no te preocupes.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "responsabilidad",
+      "culpabilidad"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "'tener la culpa' = to be to blame; 'echar la culpa a' = to blame someone; 'por culpa de' = because of (negative).",
+      "collocations": [
+        "tener la culpa",
+        "echar la culpa",
+        "por culpa de"
+      ]
+    }
+  },
+  {
+    "id": "b2-212",
+    "languageCode": "es",
+    "word": "imprevisto",
+    "definition": "unexpected event, hitch",
+    "exampleSentence": "Surgió un imprevisto y no pude venir.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "contratiempo",
+      "percance"
+    ],
+    "usage": {
+      "grammar": "m. (also adj.)",
+      "note": "Something unforeseen that disrupts plans — the standard excuse: 'me ha surgido un imprevisto'. As adj.: unforeseen.",
+      "collocations": [
+        "surgir un imprevisto",
+        "gastos imprevistos"
+      ]
+    }
+  },
+  {
+    "id": "b2-213",
+    "languageCode": "es",
+    "word": "requisito",
+    "definition": "requirement, prerequisite",
+    "exampleSentence": "Hablar inglés es un requisito para el puesto.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "condición",
+      "exigencia"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A formal requirement (for a job, visa, course); 'cumplir los requisitos' = to meet the requirements.",
+      "collocations": [
+        "cumplir los requisitos",
+        "requisito previo"
+      ]
+    }
+  },
+  {
+    "id": "b2-214",
+    "languageCode": "es",
+    "word": "inconveniente",
+    "definition": "drawback, problem, objection",
+    "exampleSentence": "El único inconveniente es que está lejos.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "desventaja",
+      "pega"
+    ],
+    "usage": {
+      "grammar": "m. (also adj.)",
+      "note": "A drawback; 'no tengo inconveniente en...' = I don't mind... Polite and very common in requests.",
+      "collocations": [
+        "no hay inconveniente",
+        "tener inconveniente en"
+      ]
+    }
+  },
+  {
+    "id": "b2-215",
+    "languageCode": "es",
+    "word": "sede",
+    "definition": "headquarters, seat, venue",
+    "exampleSentence": "La sede de la empresa está en Madrid.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "central",
+      "oficina principal"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "Headquarters of an organisation, seat of government, or host venue ('sede de los Juegos'). 'sede social' = registered office.",
+      "collocations": [
+        "sede central",
+        "sede social"
+      ]
+    }
+  },
+  {
+    "id": "b2-216",
+    "languageCode": "es",
+    "word": "reto",
+    "definition": "challenge",
+    "exampleSentence": "Aprender chino fue un gran reto para mí.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "desafío"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A challenge to rise to; slightly more everyday than desafío. 'plantear un reto' = to pose a challenge. Verb: retar (to dare).",
+      "collocations": [
+        "un gran reto",
+        "afrontar un reto"
+      ]
+    }
+  },
+  {
+    "id": "b2-217",
+    "languageCode": "es",
+    "word": "meta",
+    "definition": "goal, aim; finish line",
+    "exampleSentence": "Su meta es correr una maratón este año.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "objetivo",
+      "fin"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "A personal goal/aim and the finish line of a race; objetivo is more neutral/business-like.",
+      "collocations": [
+        "alcanzar una meta",
+        "fijarse una meta"
+      ]
+    }
+  },
+  {
+    "id": "b2-218",
+    "languageCode": "es",
+    "word": "obstáculo",
+    "definition": "obstacle",
+    "exampleSentence": "La burocracia es el mayor obstáculo.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "impedimento",
+      "barrera"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A physical or figurative obstacle; 'poner obstáculos' = to put obstacles in the way.",
+      "collocations": [
+        "superar un obstáculo",
+        "poner obstáculos"
+      ]
+    }
+  },
+  {
+    "id": "b2-219",
+    "languageCode": "es",
+    "word": "vivienda",
+    "definition": "housing, dwelling",
+    "exampleSentence": "El precio de la vivienda no para de subir.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "casa",
+      "hogar"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "Formal/collective word for housing or a home (news, contracts); casa/piso in everyday speech. 'vivienda protegida' = social housing.",
+      "collocations": [
+        "acceso a la vivienda",
+        "vivienda habitual"
+      ]
+    }
+  },
+  {
+    "id": "b2-220",
+    "languageCode": "es",
+    "word": "inquilino",
+    "definition": "tenant",
+    "exampleSentence": "El inquilino debe avisar con un mes de antelación.",
+    "cefrLevel": "B2",
+    "category": "Law",
+    "synonyms": [
+      "arrendatario"
+    ],
+    "usage": {
+      "note": "A tenant/renter; the landlord is el casero (colloq.) or el propietario/arrendador. Feminine: inquilina.",
+      "collocations": [
+        "derechos del inquilino"
+      ]
+    }
+  },
+  {
+    "id": "b2-221",
+    "languageCode": "es",
+    "word": "trayecto",
+    "definition": "journey, route, trip",
+    "exampleSentence": "El trayecto en tren dura dos horas.",
+    "cefrLevel": "B2",
+    "category": "Travel",
+    "synonyms": [
+      "recorrido",
+      "viaje"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "The stretch travelled between two points (a commute, a bus route); viaje is the whole trip.",
+      "collocations": [
+        "durante el trayecto",
+        "trayecto de ida"
+      ]
+    }
+  },
+  {
+    "id": "b2-222",
+    "languageCode": "es",
+    "word": "atasco",
+    "definition": "traffic jam; blockage",
+    "exampleSentence": "Llegué tarde por un atasco en la autopista.",
+    "cefrLevel": "B2",
+    "category": "Travel",
+    "synonyms": [
+      "embotellamiento",
+      "tráfico"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A traffic jam (Spain); also a blockage in a pipe. Verb: atascarse (to get stuck/blocked).",
+      "collocations": [
+        "quedarse en un atasco",
+        "hora punta"
+      ]
+    }
+  },
+  {
+    "id": "b2-223",
+    "languageCode": "es",
+    "word": "prejuicio",
+    "definition": "prejudice",
+    "exampleSentence": "Hay que luchar contra cualquier prejuicio racial.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "estereotipo",
+      "parcialidad"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A preconceived (usually negative) judgement. False friend alert: perjuicio = harm/damage.",
+      "collocations": [
+        "tener prejuicios",
+        "sin prejuicios"
+      ]
+    }
+  },
+  {
+    "id": "b2-224",
+    "languageCode": "es",
+    "word": "agotado",
+    "definition": "exhausted; sold out",
+    "exampleSentence": "Llegué a casa completamente agotado.",
+    "cefrLevel": "B2",
+    "category": "Health",
+    "synonyms": [
+      "exhausto",
+      "rendido"
+    ],
+    "usage": {
+      "note": "Of people: worn out; of products/tickets: sold out ('entradas agotadas'). From agotar (to use up).",
+      "collocations": [
+        "estar agotado",
+        "entradas agotadas"
+      ]
+    }
+  },
+  {
+    "id": "b2-225",
+    "languageCode": "es",
+    "word": "harto",
+    "definition": "fed up, sick of",
+    "exampleSentence": "Estoy harto de tanto ruido.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "cansado",
+      "hastiado"
+    ],
+    "usage": {
+      "grammar": "+ de",
+      "note": "'estar harto de' = to be fed up with; 'hartarse de' = to get fed up / gorge on. Strong and very common in speech.",
+      "collocations": [
+        "estar harto de",
+        "hasta el moño (colloq.)"
+      ]
+    }
+  },
+  {
+    "id": "b2-226",
+    "languageCode": "es",
+    "word": "dispuesto",
+    "definition": "willing, ready; arranged",
+    "exampleSentence": "Está dispuesto a ayudar en lo que haga falta.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "preparado",
+      "decidido"
+    ],
+    "usage": {
+      "grammar": "+ a",
+      "note": "'estar dispuesto a + inf.' = to be willing to; also 'arranged/laid out' (participle of disponer).",
+      "collocations": [
+        "estar dispuesto a",
+        "poco dispuesto"
+      ]
+    }
+  },
+  {
+    "id": "b2-227",
+    "languageCode": "es",
+    "word": "capaz",
+    "definition": "capable, able",
+    "exampleSentence": "Es capaz de hablar cinco idiomas.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "hábil",
+      "competente"
+    ],
+    "usage": {
+      "grammar": "plural: capaces",
+      "note": "'ser capaz de + inf.' = to be able to; '¡es capaz de...!' can mean 'he's quite capable of (something bad)'. Colloq. 'capaz que...' (LatAm) = maybe.",
+      "collocations": [
+        "ser capaz de"
+      ]
+    }
+  },
+  {
+    "id": "b2-228",
+    "languageCode": "es",
+    "word": "eficaz",
+    "definition": "effective",
+    "exampleSentence": "Es un remedio muy eficaz contra el dolor.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "efectivo",
+      "útil"
+    ],
+    "usage": {
+      "grammar": "plural: eficaces",
+      "note": "Produces the intended effect; eficiente = achieves it without wasting resources. A medicine is eficaz, a worker can be both.",
+      "collocations": [
+        "medida eficaz",
+        "tratamiento eficaz"
+      ]
+    }
+  },
+  {
+    "id": "b2-229",
+    "languageCode": "es",
+    "word": "grave",
+    "definition": "serious, grave",
+    "exampleSentence": "Fue un accidente bastante grave.",
+    "cefrLevel": "B2",
+    "category": "Health",
+    "synonyms": [
+      "serio",
+      "importante"
+    ],
+    "usage": {
+      "note": "Serious (an illness, error, situation); 'estar grave' = to be seriously ill. Also 'low' of a voice/sound.",
+      "collocations": [
+        "herido grave",
+        "error grave"
+      ]
+    }
+  },
+  {
+    "id": "b2-230",
+    "languageCode": "es",
+    "word": "actual",
+    "definition": "current, present-day",
+    "exampleSentence": "La situación actual es muy distinta.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "presente",
+      "vigente"
+    ],
+    "usage": {
+      "note": "False friend: means current/present, NOT 'actual'. 'actually' = en realidad; 'actualmente' = currently.",
+      "collocations": [
+        "en la actualidad",
+        "situación actual"
+      ]
+    }
+  },
+  {
+    "id": "b2-231",
+    "languageCode": "es",
+    "word": "sensible",
+    "definition": "sensitive",
+    "exampleSentence": "Es una persona muy sensible a las críticas.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "susceptible",
+      "delicado"
+    ],
+    "usage": {
+      "note": "False friend: means sensitive, NOT 'sensible' (= sensato). 'piel sensible' = sensitive skin.",
+      "collocations": [
+        "sensible a",
+        "piel sensible"
+      ]
+    }
+  },
+  {
+    "id": "b2-232",
+    "languageCode": "es",
+    "word": "molesto",
+    "definition": "annoyed; annoying, bothersome",
+    "exampleSentence": "Estaba molesto porque nadie le avisó.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "enfadado",
+      "incómodo"
+    ],
+    "usage": {
+      "note": "With estar: annoyed/upset; with ser: annoying or uncomfortable ('un ruido molesto'). Milder than enfadado. Verb: molestar.",
+      "collocations": [
+        "estar molesto con",
+        "un ruido molesto"
+      ]
+    }
+  },
+  {
+    "id": "b2-233",
+    "languageCode": "es",
+    "word": "decepcionado",
+    "definition": "disappointed",
+    "exampleSentence": "Me siento decepcionado con el resultado.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "desilusionado",
+      "defraudado"
+    ],
+    "usage": {
+      "note": "Disappointed (false-friend trap: NOT 'deceived' = engañado). Verb decepcionar; noun decepción.",
+      "collocations": [
+        "sentirse decepcionado",
+        "decepcionado con"
+      ]
+    }
+  },
+  {
+    "id": "b2-234",
+    "languageCode": "es",
+    "word": "exigente",
+    "definition": "demanding",
+    "exampleSentence": "Tiene un jefe muy exigente.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "estricto",
+      "riguroso"
+    ],
+    "usage": {
+      "note": "Demanding (person, job, customer); positive or negative depending on context. From exigir.",
+      "collocations": [
+        "un cliente exigente",
+        "exigente consigo mismo"
+      ]
+    }
+  },
+  {
+    "id": "b2-235",
+    "languageCode": "es",
+    "word": "comprensivo",
+    "definition": "understanding, sympathetic",
+    "exampleSentence": "Mi profesora fue muy comprensiva conmigo.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "tolerante",
+      "empático"
+    ],
+    "usage": {
+      "note": "Understanding/sympathetic towards others. False friend: NOT 'comprehensive' (= exhaustivo/completo).",
+      "collocations": [
+        "ser comprensivo con"
+      ]
+    }
+  },
+  {
+    "id": "b2-236",
+    "languageCode": "es",
+    "word": "coherente",
+    "definition": "consistent, coherent",
+    "exampleSentence": "Su discurso no es coherente con sus actos.",
+    "cefrLevel": "B2",
+    "category": "Academic",
+    "synonyms": [
+      "consecuente",
+      "lógico"
+    ],
+    "usage": {
+      "note": "Logically consistent, or acting in line with one's words ('ser coherente'). Opposite: incoherente.",
+      "collocations": [
+        "coherente con",
+        "una postura coherente"
+      ]
+    }
+  },
+  {
+    "id": "b2-237",
+    "languageCode": "es",
+    "word": "ajeno",
+    "definition": "someone else's; unaware of, alien to",
+    "exampleSentence": "No te metas en asuntos ajenos.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "extraño",
+      "de otro"
+    ],
+    "usage": {
+      "note": "Belonging to others ('lo ajeno'); 'ajeno a' = unaware of / unconnected to ('ajeno al peligro'). 'vergüenza ajena' = second-hand embarrassment.",
+      "collocations": [
+        "vergüenza ajena",
+        "ajeno a"
+      ]
+    }
+  },
+  {
+    "id": "b2-238",
+    "languageCode": "es",
+    "word": "llamativo",
+    "definition": "striking, eye-catching, flashy",
+    "exampleSentence": "Llevaba un vestido muy llamativo.",
+    "cefrLevel": "B2",
+    "category": "Arts",
+    "synonyms": [
+      "vistoso",
+      "chillón"
+    ],
+    "usage": {
+      "note": "Catches attention (colours, clothes, a headline, a fact); 'resulta llamativo que' = it's striking that.",
+      "collocations": [
+        "colores llamativos",
+        "resulta llamativo"
+      ]
+    }
+  },
+  {
+    "id": "b2-239",
+    "languageCode": "es",
+    "word": "escaso",
+    "definition": "scarce, limited, meagre",
+    "exampleSentence": "El agua es un recurso escaso en la región.",
+    "cefrLevel": "B2",
+    "category": "Environment",
+    "synonyms": [
+      "insuficiente",
+      "poco"
+    ],
+    "usage": {
+      "note": "Scarce/limited; before a noun 'escasos recursos' = limited means; 'andar escaso de' = to be short of. Noun: escasez.",
+      "collocations": [
+        "escasos recursos",
+        "andar escaso de"
+      ]
+    }
+  },
+  {
+    "id": "b2-240",
+    "languageCode": "es",
+    "word": "complejo",
+    "definition": "complex; (noun) complex, facility",
+    "exampleSentence": "Es un tema más complejo de lo que parece.",
+    "cefrLevel": "B2",
+    "category": "Academic",
+    "synonyms": [
+      "complicado",
+      "difícil"
+    ],
+    "usage": {
+      "note": "Adj.: complex/intricate. Noun: a hang-up ('tener complejo de...') or a facility ('complejo deportivo').",
+      "collocations": [
+        "un tema complejo",
+        "tener complejos"
+      ]
+    }
+  },
+  {
+    "id": "b2-241",
+    "languageCode": "es",
+    "word": "evidente",
+    "definition": "obvious, evident",
+    "exampleSentence": "Era evidente que estaba nervioso.",
+    "cefrLevel": "B2",
+    "category": "Academic",
+    "synonyms": [
+      "obvio",
+      "claro"
+    ],
+    "usage": {
+      "note": "Obvious; 'es evidente que' + indicative. 'poner en evidencia' = to expose / show up someone.",
+      "collocations": [
+        "es evidente que",
+        "poner en evidencia"
+      ]
+    }
+  },
+  {
+    "id": "b2-242",
+    "languageCode": "es",
+    "word": "razonable",
+    "definition": "reasonable",
+    "exampleSentence": "Me parece un precio razonable.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "sensato",
+      "justo"
+    ],
+    "usage": {
+      "note": "Reasonable (price, request, person). From razón; sensato = sensible.",
+      "collocations": [
+        "precio razonable",
+        "plazo razonable"
+      ]
+    }
+  },
+  {
+    "id": "b2-243",
+    "languageCode": "es",
+    "word": "disponible",
+    "definition": "available",
+    "exampleSentence": "El producto ya está disponible en tiendas.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "libre",
+      "accesible"
+    ],
+    "usage": {
+      "note": "Available (products, people, time). Noun: disponibilidad ('disponibilidad inmediata' in job ads).",
+      "collocations": [
+        "estar disponible",
+        "disponibilidad inmediata"
+      ]
+    }
+  },
+  {
+    "id": "b2-244",
+    "languageCode": "es",
+    "word": "provisional",
+    "definition": "temporary, provisional",
+    "exampleSentence": "Nos han dado una solución provisional.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "temporal",
+      "transitorio"
+    ],
+    "usage": {
+      "note": "Temporary until something definitive arrives ('carné provisional', 'lista provisional'). Opposite: definitivo.",
+      "collocations": [
+        "de forma provisional",
+        "solución provisional"
+      ]
+    }
+  },
+  {
+    "id": "b2-245",
+    "languageCode": "es",
+    "word": "eficiente",
+    "definition": "efficient",
+    "exampleSentence": "Necesitamos un sistema más eficiente.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "productivo",
+      "eficaz"
+    ],
+    "usage": {
+      "note": "Gets results without wasting time/resources; eficaz only means it works. Noun: eficiencia ('eficiencia energética').",
+      "collocations": [
+        "eficiente energéticamente",
+        "uso eficiente"
+      ]
+    }
+  },
+  {
+    "id": "b2-246",
+    "languageCode": "es",
+    "word": "fiable",
+    "definition": "reliable, trustworthy",
+    "exampleSentence": "No es una fuente muy fiable.",
+    "cefrLevel": "B2",
+    "category": "Technology",
+    "synonyms": [
+      "seguro",
+      "confiable"
+    ],
+    "usage": {
+      "note": "Reliable (sources, machines, people); confiable is the LatAm-preferred equivalent. Noun: fiabilidad.",
+      "collocations": [
+        "fuente fiable",
+        "poco fiable"
+      ]
+    }
+  },
+  {
+    "id": "b2-247",
+    "languageCode": "es",
+    "word": "sin embargo",
+    "definition": "however, nevertheless",
+    "exampleSentence": "Estudió mucho; sin embargo, suspendió.",
+    "cefrLevel": "B2",
+    "category": "Academic",
+    "synonyms": [
+      "no obstante",
+      "aun así"
+    ],
+    "usage": {
+      "note": "The standard 'however', usually set off by commas/semicolon. More formal than pero; no obstante is more formal still.",
+      "collocations": [
+        "; sin embargo,"
+      ]
+    }
+  },
+  {
+    "id": "b2-248",
+    "languageCode": "es",
+    "word": "además",
+    "definition": "besides, furthermore, also",
+    "exampleSentence": "Es barato y, además, está cerca.",
+    "cefrLevel": "B2",
+    "category": "Academic",
+    "synonyms": [
+      "también",
+      "asimismo"
+    ],
+    "usage": {
+      "note": "Adds a further point; 'además de + noun/inf.' = as well as / apart from ('además de caro, es feo').",
+      "collocations": [
+        "además de",
+        "y además"
+      ]
+    }
+  },
+  {
+    "id": "b2-249",
+    "languageCode": "es",
+    "word": "en cambio",
+    "definition": "on the other hand, whereas",
+    "exampleSentence": "A él le encanta el mar; a mí, en cambio, me gusta la montaña.",
+    "cefrLevel": "B2",
+    "category": "Academic",
+    "synonyms": [
+      "por el contrario",
+      "mientras que"
+    ],
+    "usage": {
+      "note": "Contrasts two people/things; softer than sin embargo (no surprise implied). 'a cambio (de)' = in exchange (for) — different!",
+      "collocations": [
+        "en cambio",
+        "a cambio de"
+      ]
+    }
+  },
+  {
+    "id": "b2-250",
+    "languageCode": "es",
+    "word": "de hecho",
+    "definition": "in fact, actually",
+    "exampleSentence": "No es caro; de hecho, es bastante barato.",
+    "cefrLevel": "B2",
+    "category": "Academic",
+    "synonyms": [
+      "en realidad",
+      "efectivamente"
+    ],
+    "usage": {
+      "note": "Reinforces or corrects with a fact — the natural translation of 'actually' in many contexts.",
+      "collocations": [
+        "de hecho,"
+      ]
+    }
+  },
+  {
+    "id": "b2-251",
+    "languageCode": "es",
+    "word": "a pesar de",
+    "definition": "despite, in spite of",
+    "exampleSentence": "Salimos a pesar de la lluvia.",
+    "cefrLevel": "B2",
+    "category": "Academic",
+    "synonyms": [
+      "pese a",
+      "aunque"
+    ],
+    "usage": {
+      "note": "'a pesar de + noun/inf.'; 'a pesar de que' + indicative (fact) or subjunctive (concession). pese a is more formal.",
+      "collocations": [
+        "a pesar de todo",
+        "a pesar de que"
+      ]
+    }
+  },
+  {
+    "id": "b2-252",
+    "languageCode": "es",
+    "word": "por lo tanto",
+    "definition": "therefore, so",
+    "exampleSentence": "Ha llovido mucho; por lo tanto, el partido se cancela.",
+    "cefrLevel": "B2",
+    "category": "Academic",
+    "synonyms": [
+      "por consiguiente",
+      "así que"
+    ],
+    "usage": {
+      "note": "Introduces a logical consequence; more formal than así que, less than por consiguiente. Also 'por tanto'.",
+      "collocations": [
+        "por lo tanto,"
+      ]
+    }
+  },
+  {
+    "id": "b2-253",
+    "languageCode": "es",
+    "word": "aun así",
+    "definition": "even so, still",
+    "exampleSentence": "Estaba cansado y, aun así, siguió trabajando.",
+    "cefrLevel": "B2",
+    "category": "Academic",
+    "synonyms": [
+      "sin embargo",
+      "con todo"
+    ],
+    "usage": {
+      "note": "Even so / nonetheless, after mentioning an obstacle. 'aun' without accent = even; 'aún' with accent = still/yet.",
+      "collocations": [
+        "y aun así"
+      ]
+    }
+  },
+  {
+    "id": "b2-254",
+    "languageCode": "es",
+    "word": "en cuanto",
+    "definition": "as soon as; as for",
+    "exampleSentence": "Te llamo en cuanto llegue a casa.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "tan pronto como",
+      "nada más"
+    ],
+    "usage": {
+      "grammar": "+ subjunctive (future)",
+      "note": "'en cuanto' + subjunctive = as soon as (future); 'en cuanto a' = as for / regarding ('en cuanto al precio...').",
+      "collocations": [
+        "en cuanto pueda",
+        "en cuanto a"
+      ]
+    }
+  },
+  {
+    "id": "b2-255",
+    "languageCode": "es",
+    "word": "a menudo",
+    "definition": "often",
+    "exampleSentence": "Nos vemos a menudo los fines de semana.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "con frecuencia",
+      "frecuentemente"
+    ],
+    "usage": {
+      "note": "Often — sounds natural and slightly more elegant than 'muchas veces'. Never 'a menuda'.",
+      "collocations": [
+        "muy a menudo"
+      ]
+    }
+  },
+  {
+    "id": "b2-256",
+    "languageCode": "es",
+    "word": "en realidad",
+    "definition": "actually, in reality",
+    "exampleSentence": "En realidad no me apetece salir.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "realmente",
+      "de hecho"
+    ],
+    "usage": {
+      "note": "The go-to for 'actually' when correcting an impression ('actualmente' = currently — a classic false friend).",
+      "collocations": [
+        "en realidad,"
+      ]
+    }
+  },
+  {
+    "id": "b2-257",
+    "languageCode": "es",
+    "word": "incluso",
+    "definition": "even, including",
+    "exampleSentence": "Trabaja incluso los domingos.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "hasta",
+      "aun"
+    ],
+    "usage": {
+      "note": "'even' for something surprising ('incluso él lo sabía'); 'ni siquiera' = not even. hasta is a colloquial equivalent.",
+      "collocations": [
+        "incluso si",
+        "e incluso"
+      ]
+    }
+  },
+  {
+    "id": "b2-258",
+    "languageCode": "es",
+    "word": "a medida que",
+    "definition": "as (gradually), as … progressively",
+    "exampleSentence": "A medida que pasa el tiempo, todo mejora.",
+    "cefrLevel": "B2",
+    "category": "Academic",
+    "synonyms": [
+      "conforme",
+      "según"
+    ],
+    "usage": {
+      "note": "Two things progressing together: 'a medida que crece, ...'. Present/past = indicative; future = subjunctive. 'a medida' = custom-made.",
+      "collocations": [
+        "a medida que avanza"
+      ]
+    }
+  },
+  {
+    "id": "b2-259",
+    "languageCode": "es",
+    "word": "medir",
+    "definition": "to measure; to weigh (words)",
+    "exampleSentence": "Hay que medir bien cada palabra en una entrevista.",
+    "cefrLevel": "B2",
+    "category": "Science",
+    "synonyms": [
+      "calcular",
+      "evaluar"
+    ],
+    "usage": {
+      "grammar": "e→i: mido",
+      "note": "To measure (size, height: '¿cuánto mides?'); 'medir las palabras' = to choose words carefully; 'medirse con' = to take on (a rival).",
+      "examples": [
+        "Mide casi dos metros."
+      ],
+      "collocations": [
+        "medir las palabras",
+        "medir el impacto"
+      ]
+    }
+  },
+  {
+    "id": "b2-260",
+    "languageCode": "es",
+    "word": "probar",
+    "definition": "to try, to taste; to try on; to prove",
+    "exampleSentence": "¿Puedo probar el vino antes de pedirlo?",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "intentar",
+      "degustar"
+    ],
+    "usage": {
+      "grammar": "o→ue: pruebo",
+      "note": "To try/taste (food), test (a product); 'probarse' = to try on clothes; also to prove (a fact). 'probar a + inf.' = to try doing.",
+      "examples": [
+        "Me probé tres pantalones."
+      ],
+      "collocations": [
+        "probar suerte",
+        "probarse ropa"
+      ]
+    }
+  },
+  {
+    "id": "b2-261",
+    "languageCode": "es",
+    "word": "molestar",
+    "definition": "to bother, to disturb",
+    "exampleSentence": "Perdona, no quería molestar.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "fastidiar",
+      "incomodar"
+    ],
+    "usage": {
+      "note": "To bother/annoy; works like gustar ('me molesta el humo'). 'No molestar' = Do not disturb; '¿le molesta si...?' = do you mind if...?",
+      "examples": [
+        "¿Te molesta si abro la ventana?"
+      ],
+      "collocations": [
+        "no molestar",
+        "¿te molesta si...?"
+      ]
+    }
+  },
+  {
+    "id": "b2-262",
+    "languageCode": "es",
+    "word": "echar",
+    "definition": "to throw; to throw out; to pour",
+    "exampleSentence": "Lo van a echar del bar si sigue gritando.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "tirar",
+      "expulsar"
+    ],
+    "usage": {
+      "note": "Hugely polysemic: throw, kick out, pour, post ('echar una carta'), sack. 'echar una mano' = give a hand; 'echar de menos' = to miss.",
+      "examples": [
+        "¿Me echas una mano con la mudanza?"
+      ],
+      "collocations": [
+        "echar una mano",
+        "echar un vistazo",
+        "echar la culpa"
+      ]
+    }
+  },
+  {
+    "id": "b2-263",
+    "languageCode": "es",
+    "word": "ponerse",
+    "definition": "to become (temporarily); to put on",
+    "exampleSentence": "Suele ponerse nervioso antes de hablar en público.",
+    "cefrLevel": "B2",
+    "category": "Emotions",
+    "synonyms": [
+      "volverse",
+      "quedarse"
+    ],
+    "usage": {
+      "grammar": "irregular: me pongo, me puse",
+      "note": "Sudden/temporary change of state: 'ponerse rojo / triste / enfermo'. Also to put on clothes and 'ponerse a + inf.' = to start doing.",
+      "examples": [
+        "Se puso a llorar."
+      ],
+      "collocations": [
+        "ponerse nervioso",
+        "ponerse a + inf."
+      ]
+    }
+  },
+  {
+    "id": "b2-264",
+    "languageCode": "es",
+    "word": "volverse",
+    "definition": "to become (lasting change); to turn around",
+    "exampleSentence": "Con la fama puede volverse muy arrogante.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "convertirse",
+      "hacerse"
+    ],
+    "usage": {
+      "grammar": "o→ue; reflexive",
+      "note": "A deeper, often involuntary change of character: 'volverse loco / egoísta'. ponerse = temporary; hacerse = through effort.",
+      "examples": [
+        "Se ha vuelto muy desconfiado."
+      ],
+      "collocations": [
+        "volverse loco"
+      ]
+    }
+  },
+  {
+    "id": "b2-265",
+    "languageCode": "es",
+    "word": "quedarse",
+    "definition": "to stay; to end up; to keep",
+    "exampleSentence": "Esta noche prefiere quedarse en casa.",
+    "cefrLevel": "B2",
+    "category": "Daily Life",
+    "synonyms": [
+      "permanecer"
+    ],
+    "usage": {
+      "grammar": "reflexive",
+      "note": "To stay; to end up in a state ('quedarse sin batería / dormido'); 'quedarse con' = to keep. Different from quedar (to meet up).",
+      "examples": [
+        "Me quedé sin batería."
+      ],
+      "collocations": [
+        "quedarse sin",
+        "quedarse con algo",
+        "quedarse dormido"
+      ]
+    }
+  },
+  {
+    "id": "b2-266",
+    "languageCode": "es",
+    "word": "fracasar",
+    "definition": "to fail",
+    "exampleSentence": "Nadie quiere fracasar en su primer negocio.",
+    "cefrLevel": "B2",
+    "category": "Business",
+    "synonyms": [
+      "frustrarse",
+      "malograrse"
+    ],
+    "usage": {
+      "note": "To fail (a plan, project, person). Not for exams — that's suspender. Noun: fracaso.",
+      "examples": [
+        "El proyecto fracasó por falta de fondos."
+      ],
+      "collocations": [
+        "fracasar en el intento"
+      ]
+    }
+  },
+  {
+    "id": "b2-267",
+    "languageCode": "es",
+    "word": "comportamiento",
+    "definition": "behaviour, conduct",
+    "exampleSentence": "Su comportamiento en la reunión fue impecable.",
+    "cefrLevel": "B2",
+    "category": "Society",
+    "synonyms": [
+      "conducta",
+      "actitud"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "Behaviour of people, animals or systems; conducta is more formal/moral. Verb: comportarse.",
+      "collocations": [
+        "mal comportamiento",
+        "comportamiento del mercado"
+      ]
+    }
+  },
+  {
     "id": "c1-001",
     "languageCode": "es",
     "word": "consolidar",
@@ -8009,6 +11025,2309 @@
       "collocations": [
         "una negativa tajante",
         "un tono tajante"
+      ]
+    }
+  },
+  {
+    "id": "c1-125",
+    "languageCode": "es",
+    "word": "agilizar",
+    "definition": "to speed up, to streamline",
+    "exampleSentence": "La nueva plataforma busca agilizar los trámites.",
+    "cefrLevel": "C1",
+    "category": "Business",
+    "synonyms": [
+      "acelerar",
+      "simplificar"
+    ],
+    "usage": {
+      "note": "To make a process quicker and less cumbersome (procedures, payments, justice). acelerar is plain speed; agilizar implies removing friction.",
+      "examples": [
+        "Agilizaron la entrega de los pedidos."
+      ],
+      "collocations": [
+        "agilizar los trámites",
+        "agilizar el proceso"
+      ]
+    }
+  },
+  {
+    "id": "c1-126",
+    "languageCode": "es",
+    "word": "acarrear",
+    "definition": "to entail, to bring about (usually negative)",
+    "exampleSentence": "Esa decisión puede acarrear graves consecuencias.",
+    "cefrLevel": "C1",
+    "category": "Society",
+    "synonyms": [
+      "conllevar",
+      "ocasionar"
+    ],
+    "usage": {
+      "note": "To bring with it (problems, costs, consequences) — mostly negative. Literal sense: to haul/carry. conllevar is neutral.",
+      "examples": [
+        "La sequía acarreó pérdidas millonarias."
+      ],
+      "collocations": [
+        "acarrear consecuencias",
+        "acarrear problemas"
+      ]
+    }
+  },
+  {
+    "id": "c1-127",
+    "languageCode": "es",
+    "word": "conllevar",
+    "definition": "to entail, to involve",
+    "exampleSentence": "Todo cambio suele conllevar cierto riesgo.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "implicar",
+      "suponer"
+    ],
+    "usage": {
+      "note": "Neutral 'to entail/carry with it' — a register step up from implicar/suponer. Very frequent in formal writing.",
+      "examples": [
+        "El puesto conlleva mucha responsabilidad."
+      ],
+      "collocations": [
+        "conllevar un riesgo",
+        "conllevar un coste"
+      ]
+    }
+  },
+  {
+    "id": "c1-128",
+    "languageCode": "es",
+    "word": "atribuir",
+    "definition": "to attribute, to ascribe",
+    "exampleSentence": "Es difícil atribuir el éxito a una sola causa.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "achacar",
+      "imputar"
+    ],
+    "usage": {
+      "grammar": "-uir: atribuyo",
+      "note": "To attribute (a cause, authorship, quality) to something; also to assign powers ('atribuir competencias'). achacar = blame-tinged.",
+      "examples": [
+        "Se le atribuye el cuadro a Goya."
+      ],
+      "collocations": [
+        "atribuir la culpa",
+        "atribuir competencias"
+      ]
+    }
+  },
+  {
+    "id": "c1-129",
+    "languageCode": "es",
+    "word": "achacar",
+    "definition": "to blame, to put down to",
+    "exampleSentence": "Suelen achacar el fracaso a la mala suerte.",
+    "cefrLevel": "C1",
+    "category": "Society",
+    "synonyms": [
+      "atribuir",
+      "imputar"
+    ],
+    "usage": {
+      "note": "To put something (usually negative) down to a cause or person, often unfairly: 'achacar algo a alguien'.",
+      "examples": [
+        "Achacó el retraso al tráfico."
+      ],
+      "collocations": [
+        "achacar la culpa a",
+        "achacar algo a"
+      ]
+    }
+  },
+  {
+    "id": "c1-130",
+    "languageCode": "es",
+    "word": "aunar",
+    "definition": "to combine, to pool, to unite",
+    "exampleSentence": "Hay que aunar esfuerzos para salir de la crisis.",
+    "cefrLevel": "C1",
+    "category": "Society",
+    "synonyms": [
+      "unir",
+      "conjugar"
+    ],
+    "usage": {
+      "grammar": "accent: aúno, aúnan",
+      "note": "To bring together (efforts, wills, qualities); 'aunar esfuerzos' is the near-fixed phrase. Note the written accent in aúna.",
+      "examples": [
+        "Su obra aúna tradición y modernidad."
+      ],
+      "collocations": [
+        "aunar esfuerzos",
+        "aunar voluntades"
+      ]
+    }
+  },
+  {
+    "id": "c1-131",
+    "languageCode": "es",
+    "word": "cerciorarse",
+    "definition": "to make sure, to ascertain",
+    "exampleSentence": "Antes de firmar conviene cerciorarse de cada cláusula.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "asegurarse",
+      "comprobar"
+    ],
+    "usage": {
+      "grammar": "reflexive, + de",
+      "note": "Formal 'asegurarse de': to make certain by checking. 'cerciorarse de que' + indicative.",
+      "examples": [
+        "Se cercioró de que la puerta estaba cerrada."
+      ],
+      "collocations": [
+        "cerciorarse de que"
+      ]
+    }
+  },
+  {
+    "id": "c1-132",
+    "languageCode": "es",
+    "word": "constar",
+    "definition": "to be on record, to be stated; to consist of",
+    "exampleSentence": "Quiero que conste en acta mi desacuerdo.",
+    "cefrLevel": "C1",
+    "category": "Law",
+    "synonyms": [
+      "figurar",
+      "componerse"
+    ],
+    "usage": {
+      "note": "'constar en' = to appear/be recorded in (a document); 'me consta que' = I know for a fact; 'constar de' = to consist of.",
+      "examples": [
+        "El curso consta de tres módulos."
+      ],
+      "collocations": [
+        "que conste",
+        "me consta que",
+        "constar de"
+      ]
+    }
+  },
+  {
+    "id": "c1-133",
+    "languageCode": "es",
+    "word": "contrarrestar",
+    "definition": "to counteract, to offset",
+    "exampleSentence": "El fármaco ayuda a contrarrestar los efectos secundarios.",
+    "cefrLevel": "C1",
+    "category": "Science",
+    "synonyms": [
+      "compensar",
+      "neutralizar"
+    ],
+    "usage": {
+      "note": "To counter or offset an effect (side effects, inflation, a campaign). compensar = to make up for.",
+      "examples": [
+        "Contrarrestaron la subida con descuentos."
+      ],
+      "collocations": [
+        "contrarrestar los efectos",
+        "contrarrestar una tendencia"
+      ]
+    }
+  },
+  {
+    "id": "c1-134",
+    "languageCode": "es",
+    "word": "desempeñar",
+    "definition": "to perform, to carry out (a role)",
+    "exampleSentence": "Va a desempeñar el cargo de directora financiera.",
+    "cefrLevel": "C1",
+    "category": "Business",
+    "synonyms": [
+      "ejercer",
+      "realizar"
+    ],
+    "usage": {
+      "note": "To hold/perform (a post, function, role): 'desempeñar un papel fundamental'. Noun: desempeño (performance).",
+      "examples": [
+        "Desempeñó un papel clave en las negociaciones."
+      ],
+      "collocations": [
+        "desempeñar un papel",
+        "desempeñar un cargo"
+      ]
+    }
+  },
+  {
+    "id": "c1-135",
+    "languageCode": "es",
+    "word": "desestimar",
+    "definition": "to dismiss, to reject (a claim)",
+    "exampleSentence": "El juez decidió desestimar la demanda.",
+    "cefrLevel": "C1",
+    "category": "Law",
+    "synonyms": [
+      "rechazar",
+      "denegar"
+    ],
+    "usage": {
+      "note": "Legal/administrative: to dismiss (a claim, appeal, proposal). Also 'to underestimate' is subestimar — don't confuse.",
+      "examples": [
+        "Desestimaron el recurso por falta de pruebas."
+      ],
+      "collocations": [
+        "desestimar una demanda",
+        "desestimar un recurso"
+      ]
+    }
+  },
+  {
+    "id": "c1-136",
+    "languageCode": "es",
+    "word": "divulgar",
+    "definition": "to disclose; to popularize",
+    "exampleSentence": "No está autorizado a divulgar esa información.",
+    "cefrLevel": "C1",
+    "category": "Science",
+    "synonyms": [
+      "difundir",
+      "revelar"
+    ],
+    "usage": {
+      "note": "To make known (secrets, data) or to popularize knowledge ('divulgar la ciencia'). divulgación científica = popular science.",
+      "examples": [
+        "Divulgó los datos sin permiso."
+      ],
+      "collocations": [
+        "divulgar información",
+        "divulgación científica"
+      ]
+    }
+  },
+  {
+    "id": "c1-137",
+    "languageCode": "es",
+    "word": "entorpecer",
+    "definition": "to hinder, to obstruct",
+    "exampleSentence": "La burocracia puede entorpecer cualquier proyecto.",
+    "cefrLevel": "C1",
+    "category": "Business",
+    "synonyms": [
+      "obstaculizar",
+      "dificultar"
+    ],
+    "usage": {
+      "grammar": "irregular: entorpezco",
+      "note": "To get in the way of, slow down (an investigation, traffic, progress). obstaculizar is near-identical; dificultar = make harder.",
+      "examples": [
+        "Las obras entorpecen el tráfico."
+      ],
+      "collocations": [
+        "entorpecer la investigación",
+        "entorpecer el tráfico"
+      ]
+    }
+  },
+  {
+    "id": "c1-138",
+    "languageCode": "es",
+    "word": "erradicar",
+    "definition": "to eradicate, to stamp out",
+    "exampleSentence": "El objetivo es erradicar la pobreza extrema.",
+    "cefrLevel": "C1",
+    "category": "Society",
+    "synonyms": [
+      "eliminar",
+      "extirpar"
+    ],
+    "usage": {
+      "note": "To wipe out completely (diseases, poverty, violence). Noun: erradicación.",
+      "examples": [
+        "Erradicaron la enfermedad en una década."
+      ],
+      "collocations": [
+        "erradicar la pobreza",
+        "erradicar la violencia"
+      ]
+    }
+  },
+  {
+    "id": "c1-139",
+    "languageCode": "es",
+    "word": "escatimar",
+    "definition": "to skimp on, to spare",
+    "exampleSentence": "No hay que escatimar en seguridad.",
+    "cefrLevel": "C1",
+    "category": "Finance",
+    "synonyms": [
+      "racanear",
+      "regatear"
+    ],
+    "usage": {
+      "note": "Mostly negative: 'no escatimar (en) esfuerzos/gastos' = to spare no effort/expense.",
+      "examples": [
+        "No escatimaron en detalles."
+      ],
+      "collocations": [
+        "no escatimar esfuerzos",
+        "escatimar en gastos"
+      ]
+    }
+  },
+  {
+    "id": "c1-140",
+    "languageCode": "es",
+    "word": "estipular",
+    "definition": "to stipulate",
+    "exampleSentence": "El contrato debe estipular el plazo de entrega.",
+    "cefrLevel": "C1",
+    "category": "Law",
+    "synonyms": [
+      "establecer",
+      "fijar"
+    ],
+    "usage": {
+      "note": "To lay down as a condition in a contract, law or agreement; 'lo estipulado' = what was agreed.",
+      "examples": [
+        "La ley estipula una multa de 300 euros."
+      ],
+      "collocations": [
+        "según lo estipulado",
+        "estipular un plazo"
+      ]
+    }
+  },
+  {
+    "id": "c1-141",
+    "languageCode": "es",
+    "word": "evidenciar",
+    "definition": "to show, to make evident",
+    "exampleSentence": "Los datos vuelven a evidenciar la brecha salarial.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "demostrar",
+      "poner de manifiesto"
+    ],
+    "usage": {
+      "note": "Formal 'to reveal/show clearly' (data, a crisis, a flaw). poner de manifiesto is an equally common formal alternative.",
+      "examples": [
+        "La crisis evidenció las carencias del sistema."
+      ],
+      "collocations": [
+        "evidenciar un problema"
+      ]
+    }
+  },
+  {
+    "id": "c1-142",
+    "languageCode": "es",
+    "word": "imperar",
+    "definition": "to prevail, to reign",
+    "exampleSentence": "En la sala parecía imperar el desconcierto.",
+    "cefrLevel": "C1",
+    "category": "Society",
+    "synonyms": [
+      "predominar",
+      "reinar"
+    ],
+    "usage": {
+      "note": "Of a mood, rule or idea: to prevail/dominate ('impera la ley del silencio'). Adj.: imperante.",
+      "examples": [
+        "Imperó el sentido común."
+      ],
+      "collocations": [
+        "imperar el caos",
+        "la opinión imperante"
+      ]
+    }
+  },
+  {
+    "id": "c1-143",
+    "languageCode": "es",
+    "word": "infringir",
+    "definition": "to infringe, to break (a rule)",
+    "exampleSentence": "No pretendía infringir ninguna norma.",
+    "cefrLevel": "C1",
+    "category": "Law",
+    "synonyms": [
+      "violar",
+      "quebrantar"
+    ],
+    "usage": {
+      "grammar": "g→j: infrinjo",
+      "note": "To break a law/rule/regulation; formal. Don't confuse with infligir (to inflict). Noun: infracción.",
+      "examples": [
+        "Infringió el reglamento de tráfico."
+      ],
+      "collocations": [
+        "infringir la ley",
+        "infringir una norma"
+      ]
+    }
+  },
+  {
+    "id": "c1-144",
+    "languageCode": "es",
+    "word": "instar",
+    "definition": "to urge, to press",
+    "exampleSentence": "La ONU volvió a instar a ambas partes a negociar.",
+    "cefrLevel": "C1",
+    "category": "Politics",
+    "synonyms": [
+      "exhortar",
+      "apremiar"
+    ],
+    "usage": {
+      "grammar": "+ a + inf. / que + subj.",
+      "note": "Diplomatic/news register: 'instar a alguien a + inf.' = to urge someone to. Stronger than pedir, softer than exigir.",
+      "examples": [
+        "Instaron al Gobierno a que actuara."
+      ],
+      "collocations": [
+        "instar a negociar"
+      ]
+    }
+  },
+  {
+    "id": "c1-145",
+    "languageCode": "es",
+    "word": "mermar",
+    "definition": "to diminish, to erode",
+    "exampleSentence": "La inflación va a mermar el poder adquisitivo.",
+    "cefrLevel": "C1",
+    "category": "Finance",
+    "synonyms": [
+      "reducir",
+      "menguar"
+    ],
+    "usage": {
+      "note": "To shrink or erode (purchasing power, health, credibility). menguar is literary; mermar common in news. Noun: merma.",
+      "examples": [
+        "La lesión mermó su rendimiento."
+      ],
+      "collocations": [
+        "mermar el poder adquisitivo",
+        "mermar la confianza"
+      ]
+    }
+  },
+  {
+    "id": "c1-146",
+    "languageCode": "es",
+    "word": "obviar",
+    "definition": "to omit, to leave aside; to avoid",
+    "exampleSentence": "No podemos obviar los riesgos del plan.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "omitir",
+      "pasar por alto"
+    ],
+    "usage": {
+      "note": "Treacherous: means to skip/leave out (because it's obvious or inconvenient), NOT 'to make obvious'. Also 'to get around' an obstacle.",
+      "examples": [
+        "Obvió los detalles técnicos en su charla."
+      ],
+      "collocations": [
+        "obviar un detalle",
+        "obviar los problemas"
+      ]
+    }
+  },
+  {
+    "id": "c1-147",
+    "languageCode": "es",
+    "word": "otorgar",
+    "definition": "to grant, to award",
+    "exampleSentence": "El comité decidió otorgar el premio a una joven poeta.",
+    "cefrLevel": "C1",
+    "category": "Law",
+    "synonyms": [
+      "conceder",
+      "conferir"
+    ],
+    "usage": {
+      "note": "To grant (a prize, permission, power, a licence) formally. conceder is near-identical; conferir for honours/powers.",
+      "examples": [
+        "Le otorgaron la nacionalidad."
+      ],
+      "collocations": [
+        "otorgar un premio",
+        "otorgar un permiso"
+      ]
+    }
+  },
+  {
+    "id": "c1-148",
+    "languageCode": "es",
+    "word": "padecer",
+    "definition": "to suffer from",
+    "exampleSentence": "Muchas personas suelen padecer insomnio en invierno.",
+    "cefrLevel": "C1",
+    "category": "Health",
+    "synonyms": [
+      "sufrir",
+      "aquejar"
+    ],
+    "usage": {
+      "grammar": "irregular: padezco",
+      "note": "To suffer from (an illness, condition, consequences); more formal/clinical than sufrir. Noun: padecimiento.",
+      "examples": [
+        "Padece una enfermedad crónica."
+      ],
+      "collocations": [
+        "padecer una enfermedad",
+        "padecer las consecuencias"
+      ]
+    }
+  },
+  {
+    "id": "c1-149",
+    "languageCode": "es",
+    "word": "percatarse",
+    "definition": "to notice, to realize",
+    "exampleSentence": "Nadie llegó a percatarse del error.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "darse cuenta",
+      "advertir"
+    ],
+    "usage": {
+      "grammar": "reflexive, + de",
+      "note": "Formal/literary 'darse cuenta de': to become aware of. 'sin percatarse' = without noticing.",
+      "examples": [
+        "Se percató de que lo seguían."
+      ],
+      "collocations": [
+        "percatarse de algo",
+        "sin percatarse"
+      ]
+    }
+  },
+  {
+    "id": "c1-150",
+    "languageCode": "es",
+    "word": "plasmar",
+    "definition": "to capture, to express, to set down",
+    "exampleSentence": "El pintor logró plasmar la luz del Mediterráneo.",
+    "cefrLevel": "C1",
+    "category": "Arts",
+    "synonyms": [
+      "reflejar",
+      "materializar"
+    ],
+    "usage": {
+      "note": "To give concrete form to (an idea on paper, a feeling in art); 'plasmar por escrito' = put in writing; 'plasmarse en' = to materialize as.",
+      "examples": [
+        "El acuerdo se plasmó en un documento."
+      ],
+      "collocations": [
+        "plasmar por escrito",
+        "plasmar una idea"
+      ]
+    }
+  },
+  {
+    "id": "c1-151",
+    "languageCode": "es",
+    "word": "postergar",
+    "definition": "to defer, to postpone; to sideline",
+    "exampleSentence": "No conviene postergar más la reforma.",
+    "cefrLevel": "C1",
+    "category": "Business",
+    "synonyms": [
+      "aplazar",
+      "relegar"
+    ],
+    "usage": {
+      "note": "To put off (often indefinitely) or to push someone down the line. Common in LatAm for aplazar; carries a sense of neglect.",
+      "examples": [
+        "Postergaron la decisión hasta después de las elecciones."
+      ],
+      "collocations": [
+        "postergar una decisión"
+      ]
+    }
+  },
+  {
+    "id": "c1-152",
+    "languageCode": "es",
+    "word": "precisar",
+    "definition": "to specify; to need",
+    "exampleSentence": "¿Podría precisar a qué se refiere?",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "especificar",
+      "necesitar"
+    ],
+    "usage": {
+      "note": "Two senses: to specify/pin down ('cabe precisar que...') and, formally, to need ('se precisa camarero' in ads).",
+      "examples": [
+        "Se precisa experiencia previa."
+      ],
+      "collocations": [
+        "cabe precisar",
+        "se precisa"
+      ]
+    }
+  },
+  {
+    "id": "c1-153",
+    "languageCode": "es",
+    "word": "prescindir",
+    "definition": "to do without, to dispense with",
+    "exampleSentence": "Hoy es difícil prescindir del móvil.",
+    "cefrLevel": "C1",
+    "category": "Business",
+    "synonyms": [
+      "renunciar",
+      "privarse"
+    ],
+    "usage": {
+      "grammar": "+ de",
+      "note": "'prescindir de' = to do without / dispense with; euphemism for firing ('prescindir de sus servicios'). Adj.: imprescindible.",
+      "examples": [
+        "La empresa prescindió de veinte empleados."
+      ],
+      "collocations": [
+        "prescindir de algo",
+        "prescindir de los servicios de"
+      ]
+    }
+  },
+  {
+    "id": "c1-154",
+    "languageCode": "es",
+    "word": "recabar",
+    "definition": "to gather, to collect (information, support)",
+    "exampleSentence": "El equipo sigue intentando recabar datos fiables.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "reunir",
+      "recopilar"
+    ],
+    "usage": {
+      "note": "To gather/obtain through effort (information, signatures, support, opinions). Not 'recavar' — common misspelling.",
+      "examples": [
+        "Recabaron más de mil firmas."
+      ],
+      "collocations": [
+        "recabar información",
+        "recabar apoyos"
+      ]
+    }
+  },
+  {
+    "id": "c1-155",
+    "languageCode": "es",
+    "word": "recalcar",
+    "definition": "to stress, to emphasize",
+    "exampleSentence": "Quiero recalcar la importancia de la prevención.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "subrayar",
+      "enfatizar"
+    ],
+    "usage": {
+      "note": "To stress verbally and insistently, often repeating; subrayar is more neutral/written.",
+      "examples": [
+        "Recalcó que no habría excepciones."
+      ],
+      "collocations": [
+        "recalcar la importancia",
+        "recalcar que"
+      ]
+    }
+  },
+  {
+    "id": "c1-156",
+    "languageCode": "es",
+    "word": "remitir",
+    "definition": "to send, to refer; to subside",
+    "exampleSentence": "Le pedimos remitir la documentación por correo.",
+    "cefrLevel": "C1",
+    "category": "Business",
+    "synonyms": [
+      "enviar",
+      "derivar"
+    ],
+    "usage": {
+      "note": "Formal 'to send' (documents) or 'refer to' ('me remito a los hechos'); intransitive: to subside (a fever, a storm). Noun: remitente (sender).",
+      "examples": [
+        "La fiebre remitió por la noche."
+      ],
+      "collocations": [
+        "remitir un documento",
+        "me remito a"
+      ]
+    }
+  },
+  {
+    "id": "c1-157",
+    "languageCode": "es",
+    "word": "sopesar",
+    "definition": "to weigh up",
+    "exampleSentence": "Hay que sopesar los pros y los contras.",
+    "cefrLevel": "C1",
+    "category": "Business",
+    "synonyms": [
+      "ponderar",
+      "evaluar"
+    ],
+    "usage": {
+      "note": "To weigh up options carefully before deciding; ponderar is more formal.",
+      "examples": [
+        "Sopesó la oferta durante días."
+      ],
+      "collocations": [
+        "sopesar los pros y los contras",
+        "sopesar las opciones"
+      ]
+    }
+  },
+  {
+    "id": "c1-158",
+    "languageCode": "es",
+    "word": "solventar",
+    "definition": "to resolve, to settle (a problem, debt)",
+    "exampleSentence": "Lograron solventar el problema en pocas horas.",
+    "cefrLevel": "C1",
+    "category": "Finance",
+    "synonyms": [
+      "resolver",
+      "saldar"
+    ],
+    "usage": {
+      "note": "To sort out (a difficulty, an issue) or settle (a debt). Adj. solvente = solvent/reliable.",
+      "examples": [
+        "Solventaron la deuda antes de fin de año."
+      ],
+      "collocations": [
+        "solventar un problema",
+        "solventar una deuda"
+      ]
+    }
+  },
+  {
+    "id": "c1-159",
+    "languageCode": "es",
+    "word": "sortear",
+    "definition": "to get around, to dodge; to draw lots",
+    "exampleSentence": "Tuvimos que sortear varios obstáculos burocráticos.",
+    "cefrLevel": "C1",
+    "category": "Daily Life",
+    "synonyms": [
+      "esquivar",
+      "rifar"
+    ],
+    "usage": {
+      "note": "To skilfully avoid (obstacles, traffic, a question) or to raffle/draw lots. Noun: sorteo (draw, raffle).",
+      "examples": [
+        "Sortearon un viaje entre los clientes."
+      ],
+      "collocations": [
+        "sortear un obstáculo",
+        "sortear un premio"
+      ]
+    }
+  },
+  {
+    "id": "c1-160",
+    "languageCode": "es",
+    "word": "tergiversar",
+    "definition": "to distort, to twist (words, facts)",
+    "exampleSentence": "Los medios suelen tergiversar sus declaraciones.",
+    "cefrLevel": "C1",
+    "category": "Politics",
+    "synonyms": [
+      "distorsionar",
+      "manipular"
+    ],
+    "usage": {
+      "note": "To misrepresent someone's words or facts, usually deliberately. Classic in political rebuttals: 'han tergiversado mis palabras'.",
+      "examples": [
+        "Tergiversaron mis palabras."
+      ],
+      "collocations": [
+        "tergiversar los hechos",
+        "tergiversar las palabras"
+      ]
+    }
+  },
+  {
+    "id": "c1-161",
+    "languageCode": "es",
+    "word": "truncar",
+    "definition": "to cut short, to dash (hopes)",
+    "exampleSentence": "La lesión llegó a truncar su carrera deportiva.",
+    "cefrLevel": "C1",
+    "category": "Emotions",
+    "synonyms": [
+      "frustrar",
+      "interrumpir"
+    ],
+    "usage": {
+      "note": "To cut short abruptly (a career, life, hopes, plans). Adj. truncado.",
+      "examples": [
+        "Sus sueños se truncaron de golpe."
+      ],
+      "collocations": [
+        "truncar una carrera",
+        "truncar las esperanzas"
+      ]
+    }
+  },
+  {
+    "id": "c1-162",
+    "languageCode": "es",
+    "word": "vincular",
+    "definition": "to link, to connect",
+    "exampleSentence": "Varios estudios suelen vincular el estrés con el insomnio.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "relacionar",
+      "asociar"
+    ],
+    "usage": {
+      "note": "To link two things or people ('vincular A con/a B'); 'vinculante' = binding (legal). Noun: vínculo.",
+      "examples": [
+        "Lo vinculan con la trama de corrupción."
+      ],
+      "collocations": [
+        "estar vinculado a",
+        "acuerdo vinculante"
+      ]
+    }
+  },
+  {
+    "id": "c1-163",
+    "languageCode": "es",
+    "word": "acaparar",
+    "definition": "to hoard, to monopolize",
+    "exampleSentence": "Siempre intenta acaparar toda la atención.",
+    "cefrLevel": "C1",
+    "category": "Society",
+    "synonyms": [
+      "acumular",
+      "monopolizar"
+    ],
+    "usage": {
+      "note": "To grab more than one's share (goods, attention, headlines). 'acaparar las miradas' = to be the centre of attention.",
+      "examples": [
+        "La gente acaparó papel higiénico."
+      ],
+      "collocations": [
+        "acaparar la atención",
+        "acaparar titulares"
+      ]
+    }
+  },
+  {
+    "id": "c1-164",
+    "languageCode": "es",
+    "word": "agravar",
+    "definition": "to aggravate, to worsen",
+    "exampleSentence": "El frío puede agravar los síntomas.",
+    "cefrLevel": "C1",
+    "category": "Health",
+    "synonyms": [
+      "empeorar",
+      "recrudecer"
+    ],
+    "usage": {
+      "note": "To make worse (a situation, illness, crime). Legal: 'circunstancia agravante' = aggravating factor. Opposite: atenuar.",
+      "examples": [
+        "La crisis se agravó en otoño."
+      ],
+      "collocations": [
+        "agravar la situación",
+        "agravarse"
+      ]
+    }
+  },
+  {
+    "id": "c1-165",
+    "languageCode": "es",
+    "word": "amparar",
+    "definition": "to protect, to shelter, to cover (legally)",
+    "exampleSentence": "La ley debe amparar a los más vulnerables.",
+    "cefrLevel": "C1",
+    "category": "Law",
+    "synonyms": [
+      "proteger",
+      "resguardar"
+    ],
+    "usage": {
+      "note": "To protect/shield; 'ampararse en' = to invoke (a law, a right) as cover. Noun: amparo ('al amparo de' = under the protection of).",
+      "examples": [
+        "Se amparó en su derecho a no declarar."
+      ],
+      "collocations": [
+        "ampararse en",
+        "al amparo de"
+      ]
+    }
+  },
+  {
+    "id": "c1-166",
+    "languageCode": "es",
+    "word": "ceder",
+    "definition": "to give in, to yield; to hand over",
+    "exampleSentence": "El Gobierno no piensa ceder ante la presión.",
+    "cefrLevel": "C1",
+    "category": "Politics",
+    "synonyms": [
+      "transigir",
+      "traspasar"
+    ],
+    "usage": {
+      "note": "To give way/give in, to hand over (rights, a seat: 'ceder el asiento'), or to give way physically (a floor, a bridge).",
+      "examples": [
+        "Cedió el paso al peatón."
+      ],
+      "collocations": [
+        "ceder el paso",
+        "ceder ante la presión"
+      ]
+    }
+  },
+  {
+    "id": "c1-167",
+    "languageCode": "es",
+    "word": "emprender",
+    "definition": "to undertake, to embark on; to start a business",
+    "exampleSentence": "Decidió emprender un viaje por Sudamérica.",
+    "cefrLevel": "C1",
+    "category": "Business",
+    "synonyms": [
+      "iniciar",
+      "acometer"
+    ],
+    "usage": {
+      "note": "To embark on (a journey, reform, project) and — absolutely — to start one's own business. emprendedor = entrepreneur.",
+      "examples": [
+        "Emprendió su propio negocio a los 25."
+      ],
+      "collocations": [
+        "emprender un viaje",
+        "emprender acciones legales"
+      ]
+    }
+  },
+  {
+    "id": "c1-168",
+    "languageCode": "es",
+    "word": "encauzar",
+    "definition": "to channel, to steer",
+    "exampleSentence": "Le ayudaron a encauzar su energía hacia el deporte.",
+    "cefrLevel": "C1",
+    "category": "Society",
+    "synonyms": [
+      "canalizar",
+      "orientar"
+    ],
+    "usage": {
+      "note": "To channel or steer (a debate, a life, a river) in the right direction. Literal root: cauce (riverbed).",
+      "examples": [
+        "Por fin encauzaron las negociaciones."
+      ],
+      "collocations": [
+        "encauzar un conflicto",
+        "encauzar su vida"
+      ]
+    }
+  },
+  {
+    "id": "c1-169",
+    "languageCode": "es",
+    "word": "enmendar",
+    "definition": "to amend, to correct, to make amends",
+    "exampleSentence": "Aún está a tiempo de enmendar su error.",
+    "cefrLevel": "C1",
+    "category": "Politics",
+    "synonyms": [
+      "corregir",
+      "rectificar"
+    ],
+    "usage": {
+      "grammar": "e→ie: enmiendo",
+      "note": "To correct/amend (a law, mistake, behaviour). Noun: enmienda (parliamentary amendment). 'enmendarle la plana a alguien' = to correct someone.",
+      "examples": [
+        "El Senado enmendó el proyecto de ley."
+      ],
+      "collocations": [
+        "enmendar un error",
+        "presentar una enmienda"
+      ]
+    }
+  },
+  {
+    "id": "c1-170",
+    "languageCode": "es",
+    "word": "entrever",
+    "definition": "to glimpse; to hint at",
+    "exampleSentence": "Sus palabras dejaban entrever cierta tristeza.",
+    "cefrLevel": "C1",
+    "category": "Arts",
+    "synonyms": [
+      "vislumbrar",
+      "intuir"
+    ],
+    "usage": {
+      "grammar": "irregular like ver",
+      "note": "'dejar entrever' = to let slip / hint at is the dominant use; literally to half-see.",
+      "examples": [
+        "Entreví su silueta tras la cortina."
+      ],
+      "collocations": [
+        "dejar entrever"
+      ]
+    }
+  },
+  {
+    "id": "c1-171",
+    "languageCode": "es",
+    "word": "trascender",
+    "definition": "to transcend; to leak out, to become known",
+    "exampleSentence": "La noticia acabó por trascender a la prensa.",
+    "cefrLevel": "C1",
+    "category": "Society",
+    "synonyms": [
+      "difundirse",
+      "superar"
+    ],
+    "usage": {
+      "grammar": "e→ie",
+      "note": "To go beyond ('trascender fronteras') or for private info to become public. Adj. trascendental = momentous.",
+      "examples": [
+        "Su obra trasciende su época."
+      ],
+      "collocations": [
+        "trascender fronteras",
+        "trascender a los medios"
+      ]
+    }
+  },
+  {
+    "id": "c1-172",
+    "languageCode": "es",
+    "word": "avalar",
+    "definition": "to endorse, to back; to guarantee",
+    "exampleSentence": "Sus resultados vienen a avalar la teoría.",
+    "cefrLevel": "C1",
+    "category": "Finance",
+    "synonyms": [
+      "respaldar",
+      "garantizar"
+    ],
+    "usage": {
+      "note": "To back up (evidence avalar una tesis) or guarantee a loan as guarantor. Noun: aval (guarantee).",
+      "examples": [
+        "Sus padres le avalaron la hipoteca."
+      ],
+      "collocations": [
+        "avalar un préstamo",
+        "avalado por"
+      ]
+    }
+  },
+  {
+    "id": "c1-173",
+    "languageCode": "es",
+    "word": "desglosar",
+    "definition": "to break down, to itemize",
+    "exampleSentence": "Necesito desglosar los gastos por departamento.",
+    "cefrLevel": "C1",
+    "category": "Finance",
+    "synonyms": [
+      "detallar",
+      "pormenorizar"
+    ],
+    "usage": {
+      "note": "To break down into parts (a budget, a bill, a topic). Noun: desglose ('desglose del IVA').",
+      "examples": [
+        "La factura desglosa el IVA."
+      ],
+      "collocations": [
+        "desglosar los gastos",
+        "desglose del presupuesto"
+      ]
+    }
+  },
+  {
+    "id": "c1-174",
+    "languageCode": "es",
+    "word": "apaciguar",
+    "definition": "to appease, to calm down",
+    "exampleSentence": "Intentó apaciguar los ánimos con una broma.",
+    "cefrLevel": "C1",
+    "category": "Emotions",
+    "synonyms": [
+      "calmar",
+      "sosegar"
+    ],
+    "usage": {
+      "grammar": "ü: apacigüe",
+      "note": "To calm (tempers, a crowd, pain). 'apaciguar los ánimos' is the stock phrase. Subjunctive takes diaeresis: apacigüe.",
+      "examples": [
+        "La tormenta se apaciguó al amanecer."
+      ],
+      "collocations": [
+        "apaciguar los ánimos"
+      ]
+    }
+  },
+  {
+    "id": "c1-175",
+    "languageCode": "es",
+    "word": "demorar",
+    "definition": "to delay; to take (time)",
+    "exampleSentence": "No quiero demorar más la respuesta.",
+    "cefrLevel": "C1",
+    "category": "Business",
+    "synonyms": [
+      "retrasar",
+      "tardar"
+    ],
+    "usage": {
+      "note": "In Spain mainly 'to delay' (noun demora: 'sin demora' = without delay); in LatAm also = tardar ('demora una hora').",
+      "examples": [
+        "El vuelo se demoró dos horas."
+      ],
+      "collocations": [
+        "sin demora",
+        "demorarse"
+      ]
+    }
+  },
+  {
+    "id": "c1-176",
+    "languageCode": "es",
+    "word": "altibajos",
+    "definition": "ups and downs",
+    "exampleSentence": "Toda relación tiene sus altibajos.",
+    "cefrLevel": "C1",
+    "category": "Emotions",
+    "synonyms": [
+      "vaivenes",
+      "fluctuaciones"
+    ],
+    "usage": {
+      "grammar": "m. pl.",
+      "note": "Always plural: the ups and downs (of moods, markets, a career).",
+      "collocations": [
+        "tener altibajos",
+        "altibajos emocionales"
+      ]
+    }
+  },
+  {
+    "id": "c1-177",
+    "languageCode": "es",
+    "word": "baza",
+    "definition": "trump card, asset",
+    "exampleSentence": "Su experiencia es su mejor baza en la entrevista.",
+    "cefrLevel": "C1",
+    "category": "Business",
+    "synonyms": [
+      "ventaja",
+      "as en la manga"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "An advantage you can play; 'jugar sus bazas' = to play one's cards; 'meter baza' = to butt into a conversation.",
+      "collocations": [
+        "su mejor baza",
+        "jugar sus bazas",
+        "meter baza"
+      ]
+    }
+  },
+  {
+    "id": "c1-178",
+    "languageCode": "es",
+    "word": "carencia",
+    "definition": "lack, deficiency",
+    "exampleSentence": "Sufría una carencia de vitamina D.",
+    "cefrLevel": "C1",
+    "category": "Health",
+    "synonyms": [
+      "falta",
+      "escasez"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "A lack/shortcoming (nutritional, emotional, structural); 'carencias' plural = gaps/weaknesses. Verb: carecer de.",
+      "collocations": [
+        "carencia de recursos",
+        "carencias afectivas"
+      ]
+    }
+  },
+  {
+    "id": "c1-179",
+    "languageCode": "es",
+    "word": "contratiempo",
+    "definition": "setback, mishap",
+    "exampleSentence": "Si no hay ningún contratiempo, llegaremos a las diez.",
+    "cefrLevel": "C1",
+    "category": "Daily Life",
+    "synonyms": [
+      "imprevisto",
+      "percance"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A minor setback that delays plans; percance can be an accident; imprevisto stresses unexpectedness.",
+      "collocations": [
+        "sufrir un contratiempo",
+        "sin contratiempos"
+      ]
+    }
+  },
+  {
+    "id": "c1-180",
+    "languageCode": "es",
+    "word": "desenlace",
+    "definition": "outcome, ending",
+    "exampleSentence": "El desenlace de la novela me sorprendió.",
+    "cefrLevel": "C1",
+    "category": "Arts",
+    "synonyms": [
+      "final",
+      "resolución"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "The resolution of a story or situation ('desenlace fatal' = fatal outcome). Literary/journalistic.",
+      "collocations": [
+        "desenlace fatal",
+        "desenlace inesperado"
+      ]
+    }
+  },
+  {
+    "id": "c1-181",
+    "languageCode": "es",
+    "word": "desfase",
+    "definition": "gap, lag, mismatch",
+    "exampleSentence": "Hay un desfase entre los salarios y los precios.",
+    "cefrLevel": "C1",
+    "category": "Society",
+    "synonyms": [
+      "desajuste",
+      "brecha"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A mismatch or lag (time zones = desfase horario, between data, between generations). Adj. desfasado = outdated.",
+      "collocations": [
+        "desfase horario",
+        "desfase entre"
+      ]
+    }
+  },
+  {
+    "id": "c1-182",
+    "languageCode": "es",
+    "word": "entramado",
+    "definition": "network, web, framework",
+    "exampleSentence": "La policía desmanteló un entramado de empresas fantasma.",
+    "cefrLevel": "C1",
+    "category": "Society",
+    "synonyms": [
+      "red",
+      "estructura"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "An interwoven structure — often a shady network ('entramado societario') or the fabric of something ('entramado social').",
+      "collocations": [
+        "entramado empresarial",
+        "entramado social"
+      ]
+    }
+  },
+  {
+    "id": "c1-183",
+    "languageCode": "es",
+    "word": "escollo",
+    "definition": "stumbling block, pitfall",
+    "exampleSentence": "La financiación sigue siendo el principal escollo.",
+    "cefrLevel": "C1",
+    "category": "Business",
+    "synonyms": [
+      "obstáculo",
+      "dificultad"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "The key difficulty in reaching an agreement or goal (literally a reef). News-staple in negotiations.",
+      "collocations": [
+        "salvar un escollo",
+        "el principal escollo"
+      ]
+    }
+  },
+  {
+    "id": "c1-184",
+    "languageCode": "es",
+    "word": "hito",
+    "definition": "milestone, landmark",
+    "exampleSentence": "La vacuna supuso un hito en la medicina.",
+    "cefrLevel": "C1",
+    "category": "Science",
+    "synonyms": [
+      "acontecimiento",
+      "logro"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A milestone (historic, in a project). 'mirar de hito en hito' = to stare at.",
+      "collocations": [
+        "un hito histórico",
+        "marcar un hito"
+      ]
+    }
+  },
+  {
+    "id": "c1-185",
+    "languageCode": "es",
+    "word": "lastre",
+    "definition": "burden, dead weight",
+    "exampleSentence": "La deuda se ha convertido en un lastre para el país.",
+    "cefrLevel": "C1",
+    "category": "Society",
+    "synonyms": [
+      "carga",
+      "rémora"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "Something holding back progress (literal: ballast). Verb: lastrar ('la crisis lastra el crecimiento').",
+      "collocations": [
+        "ser un lastre",
+        "soltar lastre"
+      ]
+    }
+  },
+  {
+    "id": "c1-186",
+    "languageCode": "es",
+    "word": "pauta",
+    "definition": "guideline, pattern",
+    "exampleSentence": "El médico nos dio una pauta clara de tratamiento.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "norma",
+      "patrón"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "A guideline to follow or a recurring pattern ('pautas de conducta'). 'marcar la pauta' = to set the standard/tone.",
+      "collocations": [
+        "marcar la pauta",
+        "seguir unas pautas"
+      ]
+    }
+  },
+  {
+    "id": "c1-187",
+    "languageCode": "es",
+    "word": "pormenor",
+    "definition": "detail, particular",
+    "exampleSentence": "Nos explicó el plan con todo pormenor.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "detalle",
+      "particularidad"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "Usually plural: 'los pormenores' = the finer details/ins and outs. Formal.",
+      "collocations": [
+        "los pormenores del caso",
+        "con todo pormenor"
+      ]
+    }
+  },
+  {
+    "id": "c1-188",
+    "languageCode": "es",
+    "word": "primicia",
+    "definition": "scoop, exclusive",
+    "exampleSentence": "El periódico publicó la primicia antes que nadie.",
+    "cefrLevel": "C1",
+    "category": "Culture",
+    "synonyms": [
+      "exclusiva",
+      "novedad"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "A news scoop or first look ('en primicia' = as an exclusive / first time).",
+      "collocations": [
+        "en primicia",
+        "dar la primicia"
+      ]
+    }
+  },
+  {
+    "id": "c1-189",
+    "languageCode": "es",
+    "word": "rédito",
+    "definition": "return, yield; benefit",
+    "exampleSentence": "La inversión apenas dio rédito.",
+    "cefrLevel": "C1",
+    "category": "Finance",
+    "synonyms": [
+      "rendimiento",
+      "beneficio"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "Financial return/interest, and figuratively political gain ('sacar rédito político').",
+      "collocations": [
+        "sacar rédito",
+        "rédito político"
+      ]
+    }
+  },
+  {
+    "id": "c1-190",
+    "languageCode": "es",
+    "word": "trasfondo",
+    "definition": "background, underlying context",
+    "exampleSentence": "Detrás de la protesta hay un trasfondo económico.",
+    "cefrLevel": "C1",
+    "category": "Society",
+    "synonyms": [
+      "fondo",
+      "contexto"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "What lies beneath the surface of a conflict or story ('trasfondo político'); also a character's backstory.",
+      "collocations": [
+        "trasfondo político",
+        "trasfondo social"
+      ]
+    }
+  },
+  {
+    "id": "c1-191",
+    "languageCode": "es",
+    "word": "viabilidad",
+    "definition": "viability, feasibility",
+    "exampleSentence": "Encargaron un estudio de viabilidad.",
+    "cefrLevel": "C1",
+    "category": "Business",
+    "synonyms": [
+      "factibilidad"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "Feasibility of a plan or business. Adj. viable. 'plan de viabilidad' = rescue/feasibility plan.",
+      "collocations": [
+        "estudio de viabilidad",
+        "viabilidad económica"
+      ]
+    }
+  },
+  {
+    "id": "c1-192",
+    "languageCode": "es",
+    "word": "demanda",
+    "definition": "lawsuit; demand",
+    "exampleSentence": "Presentó una demanda contra la constructora.",
+    "cefrLevel": "C1",
+    "category": "Law",
+    "synonyms": [
+      "querella",
+      "reclamación"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "Legal: a (civil) lawsuit — 'demandar a alguien' = to sue. Economic: demand (oferta y demanda). querella = criminal complaint.",
+      "collocations": [
+        "presentar una demanda",
+        "oferta y demanda"
+      ]
+    }
+  },
+  {
+    "id": "c1-193",
+    "languageCode": "es",
+    "word": "fallo",
+    "definition": "ruling, verdict; fault, failure",
+    "exampleSentence": "El fallo del tribunal fue unánime.",
+    "cefrLevel": "C1",
+    "category": "Law",
+    "synonyms": [
+      "sentencia",
+      "error"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A court ruling (fallar = to rule) and a mistake/malfunction ('fallo técnico', 'fallo humano').",
+      "collocations": [
+        "fallo judicial",
+        "fallo técnico"
+      ]
+    }
+  },
+  {
+    "id": "c1-194",
+    "languageCode": "es",
+    "word": "indemnización",
+    "definition": "compensation, severance pay",
+    "exampleSentence": "Recibió una indemnización por despido.",
+    "cefrLevel": "C1",
+    "category": "Law",
+    "synonyms": [
+      "compensación",
+      "resarcimiento"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "Compensation for damage or dismissal. Verb: indemnizar.",
+      "collocations": [
+        "indemnización por despido",
+        "reclamar una indemnización"
+      ]
+    }
+  },
+  {
+    "id": "c1-195",
+    "languageCode": "es",
+    "word": "litigio",
+    "definition": "litigation, legal dispute",
+    "exampleSentence": "Las dos empresas están en litigio desde 2020.",
+    "cefrLevel": "C1",
+    "category": "Law",
+    "synonyms": [
+      "pleito",
+      "contencioso"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A legal dispute; 'en litigio' = in dispute (also territories). pleito is more colloquial.",
+      "collocations": [
+        "en litigio",
+        "resolver un litigio"
+      ]
+    }
+  },
+  {
+    "id": "c1-196",
+    "languageCode": "es",
+    "word": "cláusula",
+    "definition": "clause",
+    "exampleSentence": "La cláusula de rescisión es muy alta.",
+    "cefrLevel": "C1",
+    "category": "Law",
+    "synonyms": [
+      "estipulación",
+      "condición"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "A contract clause; 'cláusula abusiva' = unfair term (huge in Spanish mortgage cases), 'cláusula suelo' = mortgage floor clause.",
+      "collocations": [
+        "cláusula abusiva",
+        "cláusula de rescisión"
+      ]
+    }
+  },
+  {
+    "id": "c1-197",
+    "languageCode": "es",
+    "word": "comicios",
+    "definition": "elections",
+    "exampleSentence": "Los comicios se celebrarán en mayo.",
+    "cefrLevel": "C1",
+    "category": "Politics",
+    "synonyms": [
+      "elecciones"
+    ],
+    "usage": {
+      "grammar": "m. pl.",
+      "note": "Formal/journalistic synonym of elecciones, always plural.",
+      "collocations": [
+        "celebrar comicios",
+        "comicios generales"
+      ]
+    }
+  },
+  {
+    "id": "c1-198",
+    "languageCode": "es",
+    "word": "escaño",
+    "definition": "seat (in parliament)",
+    "exampleSentence": "El partido perdió un escaño en Madrid.",
+    "cefrLevel": "C1",
+    "category": "Politics",
+    "synonyms": [
+      "acta",
+      "asiento"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A parliamentary seat; 'obtener escaño' = to be elected.",
+      "collocations": [
+        "obtener un escaño",
+        "reparto de escaños"
+      ]
+    }
+  },
+  {
+    "id": "c1-199",
+    "languageCode": "es",
+    "word": "soborno",
+    "definition": "bribe, bribery",
+    "exampleSentence": "Fue acusado de aceptar un soborno.",
+    "cefrLevel": "C1",
+    "category": "Law",
+    "synonyms": [
+      "cohecho",
+      "mordida"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A bribe; verb sobornar. Legal term: cohecho; Mexican slang: mordida.",
+      "collocations": [
+        "aceptar un soborno",
+        "intento de soborno"
+      ]
+    }
+  },
+  {
+    "id": "c1-200",
+    "languageCode": "es",
+    "word": "malversación",
+    "definition": "embezzlement, misappropriation",
+    "exampleSentence": "Lo juzgan por malversación de fondos públicos.",
+    "cefrLevel": "C1",
+    "category": "Law",
+    "synonyms": [
+      "desfalco",
+      "peculado"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "Misuse of (public) funds by those managing them — a recurring term in corruption news.",
+      "collocations": [
+        "malversación de fondos públicos"
+      ]
+    }
+  },
+  {
+    "id": "c1-201",
+    "languageCode": "es",
+    "word": "arancel",
+    "definition": "tariff, duty",
+    "exampleSentence": "El Gobierno impuso un arancel a las importaciones.",
+    "cefrLevel": "C1",
+    "category": "Finance",
+    "synonyms": [
+      "impuesto",
+      "tasa"
+    ],
+    "usage": {
+      "grammar": "m.",
+      "note": "A customs tariff; also an official fee scale (aranceles notariales). Adj. arancelario ('barreras arancelarias').",
+      "collocations": [
+        "imponer aranceles",
+        "guerra arancelaria"
+      ]
+    }
+  },
+  {
+    "id": "c1-202",
+    "languageCode": "es",
+    "word": "recesión",
+    "definition": "recession",
+    "exampleSentence": "Los expertos temen una recesión el próximo año.",
+    "cefrLevel": "C1",
+    "category": "Finance",
+    "synonyms": [
+      "crisis",
+      "contracción"
+    ],
+    "usage": {
+      "grammar": "f.",
+      "note": "Economic contraction (technically two quarters of negative growth); 'entrar en recesión'.",
+      "collocations": [
+        "entrar en recesión",
+        "recesión técnica"
+      ]
+    }
+  },
+  {
+    "id": "c1-203",
+    "languageCode": "es",
+    "word": "contraproducente",
+    "definition": "counterproductive",
+    "exampleSentence": "Castigarle sería contraproducente.",
+    "cefrLevel": "C1",
+    "category": "Business",
+    "synonyms": [
+      "perjudicial",
+      "dañino"
+    ],
+    "usage": {
+      "note": "Having the opposite of the intended effect; 'resultar contraproducente' is the typical frame.",
+      "collocations": [
+        "resultar contraproducente"
+      ]
+    }
+  },
+  {
+    "id": "c1-204",
+    "languageCode": "es",
+    "word": "desmesurado",
+    "definition": "excessive, disproportionate",
+    "exampleSentence": "Fue una reacción desmesurada.",
+    "cefrLevel": "C1",
+    "category": "Society",
+    "synonyms": [
+      "excesivo",
+      "desproporcionado"
+    ],
+    "usage": {
+      "note": "Out of all proportion (ambition, reaction, price). From mesura (moderation).",
+      "collocations": [
+        "ambición desmesurada",
+        "de forma desmesurada"
+      ]
+    }
+  },
+  {
+    "id": "c1-205",
+    "languageCode": "es",
+    "word": "fidedigno",
+    "definition": "reliable, trustworthy (source)",
+    "exampleSentence": "Necesitamos datos fidedignos para el informe.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "fiable",
+      "creíble"
+    ],
+    "usage": {
+      "note": "Formal 'fiable', used almost only of information and sources ('fuentes fidedignas').",
+      "collocations": [
+        "fuentes fidedignas",
+        "datos fidedignos"
+      ]
+    }
+  },
+  {
+    "id": "c1-206",
+    "languageCode": "es",
+    "word": "idóneo",
+    "definition": "ideal, most suitable",
+    "exampleSentence": "Es el candidato idóneo para el puesto.",
+    "cefrLevel": "C1",
+    "category": "Business",
+    "synonyms": [
+      "adecuado",
+      "apropiado"
+    ],
+    "usage": {
+      "note": "The right/ideal fit for a purpose ('el momento idóneo'); a step up from adecuado. Noun: idoneidad.",
+      "collocations": [
+        "el candidato idóneo",
+        "el momento idóneo"
+      ]
+    }
+  },
+  {
+    "id": "c1-207",
+    "languageCode": "es",
+    "word": "incipiente",
+    "definition": "incipient, emerging",
+    "exampleSentence": "Detectaron una incipiente recuperación económica.",
+    "cefrLevel": "C1",
+    "category": "Science",
+    "synonyms": [
+      "naciente",
+      "inicial"
+    ],
+    "usage": {
+      "note": "In its very early stage (a recovery, an illness, a beard). Often placed before the noun.",
+      "collocations": [
+        "una incipiente recuperación",
+        "en fase incipiente"
+      ]
+    }
+  },
+  {
+    "id": "c1-208",
+    "languageCode": "es",
+    "word": "lícito",
+    "definition": "lawful, legitimate",
+    "exampleSentence": "Es lícito protestar de forma pacífica.",
+    "cefrLevel": "C1",
+    "category": "Law",
+    "synonyms": [
+      "legal",
+      "legítimo"
+    ],
+    "usage": {
+      "note": "Allowed by law or morally acceptable ('¿es lícito preguntarse...?'). Opposite: ilícito.",
+      "collocations": [
+        "es lícito que",
+        "actividad ilícita"
+      ]
+    }
+  },
+  {
+    "id": "c1-209",
+    "languageCode": "es",
+    "word": "nocivo",
+    "definition": "harmful, noxious",
+    "exampleSentence": "El tabaco es nocivo para la salud.",
+    "cefrLevel": "C1",
+    "category": "Health",
+    "synonyms": [
+      "perjudicial",
+      "dañino"
+    ],
+    "usage": {
+      "note": "Harmful to health or the environment; 'nocivo para' is the frame. Formal; perjudicial is more general.",
+      "collocations": [
+        "nocivo para la salud",
+        "sustancias nocivas"
+      ]
+    }
+  },
+  {
+    "id": "c1-210",
+    "languageCode": "es",
+    "word": "obsoleto",
+    "definition": "obsolete, outdated",
+    "exampleSentence": "Ese sistema operativo ya es obsoleto.",
+    "cefrLevel": "C1",
+    "category": "Technology",
+    "synonyms": [
+      "anticuado",
+      "desfasado"
+    ],
+    "usage": {
+      "note": "No longer in use or superseded (technology, laws, ideas). 'quedarse obsoleto' = to become obsolete.",
+      "collocations": [
+        "quedarse obsoleto",
+        "tecnología obsoleta"
+      ]
+    }
+  },
+  {
+    "id": "c1-211",
+    "languageCode": "es",
+    "word": "palpable",
+    "definition": "palpable, tangible, evident",
+    "exampleSentence": "La tensión en la sala era palpable.",
+    "cefrLevel": "C1",
+    "category": "Emotions",
+    "synonyms": [
+      "evidente",
+      "tangible"
+    ],
+    "usage": {
+      "note": "So evident you can almost touch it (tension, results, improvement).",
+      "collocations": [
+        "tensión palpable",
+        "resultados palpables"
+      ]
+    }
+  },
+  {
+    "id": "c1-212",
+    "languageCode": "es",
+    "word": "precario",
+    "definition": "precarious, insecure",
+    "exampleSentence": "Tiene un empleo precario y mal pagado.",
+    "cefrLevel": "C1",
+    "category": "Society",
+    "synonyms": [
+      "inestable",
+      "inseguro"
+    ],
+    "usage": {
+      "note": "Insecure/poor in quality (jobs, health, balance). Noun precariedad ('precariedad laboral') — a key Spanish social issue.",
+      "collocations": [
+        "empleo precario",
+        "precariedad laboral"
+      ]
+    }
+  },
+  {
+    "id": "c1-213",
+    "languageCode": "es",
+    "word": "primordial",
+    "definition": "essential, of prime importance",
+    "exampleSentence": "La seguridad es primordial en este trabajo.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "fundamental",
+      "esencial"
+    ],
+    "usage": {
+      "note": "Of the highest priority; 'es primordial que' + subjunctive.",
+      "collocations": [
+        "de importancia primordial",
+        "es primordial que"
+      ]
+    }
+  },
+  {
+    "id": "c1-214",
+    "languageCode": "es",
+    "word": "reacio",
+    "definition": "reluctant, unwilling",
+    "exampleSentence": "Se mostró reacio a dar explicaciones.",
+    "cefrLevel": "C1",
+    "category": "Emotions",
+    "synonyms": [
+      "remiso",
+      "renuente"
+    ],
+    "usage": {
+      "grammar": "+ a",
+      "note": "'reacio a + noun/inf.' = reluctant to; 'mostrarse reacio' is the stock phrase. Similar to reticente.",
+      "collocations": [
+        "mostrarse reacio a",
+        "reacio al cambio"
+      ]
+    }
+  },
+  {
+    "id": "c1-215",
+    "languageCode": "es",
+    "word": "somero",
+    "definition": "brief, cursory, superficial",
+    "exampleSentence": "Hizo un análisis somero del problema.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "superficial",
+      "breve"
+    ],
+    "usage": {
+      "note": "Brief and without depth ('un repaso somero'); adverb someramente.",
+      "collocations": [
+        "un análisis somero",
+        "de forma somera"
+      ]
+    }
+  },
+  {
+    "id": "c1-216",
+    "languageCode": "es",
+    "word": "vertiginoso",
+    "definition": "dizzying, breakneck",
+    "exampleSentence": "La ciudad ha crecido a un ritmo vertiginoso.",
+    "cefrLevel": "C1",
+    "category": "Society",
+    "synonyms": [
+      "rapidísimo",
+      "acelerado"
+    ],
+    "usage": {
+      "note": "Of speed or change: dizzyingly fast ('ritmo vertiginoso', 'caída vertiginosa').",
+      "collocations": [
+        "ritmo vertiginoso",
+        "caída vertiginosa"
+      ]
+    }
+  },
+  {
+    "id": "c1-217",
+    "languageCode": "es",
+    "word": "asequible",
+    "definition": "affordable; attainable",
+    "exampleSentence": "Buscan una vivienda a un precio asequible.",
+    "cefrLevel": "C1",
+    "category": "Finance",
+    "synonyms": [
+      "económico",
+      "accesible"
+    ],
+    "usage": {
+      "note": "Affordable (prices) or achievable/accessible ('un objetivo asequible'). Opposite: inasequible.",
+      "collocations": [
+        "precio asequible",
+        "vivienda asequible"
+      ]
+    }
+  },
+  {
+    "id": "c1-218",
+    "languageCode": "es",
+    "word": "desfasado",
+    "definition": "outdated, out of touch",
+    "exampleSentence": "Sus ideas sobre la educación están desfasadas.",
+    "cefrLevel": "C1",
+    "category": "Technology",
+    "synonyms": [
+      "anticuado",
+      "obsoleto"
+    ],
+    "usage": {
+      "note": "Out of step with the times (people, ideas, data); obsoleto = no longer usable. Noun: desfase.",
+      "collocations": [
+        "datos desfasados",
+        "quedarse desfasado"
+      ]
+    }
+  },
+  {
+    "id": "c1-219",
+    "languageCode": "es",
+    "word": "polifacético",
+    "definition": "versatile, multi-talented",
+    "exampleSentence": "Es un artista polifacético: canta, pinta y escribe.",
+    "cefrLevel": "C1",
+    "category": "Arts",
+    "synonyms": [
+      "versátil",
+      "multifacético"
+    ],
+    "usage": {
+      "note": "Of people with many talents or roles; versátil works for objects too.",
+      "collocations": [
+        "un artista polifacético"
+      ]
+    }
+  },
+  {
+    "id": "c1-220",
+    "languageCode": "es",
+    "word": "implícito",
+    "definition": "implicit, implied",
+    "exampleSentence": "En su respuesta había una crítica implícita.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "tácito",
+      "sobreentendido"
+    ],
+    "usage": {
+      "note": "Implied without being stated; 'llevar implícito' = to carry implicitly. Opposite: explícito.",
+      "collocations": [
+        "de forma implícita",
+        "llevar implícito"
+      ]
+    }
+  },
+  {
+    "id": "c1-221",
+    "languageCode": "es",
+    "word": "inherente",
+    "definition": "inherent",
+    "exampleSentence": "El riesgo es inherente a cualquier inversión.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "intrínseco",
+      "propio"
+    ],
+    "usage": {
+      "grammar": "+ a",
+      "note": "'inherente a' = intrinsic to; formal register.",
+      "collocations": [
+        "inherente a",
+        "riesgo inherente"
+      ]
+    }
+  },
+  {
+    "id": "c1-222",
+    "languageCode": "es",
+    "word": "inaudito",
+    "definition": "unprecedented, outrageous",
+    "exampleSentence": "Es inaudito que nadie haya dimitido.",
+    "cefrLevel": "C1",
+    "category": "Society",
+    "synonyms": [
+      "insólito",
+      "increíble"
+    ],
+    "usage": {
+      "note": "Unheard of — often expressing outrage ('¡es inaudito!'). 'es inaudito que' + subjunctive.",
+      "collocations": [
+        "es inaudito que",
+        "algo inaudito"
+      ]
+    }
+  },
+  {
+    "id": "c1-223",
+    "languageCode": "es",
+    "word": "no obstante",
+    "definition": "however, nevertheless",
+    "exampleSentence": "El plan es bueno; no obstante, es caro.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "sin embargo",
+      "con todo"
+    ],
+    "usage": {
+      "note": "Formal 'sin embargo', typical of written reports and speeches. Also prepositional: 'no obstante lo anterior' = notwithstanding the above.",
+      "collocations": [
+        "no obstante,",
+        "no obstante lo anterior"
+      ]
+    }
+  },
+  {
+    "id": "c1-224",
+    "languageCode": "es",
+    "word": "a raíz de",
+    "definition": "as a result of, following",
+    "exampleSentence": "A raíz de la crisis, cambió de profesión.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "como consecuencia de",
+      "tras"
+    ],
+    "usage": {
+      "note": "Introduces the triggering event: 'as a result of / in the wake of'. Very common in journalism.",
+      "collocations": [
+        "a raíz de ello"
+      ]
+    }
+  },
+  {
+    "id": "c1-225",
+    "languageCode": "es",
+    "word": "en aras de",
+    "definition": "for the sake of, in the interest of",
+    "exampleSentence": "Renunció a su puesto en aras de la unidad del partido.",
+    "cefrLevel": "C1",
+    "category": "Politics",
+    "synonyms": [
+      "en pro de",
+      "en beneficio de"
+    ],
+    "usage": {
+      "note": "Formal 'for the sake of' a value or goal ('en aras de la transparencia / la paz').",
+      "collocations": [
+        "en aras de la transparencia",
+        "en aras de la paz"
+      ]
+    }
+  },
+  {
+    "id": "c1-226",
+    "languageCode": "es",
+    "word": "con creces",
+    "definition": "amply, more than enough",
+    "exampleSentence": "Superó las expectativas con creces.",
+    "cefrLevel": "C1",
+    "category": "Daily Life",
+    "synonyms": [
+      "sobradamente",
+      "de sobra"
+    ],
+    "usage": {
+      "note": "By a wide margin: 'cumplir / superar / compensar con creces'.",
+      "collocations": [
+        "superar con creces",
+        "compensar con creces"
+      ]
+    }
+  },
+  {
+    "id": "c1-227",
+    "languageCode": "es",
+    "word": "a todas luces",
+    "definition": "clearly, by any standard",
+    "exampleSentence": "La medida es a todas luces insuficiente.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "claramente",
+      "evidentemente"
+    ],
+    "usage": {
+      "note": "Emphatic 'obviously / by any measure', usually before an adjective of judgement.",
+      "collocations": [
+        "a todas luces insuficiente"
+      ]
+    }
+  },
+  {
+    "id": "c1-228",
+    "languageCode": "es",
+    "word": "de antemano",
+    "definition": "in advance, beforehand",
+    "exampleSentence": "Gracias de antemano por tu ayuda.",
+    "cefrLevel": "C1",
+    "category": "Daily Life",
+    "synonyms": [
+      "por adelantado",
+      "con antelación"
+    ],
+    "usage": {
+      "note": "Beforehand; 'gracias de antemano' = thanks in advance (emails). 'saber de antemano' = to know already.",
+      "collocations": [
+        "gracias de antemano",
+        "saber de antemano"
+      ]
+    }
+  },
+  {
+    "id": "c1-229",
+    "languageCode": "es",
+    "word": "en vilo",
+    "definition": "on tenterhooks, in suspense",
+    "exampleSentence": "La noticia tuvo al país en vilo toda la noche.",
+    "cefrLevel": "C1",
+    "category": "Emotions",
+    "synonyms": [
+      "en suspenso",
+      "con el alma en un hilo"
+    ],
+    "usage": {
+      "note": "'tener / mantener en vilo' = to keep in suspense; 'estar en vilo' = to be on edge.",
+      "collocations": [
+        "tener en vilo",
+        "mantener en vilo"
+      ]
+    }
+  },
+  {
+    "id": "c1-230",
+    "languageCode": "es",
+    "word": "a grandes rasgos",
+    "definition": "broadly speaking, in outline",
+    "exampleSentence": "A grandes rasgos, el proyecto va bien.",
+    "cefrLevel": "C1",
+    "category": "Academic",
+    "synonyms": [
+      "en líneas generales",
+      "grosso modo"
+    ],
+    "usage": {
+      "note": "In broad strokes, skipping detail — great for summarizing in meetings.",
+      "collocations": [
+        "explicar a grandes rasgos"
       ]
     }
   },

@@ -143,6 +143,11 @@ scripts/export-vocab.mjs  # regenerates the SQL/JSON seed from the TS data
   use a `finalizedRef` guard against double-finalize (would double-count XP).
 - Vocabulary `exampleSentence` **must contain the word** (often inflected) — the
   practice engine blanks the word out of its own example.
+- Word ids are **index-derived** (`b2-130` = 130th entry), and users' saved
+  progress is keyed by id — **only ever append** new words to the end of a
+  level file; inserting/reordering silently remaps everyone's portfolio. New
+  adjectives without a distinctive ending (and nouns that look like adjectives,
+  e.g. `-ado`/`-ido`) need an entry in `ADJ_OVERRIDES`/`NOUN_OVERRIDES` in `pos.ts`.
 - The `(app)` route-group dir name has literal parentheses; pass full paths.
 
 ## Backlog — prioritized improvements
@@ -157,6 +162,10 @@ the remaining follow-up.
    banked (`RAMP_FULL_AT = 0.5` → focus reaches target once half the sub-target
    vocab is banked). The old `targetWeight` distance-to-target sort is removed.
    Verified: a fresh B1→C1 user now gets B1 words first (was C1 "acotar").
+   **Backfill (2026-12):** once the focus passes a level, that level's unseen
+   words get `BACKFILL_SHARE` (2/3) of each session's fresh slots — otherwise
+   words added later to a mostly-banked level (the Dec B2 expansion) starve
+   until the target level runs dry. Existing B2→C1 user now gets ~7 B2 + 3 C1.
 
 2. ✅ **DONE — Onboarding helps choose a level.** Step 2 (`app/onboarding/
    page.tsx`) now shows the `CEFR_META` blurb under each level option and a

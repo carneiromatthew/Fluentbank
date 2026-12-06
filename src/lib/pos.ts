@@ -12,6 +12,9 @@ const NOUN_OVERRIDES = new Set<string>([
   "muestra", "prueba", "obra", "cita", "norma", "vacuna", "encuesta", "cuadro",
   "barrio", "recurso", "riesgo", "gasto", "ingreso", "residuo", "vínculo",
   "ejemplo", "consejo", "anuncio", "comercio", "estímulo",
+  // 2026-12 B2/C1 expansion (connectors fall back to the noun bucket too).
+  "malentendido", "jornada", "ambiente", "inconveniente", "entramado",
+  "a menudo", "no obstante",
 ]);
 
 /** Adjectives lacking a distinctive suffix (caught by override instead). */
@@ -23,6 +26,10 @@ const ADJ_OVERRIDES = new Set<string>([
   "perenne", "sucinto", "prolijo", "escueto", "perentorio", "ínfimo", "ecuánime",
   "altanero", "pusilánime", "magnánimo", "taciturno", "indómito", "recóndito",
   "aciago", "fortuito", "irrisorio", "baladí",
+  // 2026-12 B2/C1 expansion.
+  "harto", "dispuesto", "grave", "actual", "molesto", "ajeno", "escaso",
+  "complejo", "provisional", "fidedigno", "idóneo", "lícito", "obsoleto",
+  "precario", "primordial", "reacio", "somero", "implícito", "inaudito",
 ]);
 
 const ADJ_ENDING =

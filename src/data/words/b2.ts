@@ -1292,4 +1292,1397 @@ export const B2_WORDS: RawWord[] = [
       collocations: ["un final previsible", "totalmente previsible"],
     },
   },
+  // ── Expansion batch (2026-12): everyday-useful B2 — phrasal verbs, connectors,
+  // work/housing/money vocabulary and common false friends. APPEND ONLY: ids
+  // are index-derived, so inserting above would shift users' saved progress.
+  {
+    word: "aclarar", definition: "to clarify, to clear up", category: "Daily Life",
+    example: "Quiero aclarar un par de cosas antes de empezar.",
+    synonyms: ["explicar", "precisar"],
+    usage: {
+      note: "To clear up a doubt or misunderstanding; also literal 'to rinse' (hair, clothes) and 'aclararse' = to get one's head around something.",
+      examples: ["No me aclaro con este formulario."],
+      collocations: ["aclarar una duda", "aclarar un malentendido"],
+    },
+  },
+  {
+    word: "acostumbrarse", definition: "to get used to", category: "Daily Life",
+    example: "Me costó acostumbrarse al horario español.",
+    synonyms: ["habituarse", "adaptarse"],
+    usage: {
+      grammar: "reflexive, + a",
+      note: "'acostumbrarse a + noun/inf.' = to get used to; 'estar acostumbrado a' = to be used to. habituarse is more formal.",
+      examples: ["Ya me he acostumbrado a cenar tarde."],
+      collocations: ["acostumbrarse a algo", "estar acostumbrado a"],
+    },
+  },
+  {
+    word: "agradecer", definition: "to thank, to be grateful for", category: "Emotions",
+    example: "Quiero agradecer vuestra ayuda durante la mudanza.",
+    synonyms: ["dar las gracias"],
+    usage: {
+      grammar: "irregular: agradezco",
+      note: "Takes the THING as direct object: 'te agradezco la ayuda' (not 'por'). Very common in emails: 'Le agradecería que...' = I'd be grateful if...",
+      examples: ["Te agradezco mucho el detalle."],
+      collocations: ["agradecer la ayuda", "le agradecería que"],
+    },
+  },
+  {
+    word: "aguantar", definition: "to put up with, to stand, to bear", category: "Emotions",
+    example: "No puedo aguantar más este ruido.",
+    synonyms: ["soportar", "tolerar"],
+    usage: {
+      note: "Colloquial and very frequent: to stand/put up with (a person, heat, pain); also to hold (a weight, one's breath). soportar is slightly more formal.",
+      examples: ["Aguanta, que ya casi llegamos."],
+      collocations: ["no aguantar más", "aguantar la respiración", "aguantar el calor"],
+    },
+  },
+  {
+    word: "apoyar", definition: "to support, to back; to lean", category: "Society",
+    example: "Sus padres siempre la han querido apoyar en todo.",
+    synonyms: ["respaldar", "ayudar"],
+    usage: {
+      note: "To support (a person, idea, cause) or physically lean/rest something ('apoyar la cabeza'). Noun: apoyo.",
+      examples: ["Apoyó la bicicleta contra la pared."],
+      collocations: ["apoyar una propuesta", "apoyar a alguien"],
+    },
+  },
+  {
+    word: "arriesgarse", definition: "to take a risk, to dare", category: "Business",
+    example: "A veces hay que arriesgarse para crecer.",
+    synonyms: ["atreverse", "aventurarse"],
+    usage: {
+      grammar: "reflexive, + a",
+      note: "'arriesgarse a + inf.' = to risk doing; non-reflexive arriesgar = to put something at risk ('arriesgar la vida').",
+      examples: ["Se arriesgó a perderlo todo."],
+      collocations: ["arriesgarse a", "no querer arriesgarse"],
+    },
+  },
+  {
+    word: "aplazar", definition: "to postpone, to put off", category: "Business",
+    example: "Tuvieron que aplazar la reunión hasta el lunes.",
+    synonyms: ["posponer", "retrasar"],
+    usage: {
+      note: "To postpone to a later date (a meeting, exam, payment); posponer is a near-synonym. In Spain 'aplazar un pago' = defer a payment.",
+      examples: ["Aplazaron el partido por la lluvia."],
+      collocations: ["aplazar una reunión", "aplazar un pago"],
+    },
+  },
+  {
+    word: "atreverse", definition: "to dare", category: "Emotions",
+    example: "Nunca llegó a atreverse a decirle la verdad.",
+    synonyms: ["osar", "arriesgarse"],
+    usage: {
+      grammar: "reflexive, + a",
+      note: "'atreverse a + inf.' = to dare to do; '¡no te atrevas!' = don't you dare. Adjective: atrevido (daring, cheeky).",
+      examples: ["¿Te atreves a saltar?"],
+      collocations: ["atreverse a hacer algo", "no atreverse"],
+    },
+  },
+  {
+    word: "estropearse", definition: "to break down, to go wrong, to spoil", category: "Daily Life",
+    example: "El coche suele estropearse en invierno.",
+    synonyms: ["averiarse", "romperse"],
+    usage: {
+      grammar: "reflexive",
+      note: "Machines break down, food goes off, plans get ruined. Transitive estropear = to ruin ('estropear la sorpresa').",
+      examples: ["Se nos estropeó la lavadora."],
+      collocations: ["estropearse el coche", "estropear un plan"],
+    },
+  },
+  {
+    word: "cumplir", definition: "to fulfil, to carry out; to turn (an age)", category: "Daily Life",
+    example: "Siempre intenta cumplir sus promesas.",
+    synonyms: ["realizar", "acatar"],
+    usage: {
+      note: "To keep/fulfil (a promise, a rule, a deadline) and to turn an age ('cumplir 30 años'). 'cumplir con' = to meet (obligations).",
+      examples: ["Mañana cumplo cuarenta años."],
+      collocations: ["cumplir años", "cumplir una promesa", "cumplir con los requisitos"],
+    },
+  },
+  {
+    word: "darse cuenta", definition: "to realize, to notice", category: "Daily Life",
+    example: "Tardó una semana en darse cuenta del error.",
+    synonyms: ["percatarse", "notar"],
+    usage: {
+      grammar: "reflexive, + de",
+      note: "THE everyday verb for 'to realize': 'darse cuenta de que...'. NOT realizar (= to carry out). percatarse is the formal equivalent.",
+      examples: ["Me di cuenta de que había perdido las llaves."],
+      collocations: ["darse cuenta de algo", "sin darse cuenta"],
+    },
+  },
+  {
+    word: "desconfiar", definition: "to distrust, to be suspicious of", category: "Emotions",
+    example: "Es normal desconfiar de ofertas tan baratas.",
+    synonyms: ["sospechar", "recelar"],
+    usage: {
+      grammar: "+ de; accent: desconfío",
+      note: "'desconfiar de' = to distrust; opposite of confiar en. Adjective: desconfiado (wary).",
+      examples: ["Desconfío de la gente que no mira a los ojos."],
+      collocations: ["desconfiar de alguien"],
+    },
+  },
+  {
+    word: "despedir", definition: "to dismiss, to fire; to see off", category: "Business",
+    example: "La empresa va a despedir a cincuenta trabajadores.",
+    synonyms: ["echar", "cesar"],
+    usage: {
+      grammar: "e→i: despido",
+      note: "Two senses: to fire someone, and to see someone off. 'despedirse (de)' = to say goodbye. Noun: despido (dismissal).",
+      examples: ["Fuimos al aeropuerto a despedirla."],
+      collocations: ["despedir a un empleado", "despedirse de alguien"],
+    },
+  },
+  {
+    word: "encargarse", definition: "to take charge of, to see to", category: "Business",
+    example: "Marta va a encargarse de las reservas del hotel.",
+    synonyms: ["ocuparse", "hacerse cargo"],
+    usage: {
+      grammar: "reflexive, + de",
+      note: "'encargarse de algo' = to be responsible for / see to it. encargar (non-reflexive) = to order or commission something.",
+      examples: ["Me encargo yo de la cena."],
+      collocations: ["encargarse de algo", "encargar un pedido"],
+    },
+  },
+  {
+    word: "enterarse", definition: "to find out, to hear about", category: "Daily Life",
+    example: "Fue la última en enterarse de la noticia.",
+    synonyms: ["saber", "averiguar"],
+    usage: {
+      grammar: "reflexive, + de",
+      note: "To find out / get to know (news, gossip); 'no me entero' (colloq.) = I don't get it. averiguar = to find out by investigating.",
+      examples: ["Me enteré por la radio."],
+      collocations: ["enterarse de algo", "no enterarse de nada"],
+    },
+  },
+  {
+    word: "equivocarse", definition: "to be wrong, to make a mistake", category: "Daily Life",
+    example: "Todo el mundo puede equivocarse alguna vez.",
+    synonyms: ["errar", "confundirse"],
+    usage: {
+      grammar: "reflexive",
+      note: "To be mistaken / get it wrong; 'equivocarse de + noun' = to get the wrong X ('me equivoqué de tren').",
+      examples: ["Perdona, me he equivocado de número."],
+      collocations: ["equivocarse de", "si no me equivoco"],
+    },
+  },
+  {
+    word: "fijarse", definition: "to notice, to pay attention", category: "Daily Life",
+    example: "Hay que fijarse bien en los detalles.",
+    synonyms: ["observar", "notar"],
+    usage: {
+      grammar: "reflexive, + en",
+      note: "'fijarse en' = to notice/look closely at; '¡fíjate!' = just imagine / look at that. fijar (non-reflexive) = to fix/set (a date).",
+      examples: ["¿Te fijaste en su cara?"],
+      collocations: ["fijarse en algo", "fíjate que"],
+    },
+  },
+  {
+    word: "involucrarse", definition: "to get involved", category: "Society",
+    example: "Decidió involucrarse en la asociación de vecinos.",
+    synonyms: ["implicarse", "participar"],
+    usage: {
+      grammar: "reflexive, + en",
+      note: "To get (actively) involved in a cause or project; implicarse is near-identical. involucrar a alguien = to drag someone into something.",
+      examples: ["No quiero involucrarte en esto."],
+      collocations: ["involucrarse en un proyecto"],
+    },
+  },
+  {
+    word: "justificar", definition: "to justify", category: "Academic",
+    example: "No hay nada que pueda justificar ese comportamiento.",
+    synonyms: ["argumentar", "explicar"],
+    usage: {
+      note: "To justify or give grounds for; at work 'justificar una ausencia' = provide proof for an absence. Noun: justificante (written proof/receipt).",
+      examples: ["Justificó su decisión con datos."],
+      collocations: ["justificar una ausencia", "justificar una decisión"],
+    },
+  },
+  {
+    word: "lamentar", definition: "to regret, to be sorry about", category: "Emotions",
+    example: "Vas a lamentar no haber reservado antes.",
+    synonyms: ["sentir", "arrepentirse"],
+    usage: {
+      note: "Formal 'to be sorry/regret': 'lamento informarle que...'. In speech 'lo siento' is far more common. lamentarse = to complain/moan.",
+      examples: ["Lamentamos las molestias."],
+      collocations: ["lamentar las molestias", "lamentar una pérdida"],
+    },
+  },
+  {
+    word: "malgastar", definition: "to waste, to squander", category: "Finance",
+    example: "No quiero malgastar el dinero en caprichos.",
+    synonyms: ["derrochar", "desperdiciar"],
+    usage: {
+      note: "To waste (money, time, energy) on something not worth it; derrochar = to splash out; desperdiciar = to let go to waste (food, opportunity).",
+      examples: ["Malgastó toda la tarde en el móvil."],
+      collocations: ["malgastar el tiempo", "malgastar dinero"],
+    },
+  },
+  {
+    word: "negociar", definition: "to negotiate", category: "Business",
+    example: "Intentaremos negociar un precio más bajo.",
+    synonyms: ["pactar", "tratar"],
+    usage: {
+      note: "To negotiate (a price, salary, deal); also 'to trade/deal in'. Noun: negociación; a 'negocio' is a business.",
+      examples: ["Negociaron durante horas."],
+      collocations: ["negociar un acuerdo", "negociar el sueldo"],
+    },
+  },
+  {
+    word: "ocuparse", definition: "to deal with, to look after", category: "Daily Life",
+    example: "Alguien tiene que ocuparse de los niños.",
+    synonyms: ["encargarse", "atender"],
+    usage: {
+      grammar: "reflexive, + de",
+      note: "'ocuparse de' = to deal with / look after; close to encargarse de. ocupar = to occupy/take up (space, time).",
+      examples: ["Ya me ocupo yo del papeleo."],
+      collocations: ["ocuparse de algo", "ocuparse de alguien"],
+    },
+  },
+  {
+    word: "opinar", definition: "to think, to have an opinion", category: "Society",
+    example: "Me gustaría opinar sobre este tema.",
+    synonyms: ["pensar", "considerar"],
+    usage: {
+      note: "'¿Qué opinas de...?' = what do you think of...?; 'opinar que' + indicative. Slightly more deliberate than pensar.",
+      examples: ["Opino que deberíamos esperar."],
+      collocations: ["opinar sobre algo", "¿qué opinas?"],
+    },
+  },
+  {
+    word: "posponer", definition: "to postpone", category: "Business",
+    example: "Prefiero posponer la decisión una semana.",
+    synonyms: ["aplazar", "retrasar"],
+    usage: {
+      grammar: "irregular like poner: pospuse",
+      note: "To postpone; interchangeable with aplazar, slightly more formal. Conjugates exactly like poner.",
+      examples: ["Pospusieron el viaje por la huelga."],
+      collocations: ["posponer una cita", "posponer una decisión"],
+    },
+  },
+  {
+    word: "predecir", definition: "to predict, to forecast", category: "Science",
+    example: "Es imposible predecir el resultado.",
+    synonyms: ["pronosticar", "prever"],
+    usage: {
+      grammar: "irregular like decir: predigo",
+      note: "To predict; prever = to foresee and plan for; pronosticar is used for weather/forecasts.",
+      examples: ["Nadie predijo la crisis."],
+      collocations: ["predecir el futuro", "difícil de predecir"],
+    },
+  },
+  {
+    word: "quejarse", definition: "to complain", category: "Emotions",
+    example: "Siempre encuentra un motivo para quejarse.",
+    synonyms: ["protestar", "lamentarse"],
+    usage: {
+      grammar: "reflexive, + de",
+      note: "'quejarse de algo' = to complain about it (informally). For an official complaint use reclamar / poner una reclamación. Noun: queja.",
+      examples: ["Se quejó del ruido a los vecinos."],
+      collocations: ["quejarse de algo", "quejarse por todo"],
+    },
+  },
+  {
+    word: "recurrir", definition: "to resort to, to turn to; to appeal", category: "Law",
+    example: "Tuvo que recurrir a un préstamo para pagar la matrícula.",
+    synonyms: ["acudir", "apelar"],
+    usage: {
+      grammar: "+ a",
+      note: "'recurrir a' = to resort to / turn to (help, a loan, violence); legally 'recurrir una sentencia' = to appeal a ruling.",
+      examples: ["Recurrieron la multa."],
+      collocations: ["recurrir a alguien", "recurrir una multa"],
+    },
+  },
+  {
+    word: "reclamar", definition: "to claim, to demand; to complain formally", category: "Law",
+    example: "Puedes reclamar el dinero si el vuelo se retrasa.",
+    synonyms: ["exigir", "pedir"],
+    usage: {
+      note: "To demand/claim what you're owed (a refund, rights) or lodge a formal complaint. Noun: reclamación ('hoja de reclamaciones').",
+      examples: ["Reclamaron una subida salarial."],
+      collocations: ["reclamar un reembolso", "poner una reclamación"],
+    },
+  },
+  {
+    word: "reconocer", definition: "to recognize; to admit", category: "Daily Life",
+    example: "Hay que reconocer que tenía razón.",
+    synonyms: ["admitir", "identificar"],
+    usage: {
+      grammar: "irregular: reconozco",
+      note: "To recognize (a face) and — very commonly — to admit ('reconozco que me equivoqué'). Also to acknowledge (merit).",
+      examples: ["No te reconocí con barba."],
+      collocations: ["reconocer un error", "reconocer el mérito"],
+    },
+  },
+  {
+    word: "rechazar", definition: "to reject, to turn down", category: "Business",
+    example: "Decidió rechazar la oferta de trabajo.",
+    synonyms: ["denegar", "descartar"],
+    usage: {
+      note: "To reject/turn down (an offer, proposal, invitation, payment). Noun: rechazo. denegar = to deny officially (a visa, a request).",
+      examples: ["El banco rechazó la tarjeta."],
+      collocations: ["rechazar una oferta", "rechazar una propuesta"],
+    },
+  },
+  {
+    word: "relacionarse", definition: "to socialize, to interact; to be related", category: "Society",
+    example: "Le cuesta relacionarse con gente nueva.",
+    synonyms: ["tratar", "socializar"],
+    usage: {
+      grammar: "reflexive, + con",
+      note: "To mix/interact with people; also 'to be linked to' ('se relaciona con el estrés'). relacionar = to connect two things.",
+      examples: ["El insomnio se relaciona con la ansiedad."],
+      collocations: ["relacionarse con los demás"],
+    },
+  },
+  {
+    word: "renunciar", definition: "to give up, to resign, to waive", category: "Business",
+    example: "Prefirió renunciar a su puesto antes que mentir.",
+    synonyms: ["dimitir", "abandonar"],
+    usage: {
+      grammar: "+ a",
+      note: "'renunciar a' = to give up / renounce (a job, a right, a plan). dimitir = to resign specifically from a post (politics).",
+      examples: ["Renunció a la herencia."],
+      collocations: ["renunciar a un puesto", "renunciar a un derecho"],
+    },
+  },
+  {
+    word: "resolver", definition: "to solve, to resolve", category: "Daily Life",
+    example: "Necesitamos resolver este problema cuanto antes.",
+    synonyms: ["solucionar", "arreglar"],
+    usage: {
+      grammar: "o→ue; participle: resuelto",
+      note: "To solve/resolve (problems, doubts, conflicts); solucionar is near-identical. Participle is irregular: resuelto.",
+      examples: ["Ya está todo resuelto."],
+      collocations: ["resolver un problema", "resolver una duda"],
+    },
+  },
+  {
+    word: "sospechar", definition: "to suspect", category: "Law",
+    example: "Empezó a sospechar que algo no iba bien.",
+    synonyms: ["desconfiar", "intuir"],
+    usage: {
+      note: "'sospechar que' = to suspect that; 'sospechar de alguien' = to suspect someone. Noun: sospecha; person: sospechoso.",
+      examples: ["La policía sospecha del vecino."],
+      collocations: ["sospechar de alguien", "sospechar algo"],
+    },
+  },
+  {
+    word: "tener en cuenta", definition: "to take into account, to bear in mind", category: "Daily Life",
+    example: "Hay que tener en cuenta el coste del transporte.",
+    synonyms: ["considerar"],
+    usage: {
+      note: "To bear in mind / take into account; 'teniendo en cuenta que...' = considering that... Extremely common in speech and writing.",
+      examples: ["Ten en cuenta que cierran a las ocho."],
+      collocations: ["tener en cuenta que", "teniendo en cuenta"],
+    },
+  },
+  {
+    word: "tratarse de", definition: "to be about, to be a matter of", category: "Academic",
+    example: "En este caso parece tratarse de un simple error.",
+    synonyms: ["ser cuestión de"],
+    usage: {
+      grammar: "impersonal: se trata de",
+      note: "Impersonal: 'se trata de...' = it's about / it's a question of. Never has a personal subject — not 'el libro se trata de' (use 'el libro trata de').",
+      examples: ["No se trata de dinero, se trata de respeto."],
+      collocations: ["se trata de", "si se trata de"],
+    },
+  },
+  {
+    word: "valer la pena", definition: "to be worth it", category: "Daily Life",
+    example: "Este esfuerzo va a valer la pena.",
+    synonyms: ["merecer la pena", "compensar"],
+    usage: {
+      note: "To be worth it: 'vale la pena + inf.' = it's worth doing. In Spain 'merece la pena' is equally common.",
+      examples: ["No vale la pena discutir."],
+      collocations: ["vale la pena", "no vale la pena"],
+    },
+  },
+  {
+    word: "animar", definition: "to encourage, to cheer up", category: "Emotions",
+    example: "Sus amigos intentaron animar al equipo antes del partido.",
+    synonyms: ["alentar", "motivar"],
+    usage: {
+      note: "To cheer up or encourage ('animar a alguien a + inf.'); 'animarse' = to cheer up / decide to join in ('¿te animas?').",
+      examples: ["¿Te animas a venir esta noche?"],
+      collocations: ["animar a alguien a", "¡anímate!"],
+    },
+  },
+  {
+    word: "comprometerse", definition: "to commit oneself; to get engaged", category: "Society",
+    example: "No quiere comprometerse a nada todavía.",
+    synonyms: ["obligarse", "prometer"],
+    usage: {
+      grammar: "reflexive, + a / con",
+      note: "'comprometerse a + inf.' = to commit to doing; 'comprometerse con alguien' = to get engaged. Adj. comprometido = committed/engaged.",
+      examples: ["Se comprometieron en verano."],
+      collocations: ["comprometerse a hacer algo", "comprometerse con una causa"],
+    },
+  },
+  {
+    word: "convencer", definition: "to convince, to persuade", category: "Society",
+    example: "Me resulta difícil convencer a mi padre.",
+    synonyms: ["persuadir"],
+    usage: {
+      grammar: "irregular: convenzo",
+      note: "To convince; 'no me convence' = I'm not sold on it (of an idea, a dress). persuadir is more formal.",
+      examples: ["Ese plan no me convence."],
+      collocations: ["convencer a alguien de", "no acabar de convencer"],
+    },
+  },
+  {
+    word: "disculparse", definition: "to apologize", category: "Emotions",
+    example: "Debería disculparse por lo que dijo.",
+    synonyms: ["pedir perdón", "excusarse"],
+    usage: {
+      grammar: "reflexive, + por",
+      note: "'disculparse por algo' = to apologize for it; 'disculpe' = excuse me (polite). pedir perdón is warmer/more personal.",
+      examples: ["Se disculpó por el retraso."],
+      collocations: ["disculparse por algo", "disculpe las molestias"],
+    },
+  },
+  {
+    word: "enfrentarse", definition: "to face, to confront", category: "Society",
+    example: "Tendrá que enfrentarse a un rival muy duro.",
+    synonyms: ["afrontar", "encarar"],
+    usage: {
+      grammar: "reflexive, + a",
+      note: "'enfrentarse a' = to face/confront (a rival, a problem, a fine). afrontar is transitive and more about tackling a situation.",
+      examples: ["Se enfrenta a una multa de 600 euros."],
+      collocations: ["enfrentarse a un problema", "enfrentarse a alguien"],
+    },
+  },
+  {
+    word: "insistir", definition: "to insist", category: "Daily Life",
+    example: "No hace falta insistir, ya lo he entendido.",
+    synonyms: ["empeñarse", "porfiar"],
+    usage: {
+      grammar: "+ en",
+      note: "'insistir en + noun/inf.' (NOT 'insistir que' in careful Spanish): 'insistió en pagar'. empeñarse = to be stubbornly set on.",
+      examples: ["Insistió en pagar la cuenta."],
+      collocations: ["insistir en algo"],
+    },
+  },
+  {
+    word: "mantener", definition: "to maintain, to keep; to support financially", category: "Daily Life",
+    example: "Es importante mantener la calma.",
+    synonyms: ["conservar", "sostener"],
+    usage: {
+      grammar: "irregular like tener: mantengo",
+      note: "To keep (calm, contact, a position), to maintain (a machine) and to support financially ('mantener a una familia').",
+      examples: ["Mantiene a toda su familia con un sueldo."],
+      collocations: ["mantener la calma", "mantener el contacto"],
+    },
+  },
+  {
+    word: "adaptarse", definition: "to adapt, to adjust", category: "Society",
+    example: "Los niños suelen adaptarse rápido a los cambios.",
+    synonyms: ["acostumbrarse", "ajustarse"],
+    usage: {
+      grammar: "reflexive, + a",
+      note: "'adaptarse a' = to adapt to (a place, change); 'adaptar' = to adapt something (a text, a film version). Noun: adaptación.",
+      examples: ["Se adaptó enseguida al nuevo trabajo."],
+      collocations: ["adaptarse a los cambios", "adaptarse al entorno"],
+    },
+  },
+  {
+    word: "acordarse", definition: "to remember", category: "Daily Life",
+    example: "No consigo acordarme de su nombre.",
+    synonyms: ["recordar"],
+    usage: {
+      grammar: "o→ue; reflexive, + de",
+      note: "'acordarse de' = to remember (more colloquial than recordar, which takes a direct object: 'recuerdo su nombre').",
+      examples: ["¿Te acuerdas de aquel verano?"],
+      collocations: ["acordarse de algo", "si mal no me acuerdo"],
+    },
+  },
+  {
+    word: "agobiarse", definition: "to get overwhelmed, to feel stressed", category: "Emotions",
+    example: "Intenta no agobiarse con tantos exámenes.",
+    synonyms: ["estresarse", "angustiarse"],
+    usage: {
+      grammar: "reflexive",
+      note: "Spain-colloquial staple: to feel overwhelmed/suffocated by pressure, crowds or heat. Adj. agobiado; noun agobio ('¡qué agobio!').",
+      examples: ["No te agobies, hay tiempo."],
+      collocations: ["agobiarse con algo", "¡qué agobio!"],
+    },
+  },
+  {
+    word: "desahogarse", definition: "to vent, to let off steam", category: "Emotions",
+    example: "A veces solo necesitas desahogarse con un amigo.",
+    synonyms: ["liberarse", "explayarse"],
+    usage: {
+      grammar: "reflexive",
+      note: "To unburden oneself / vent emotions, often by talking or crying. Noun desahogo; 'vivir con desahogo' = to live comfortably (financially).",
+      examples: ["Lloró hasta desahogarse."],
+      collocations: ["desahogarse con alguien"],
+    },
+  },
+  {
+    word: "atender", definition: "to serve, to attend to, to pay attention", category: "Business",
+    example: "El médico no puede atender a más pacientes hoy.",
+    synonyms: ["ocuparse", "servir"],
+    usage: {
+      grammar: "e→ie: atiendo",
+      note: "To serve/attend to (customers, patients, calls) or pay attention in class. NOT 'to attend an event' — that's asistir a.",
+      examples: ["¿Le atienden ya?"],
+      collocations: ["atender al cliente", "atender una llamada"],
+    },
+  },
+  {
+    word: "cobrar", definition: "to charge; to get paid", category: "Finance",
+    example: "¿Cuánto te van a cobrar por la reparación?",
+    synonyms: ["percibir", "recaudar"],
+    usage: {
+      note: "From the seller's side: to charge ('me cobraron 20 €'); from the worker's: to get paid ('cobro a final de mes'). '¿Me cobra?' = can I pay?",
+      examples: ["Cobro el día uno de cada mes."],
+      collocations: ["cobrar el sueldo", "cobrar de más"],
+    },
+  },
+  {
+    word: "contratar", definition: "to hire; to take out (a service)", category: "Business",
+    example: "La tienda quiere contratar a dos dependientes.",
+    synonyms: ["emplear", "fichar"],
+    usage: {
+      note: "To hire staff or contract a service ('contratar un seguro / la fibra'). Noun: contrato; contratación = hiring.",
+      examples: ["Contratamos un seguro de viaje."],
+      collocations: ["contratar a alguien", "contratar un seguro"],
+    },
+  },
+  {
+    word: "solicitar", definition: "to apply for, to request", category: "Business",
+    example: "Puedes solicitar la beca hasta el viernes.",
+    synonyms: ["pedir", "requerir"],
+    usage: {
+      note: "Formal 'to request/apply for' (a job, visa, grant, appointment). Noun: solicitud (application form). In speech, pedir.",
+      examples: ["Solicitó un aplazamiento del pago."],
+      collocations: ["solicitar un empleo", "solicitar información"],
+    },
+  },
+  {
+    word: "tramitar", definition: "to process, to handle (paperwork)", category: "Business",
+    example: "Tardaron un mes en tramitar mi permiso de residencia.",
+    synonyms: ["gestionar", "diligenciar"],
+    usage: {
+      note: "To process or go through the official steps for a document (visa, licence, claim). Noun: trámite. Everyday bureaucratic verb in Spain.",
+      examples: ["Ya hemos tramitado la solicitud."],
+      collocations: ["tramitar un permiso", "tramitar una baja"],
+    },
+  },
+  {
+    word: "dejar de", definition: "to stop (doing), to quit", category: "Daily Life",
+    example: "Quiere dejar de fumar este año.",
+    synonyms: ["abandonar", "cesar de"],
+    usage: {
+      grammar: "+ infinitive",
+      note: "'dejar de + inf.' = to stop doing; 'no dejar de' = to keep on / not fail to ('no dejes de visitarlo').",
+      examples: ["Por fin ha dejado de llover."],
+      collocations: ["dejar de fumar", "no dejar de"],
+    },
+  },
+  {
+    word: "hacerse cargo", definition: "to take charge of, to take responsibility for", category: "Business",
+    example: "¿Quién va a hacerse cargo del perro en verano?",
+    synonyms: ["encargarse", "responsabilizarse"],
+    usage: {
+      grammar: "+ de",
+      note: "'hacerse cargo de' = to take on responsibility for (a task, costs, a person); 'me hago cargo' also = I understand (your situation).",
+      examples: ["La empresa se hace cargo de los gastos."],
+      collocations: ["hacerse cargo de los gastos", "me hago cargo"],
+    },
+  },
+  {
+    word: "trámite", definition: "procedure, formality, paperwork step", category: "Business",
+    example: "Solo falta un trámite para firmar el contrato.",
+    synonyms: ["gestión", "diligencia"],
+    usage: {
+      grammar: "m.",
+      note: "One bureaucratic step; plural 'los trámites' = the paperwork. 'de trámite' = routine/formality. Verb: tramitar.",
+      collocations: ["hacer un trámite", "trámites burocráticos"],
+    },
+  },
+  {
+    word: "malentendido", definition: "misunderstanding", category: "Society",
+    example: "Todo fue un malentendido sin importancia.",
+    synonyms: ["confusión", "equívoco"],
+    usage: {
+      grammar: "m.",
+      note: "A misunderstanding between people; 'aclarar un malentendido' = clear it up. equívoco is more formal.",
+      collocations: ["aclarar un malentendido", "un simple malentendido"],
+    },
+  },
+  {
+    word: "queja", definition: "complaint", category: "Society",
+    example: "Hemos recibido una queja de los vecinos.",
+    synonyms: ["reclamación", "protesta"],
+    usage: {
+      grammar: "f.",
+      note: "A complaint (informal or formal); reclamación is the official written one. Verb: quejarse.",
+      collocations: ["presentar una queja", "motivo de queja"],
+    },
+  },
+  {
+    word: "propuesta", definition: "proposal, suggestion", category: "Business",
+    example: "La propuesta fue aprobada por unanimidad.",
+    synonyms: ["proposición", "oferta"],
+    usage: {
+      grammar: "f.",
+      note: "A proposal/suggestion (business, political, romantic); from proponer. proposición is more formal/legal.",
+      collocations: ["hacer una propuesta", "rechazar una propuesta"],
+    },
+  },
+  {
+    word: "aumento", definition: "increase, rise", category: "Finance",
+    example: "Pidió un aumento de sueldo a su jefa.",
+    synonyms: ["subida", "incremento"],
+    usage: {
+      grammar: "m.",
+      note: "A rise/increase (in salary, prices, temperature); subida is the everyday equivalent, incremento the technical one.",
+      collocations: ["aumento de sueldo", "en aumento"],
+    },
+  },
+  {
+    word: "nómina", definition: "payslip; payroll", category: "Finance",
+    example: "Necesito mi última nómina para alquilar el piso.",
+    synonyms: ["salario", "sueldo"],
+    usage: {
+      grammar: "f.",
+      note: "The payslip (or the salary itself), and 'estar en nómina' = to be on the payroll. Landlords and banks ask for 'las tres últimas nóminas'.",
+      collocations: ["cobrar la nómina", "estar en nómina"],
+    },
+  },
+  {
+    word: "jubilación", definition: "retirement; pension", category: "Finance",
+    example: "Está ahorrando para la jubilación.",
+    synonyms: ["retiro", "pensión"],
+    usage: {
+      grammar: "f.",
+      note: "Retirement and also the pension itself. Verb jubilarse; person jubilado. 'jubilación anticipada' = early retirement.",
+      collocations: ["jubilación anticipada", "plan de jubilación"],
+    },
+  },
+  {
+    word: "alquiler", definition: "rent; renting", category: "Finance",
+    example: "El alquiler sube cada año en esta ciudad.",
+    synonyms: ["arrendamiento", "renta"],
+    usage: {
+      grammar: "m.",
+      note: "Both the act of renting and the monthly rent; 'de alquiler' = for rent/rented ('coche de alquiler'). Verb: alquilar.",
+      collocations: ["pagar el alquiler", "piso de alquiler"],
+    },
+  },
+  {
+    word: "hipoteca", definition: "mortgage", category: "Finance",
+    example: "Pidieron una hipoteca a treinta años.",
+    synonyms: ["préstamo hipotecario"],
+    usage: {
+      grammar: "f.",
+      note: "A mortgage; figuratively a long-term burden. Verb hipotecar (also = to compromise the future).",
+      collocations: ["pagar la hipoteca", "pedir una hipoteca"],
+    },
+  },
+  {
+    word: "préstamo", definition: "loan", category: "Finance",
+    example: "El banco le concedió un préstamo personal.",
+    synonyms: ["crédito"],
+    usage: {
+      grammar: "m.",
+      note: "A loan (of money or an object); 'pedir un préstamo' = take out a loan. crédito is a credit line. Verb: prestar.",
+      collocations: ["pedir un préstamo", "conceder un préstamo"],
+    },
+  },
+  {
+    word: "beca", definition: "scholarship, grant; paid internship", category: "Education",
+    example: "Consiguió una beca para estudiar en Italia.",
+    synonyms: ["ayuda", "subvención"],
+    usage: {
+      grammar: "f.",
+      note: "A study grant/scholarship; in Spain also a (low-paid) internship — a becario is an intern.",
+      collocations: ["solicitar una beca", "beca Erasmus"],
+    },
+  },
+  {
+    word: "carrera", definition: "university degree; career; race", category: "Education",
+    example: "Terminó la carrera de Derecho el año pasado.",
+    synonyms: ["licenciatura", "trayectoria"],
+    usage: {
+      grammar: "f.",
+      note: "Three senses: a degree course ('estudiar una carrera'), a professional career, and a race. Context decides.",
+      collocations: ["hacer la carrera", "carrera profesional"],
+    },
+  },
+  {
+    word: "plantilla", definition: "staff, workforce; template; insole", category: "Business",
+    example: "La plantilla está formada por cuarenta personas.",
+    synonyms: ["personal", "equipo"],
+    usage: {
+      grammar: "f.",
+      note: "In Spain: the workforce/staff and a sports squad; also a document template and a shoe insole.",
+      collocations: ["reducir la plantilla", "estar en plantilla"],
+    },
+  },
+  {
+    word: "ascenso", definition: "promotion; ascent", category: "Business",
+    example: "Después de cinco años le dieron un ascenso.",
+    synonyms: ["promoción", "subida"],
+    usage: {
+      grammar: "m.",
+      note: "A promotion at work, a team's promotion to a higher league, or a climb. Verb: ascender. Opposite: descenso.",
+      collocations: ["conseguir un ascenso", "ascenso a primera"],
+    },
+  },
+  {
+    word: "jornada", definition: "working day; day (of an event)", category: "Business",
+    example: "Trabaja a jornada completa desde enero.",
+    synonyms: ["día", "turno"],
+    usage: {
+      grammar: "f.",
+      note: "The working day/hours ('jornada completa / media jornada' = full/part time) and one day of a conference or league round.",
+      collocations: ["jornada completa", "media jornada", "jornada laboral"],
+    },
+  },
+  {
+    word: "desempleo", definition: "unemployment", category: "Society",
+    example: "El desempleo juvenil sigue siendo muy alto.",
+    synonyms: ["paro"],
+    usage: {
+      grammar: "m.",
+      note: "Unemployment (formal/statistical); in everyday Spain 'el paro' ('estar en paro' = to be unemployed).",
+      collocations: ["tasa de desempleo", "prestación por desempleo"],
+    },
+  },
+  {
+    word: "ambiente", definition: "atmosphere, mood; environment", category: "Society",
+    example: "En la oficina hay muy buen ambiente.",
+    synonyms: ["clima", "atmósfera"],
+    usage: {
+      grammar: "m.",
+      note: "The feel of a place or group ('buen ambiente' = good vibe); 'medio ambiente' = the natural environment.",
+      collocations: ["buen ambiente", "ambiente de trabajo"],
+    },
+  },
+  {
+    word: "entorno", definition: "surroundings, environment, setting", category: "Society",
+    example: "Creció en un entorno rural muy tranquilo.",
+    synonyms: ["medio", "contexto"],
+    usage: {
+      grammar: "m.",
+      note: "The surroundings/context someone lives in (social, family, work, digital); 'en el entorno de' = around (a figure).",
+      collocations: ["entorno familiar", "entorno laboral"],
+    },
+  },
+  {
+    word: "recuerdo", definition: "memory; souvenir", category: "Emotions",
+    example: "Guardo un recuerdo precioso de aquel viaje.",
+    synonyms: ["memoria", "souvenir"],
+    usage: {
+      grammar: "m.",
+      note: "A specific memory (memoria = the faculty of memory) and a souvenir; 'recuerdos a tu madre' = say hi to your mother.",
+      collocations: ["buenos recuerdos", "dar recuerdos a"],
+    },
+  },
+  {
+    word: "rato", definition: "a while, a short time", category: "Daily Life",
+    example: "Espérame un rato, ahora vuelvo.",
+    synonyms: ["momento", "tiempo"],
+    usage: {
+      grammar: "m.",
+      note: "An indefinite stretch of time: 'un rato' = a while; 'a ratos' = at times; 'ratos libres' = free time; 'pasar un buen rato' = have a good time.",
+      collocations: ["un buen rato", "a ratos", "ratos libres"],
+    },
+  },
+  {
+    word: "lío", definition: "mess, trouble, muddle", category: "Daily Life",
+    example: "Se ha armado un lío enorme con las reservas.",
+    synonyms: ["follón", "desorden", "embrollo"],
+    usage: {
+      grammar: "m.",
+      note: "Colloquial: a mess/confusion or trouble ('meterse en un lío'); also an affair. 'hacerse un lío' = to get mixed up.",
+      collocations: ["meterse en un lío", "hacerse un lío"],
+    },
+  },
+  {
+    word: "hecho", definition: "fact; event", category: "Academic",
+    example: "El hecho de que no llame me preocupa.",
+    synonyms: ["dato", "suceso"],
+    usage: {
+      grammar: "m.",
+      note: "A fact/event; 'el hecho de que' + subjunctive = the fact that. Also the participle of hacer. 'de hecho' = in fact.",
+      collocations: ["el hecho de que", "los hechos"],
+    },
+  },
+  {
+    word: "rasgo", definition: "trait, feature", category: "Society",
+    example: "La paciencia es su rasgo más admirable.",
+    synonyms: ["característica", "facción"],
+    usage: {
+      grammar: "m.",
+      note: "A feature/trait (of personality, a face, a style). 'a grandes rasgos' = broadly speaking.",
+      collocations: ["rasgo de carácter", "rasgos físicos"],
+    },
+  },
+  {
+    word: "apoyo", definition: "support, backing", category: "Society",
+    example: "Agradezco mucho tu apoyo en estos meses.",
+    synonyms: ["respaldo", "ayuda"],
+    usage: {
+      grammar: "m.",
+      note: "Emotional, political or practical support; 'en apoyo de' = in support of. Verb: apoyar.",
+      collocations: ["dar apoyo", "contar con el apoyo de"],
+    },
+  },
+  {
+    word: "confianza", definition: "trust, confidence", category: "Emotions",
+    example: "Tengo plena confianza en mi equipo.",
+    synonyms: ["fe", "seguridad"],
+    usage: {
+      grammar: "f.",
+      note: "Trust in others and self-confidence ('confianza en uno mismo'); 'de confianza' = trustworthy; 'tener confianza con' = be close to.",
+      collocations: ["confianza en sí mismo", "persona de confianza"],
+    },
+  },
+  {
+    word: "culpa", definition: "fault, blame; guilt", category: "Emotions",
+    example: "No fue culpa tuya, no te preocupes.",
+    synonyms: ["responsabilidad", "culpabilidad"],
+    usage: {
+      grammar: "f.",
+      note: "'tener la culpa' = to be to blame; 'echar la culpa a' = to blame someone; 'por culpa de' = because of (negative).",
+      collocations: ["tener la culpa", "echar la culpa", "por culpa de"],
+    },
+  },
+  {
+    word: "imprevisto", definition: "unexpected event, hitch", category: "Daily Life",
+    example: "Surgió un imprevisto y no pude venir.",
+    synonyms: ["contratiempo", "percance"],
+    usage: {
+      grammar: "m. (also adj.)",
+      note: "Something unforeseen that disrupts plans — the standard excuse: 'me ha surgido un imprevisto'. As adj.: unforeseen.",
+      collocations: ["surgir un imprevisto", "gastos imprevistos"],
+    },
+  },
+  {
+    word: "requisito", definition: "requirement, prerequisite", category: "Business",
+    example: "Hablar inglés es un requisito para el puesto.",
+    synonyms: ["condición", "exigencia"],
+    usage: {
+      grammar: "m.",
+      note: "A formal requirement (for a job, visa, course); 'cumplir los requisitos' = to meet the requirements.",
+      collocations: ["cumplir los requisitos", "requisito previo"],
+    },
+  },
+  {
+    word: "inconveniente", definition: "drawback, problem, objection", category: "Daily Life",
+    example: "El único inconveniente es que está lejos.",
+    synonyms: ["desventaja", "pega"],
+    usage: {
+      grammar: "m. (also adj.)",
+      note: "A drawback; 'no tengo inconveniente en...' = I don't mind... Polite and very common in requests.",
+      collocations: ["no hay inconveniente", "tener inconveniente en"],
+    },
+  },
+  {
+    word: "sede", definition: "headquarters, seat, venue", category: "Business",
+    example: "La sede de la empresa está en Madrid.",
+    synonyms: ["central", "oficina principal"],
+    usage: {
+      grammar: "f.",
+      note: "Headquarters of an organisation, seat of government, or host venue ('sede de los Juegos'). 'sede social' = registered office.",
+      collocations: ["sede central", "sede social"],
+    },
+  },
+  {
+    word: "reto", definition: "challenge", category: "Business",
+    example: "Aprender chino fue un gran reto para mí.",
+    synonyms: ["desafío"],
+    usage: {
+      grammar: "m.",
+      note: "A challenge to rise to; slightly more everyday than desafío. 'plantear un reto' = to pose a challenge. Verb: retar (to dare).",
+      collocations: ["un gran reto", "afrontar un reto"],
+    },
+  },
+  {
+    word: "meta", definition: "goal, aim; finish line", category: "Daily Life",
+    example: "Su meta es correr una maratón este año.",
+    synonyms: ["objetivo", "fin"],
+    usage: {
+      grammar: "f.",
+      note: "A personal goal/aim and the finish line of a race; objetivo is more neutral/business-like.",
+      collocations: ["alcanzar una meta", "fijarse una meta"],
+    },
+  },
+  {
+    word: "obstáculo", definition: "obstacle", category: "Daily Life",
+    example: "La burocracia es el mayor obstáculo.",
+    synonyms: ["impedimento", "barrera"],
+    usage: {
+      grammar: "m.",
+      note: "A physical or figurative obstacle; 'poner obstáculos' = to put obstacles in the way.",
+      collocations: ["superar un obstáculo", "poner obstáculos"],
+    },
+  },
+  {
+    word: "vivienda", definition: "housing, dwelling", category: "Society",
+    example: "El precio de la vivienda no para de subir.",
+    synonyms: ["casa", "hogar"],
+    usage: {
+      grammar: "f.",
+      note: "Formal/collective word for housing or a home (news, contracts); casa/piso in everyday speech. 'vivienda protegida' = social housing.",
+      collocations: ["acceso a la vivienda", "vivienda habitual"],
+    },
+  },
+  {
+    word: "inquilino", definition: "tenant", category: "Law",
+    example: "El inquilino debe avisar con un mes de antelación.",
+    synonyms: ["arrendatario"],
+    usage: {
+      note: "A tenant/renter; the landlord is el casero (colloq.) or el propietario/arrendador. Feminine: inquilina.",
+      collocations: ["derechos del inquilino"],
+    },
+  },
+  {
+    word: "trayecto", definition: "journey, route, trip", category: "Travel",
+    example: "El trayecto en tren dura dos horas.",
+    synonyms: ["recorrido", "viaje"],
+    usage: {
+      grammar: "m.",
+      note: "The stretch travelled between two points (a commute, a bus route); viaje is the whole trip.",
+      collocations: ["durante el trayecto", "trayecto de ida"],
+    },
+  },
+  {
+    word: "atasco", definition: "traffic jam; blockage", category: "Travel",
+    example: "Llegué tarde por un atasco en la autopista.",
+    synonyms: ["embotellamiento", "tráfico"],
+    usage: {
+      grammar: "m.",
+      note: "A traffic jam (Spain); also a blockage in a pipe. Verb: atascarse (to get stuck/blocked).",
+      collocations: ["quedarse en un atasco", "hora punta"],
+    },
+  },
+  {
+    word: "prejuicio", definition: "prejudice", category: "Society",
+    example: "Hay que luchar contra cualquier prejuicio racial.",
+    synonyms: ["estereotipo", "parcialidad"],
+    usage: {
+      grammar: "m.",
+      note: "A preconceived (usually negative) judgement. False friend alert: perjuicio = harm/damage.",
+      collocations: ["tener prejuicios", "sin prejuicios"],
+    },
+  },
+  {
+    word: "agotado", definition: "exhausted; sold out", category: "Health",
+    example: "Llegué a casa completamente agotado.",
+    synonyms: ["exhausto", "rendido"],
+    usage: {
+      note: "Of people: worn out; of products/tickets: sold out ('entradas agotadas'). From agotar (to use up).",
+      collocations: ["estar agotado", "entradas agotadas"],
+    },
+  },
+  {
+    word: "harto", definition: "fed up, sick of", category: "Emotions",
+    example: "Estoy harto de tanto ruido.",
+    synonyms: ["cansado", "hastiado"],
+    usage: {
+      grammar: "+ de",
+      note: "'estar harto de' = to be fed up with; 'hartarse de' = to get fed up / gorge on. Strong and very common in speech.",
+      collocations: ["estar harto de", "hasta el moño (colloq.)"],
+    },
+  },
+  {
+    word: "dispuesto", definition: "willing, ready; arranged", category: "Emotions",
+    example: "Está dispuesto a ayudar en lo que haga falta.",
+    synonyms: ["preparado", "decidido"],
+    usage: {
+      grammar: "+ a",
+      note: "'estar dispuesto a + inf.' = to be willing to; also 'arranged/laid out' (participle of disponer).",
+      collocations: ["estar dispuesto a", "poco dispuesto"],
+    },
+  },
+  {
+    word: "capaz", definition: "capable, able", category: "Business",
+    example: "Es capaz de hablar cinco idiomas.",
+    synonyms: ["hábil", "competente"],
+    usage: {
+      grammar: "plural: capaces",
+      note: "'ser capaz de + inf.' = to be able to; '¡es capaz de...!' can mean 'he's quite capable of (something bad)'. Colloq. 'capaz que...' (LatAm) = maybe.",
+      collocations: ["ser capaz de"],
+    },
+  },
+  {
+    word: "eficaz", definition: "effective", category: "Business",
+    example: "Es un remedio muy eficaz contra el dolor.",
+    synonyms: ["efectivo", "útil"],
+    usage: {
+      grammar: "plural: eficaces",
+      note: "Produces the intended effect; eficiente = achieves it without wasting resources. A medicine is eficaz, a worker can be both.",
+      collocations: ["medida eficaz", "tratamiento eficaz"],
+    },
+  },
+  {
+    word: "grave", definition: "serious, grave", category: "Health",
+    example: "Fue un accidente bastante grave.",
+    synonyms: ["serio", "importante"],
+    usage: {
+      note: "Serious (an illness, error, situation); 'estar grave' = to be seriously ill. Also 'low' of a voice/sound.",
+      collocations: ["herido grave", "error grave"],
+    },
+  },
+  {
+    word: "actual", definition: "current, present-day", category: "Society",
+    example: "La situación actual es muy distinta.",
+    synonyms: ["presente", "vigente"],
+    usage: {
+      note: "False friend: means current/present, NOT 'actual'. 'actually' = en realidad; 'actualmente' = currently.",
+      collocations: ["en la actualidad", "situación actual"],
+    },
+  },
+  {
+    word: "sensible", definition: "sensitive", category: "Emotions",
+    example: "Es una persona muy sensible a las críticas.",
+    synonyms: ["susceptible", "delicado"],
+    usage: {
+      note: "False friend: means sensitive, NOT 'sensible' (= sensato). 'piel sensible' = sensitive skin.",
+      collocations: ["sensible a", "piel sensible"],
+    },
+  },
+  {
+    word: "molesto", definition: "annoyed; annoying, bothersome", category: "Emotions",
+    example: "Estaba molesto porque nadie le avisó.",
+    synonyms: ["enfadado", "incómodo"],
+    usage: {
+      note: "With estar: annoyed/upset; with ser: annoying or uncomfortable ('un ruido molesto'). Milder than enfadado. Verb: molestar.",
+      collocations: ["estar molesto con", "un ruido molesto"],
+    },
+  },
+  {
+    word: "decepcionado", definition: "disappointed", category: "Emotions",
+    example: "Me siento decepcionado con el resultado.",
+    synonyms: ["desilusionado", "defraudado"],
+    usage: {
+      note: "Disappointed (false-friend trap: NOT 'deceived' = engañado). Verb decepcionar; noun decepción.",
+      collocations: ["sentirse decepcionado", "decepcionado con"],
+    },
+  },
+  {
+    word: "exigente", definition: "demanding", category: "Business",
+    example: "Tiene un jefe muy exigente.",
+    synonyms: ["estricto", "riguroso"],
+    usage: {
+      note: "Demanding (person, job, customer); positive or negative depending on context. From exigir.",
+      collocations: ["un cliente exigente", "exigente consigo mismo"],
+    },
+  },
+  {
+    word: "comprensivo", definition: "understanding, sympathetic", category: "Emotions",
+    example: "Mi profesora fue muy comprensiva conmigo.",
+    synonyms: ["tolerante", "empático"],
+    usage: {
+      note: "Understanding/sympathetic towards others. False friend: NOT 'comprehensive' (= exhaustivo/completo).",
+      collocations: ["ser comprensivo con"],
+    },
+  },
+  {
+    word: "coherente", definition: "consistent, coherent", category: "Academic",
+    example: "Su discurso no es coherente con sus actos.",
+    synonyms: ["consecuente", "lógico"],
+    usage: {
+      note: "Logically consistent, or acting in line with one's words ('ser coherente'). Opposite: incoherente.",
+      collocations: ["coherente con", "una postura coherente"],
+    },
+  },
+  {
+    word: "ajeno", definition: "someone else's; unaware of, alien to", category: "Society",
+    example: "No te metas en asuntos ajenos.",
+    synonyms: ["extraño", "de otro"],
+    usage: {
+      note: "Belonging to others ('lo ajeno'); 'ajeno a' = unaware of / unconnected to ('ajeno al peligro'). 'vergüenza ajena' = second-hand embarrassment.",
+      collocations: ["vergüenza ajena", "ajeno a"],
+    },
+  },
+  {
+    word: "llamativo", definition: "striking, eye-catching, flashy", category: "Arts",
+    example: "Llevaba un vestido muy llamativo.",
+    synonyms: ["vistoso", "chillón"],
+    usage: {
+      note: "Catches attention (colours, clothes, a headline, a fact); 'resulta llamativo que' = it's striking that.",
+      collocations: ["colores llamativos", "resulta llamativo"],
+    },
+  },
+  {
+    word: "escaso", definition: "scarce, limited, meagre", category: "Environment",
+    example: "El agua es un recurso escaso en la región.",
+    synonyms: ["insuficiente", "poco"],
+    usage: {
+      note: "Scarce/limited; before a noun 'escasos recursos' = limited means; 'andar escaso de' = to be short of. Noun: escasez.",
+      collocations: ["escasos recursos", "andar escaso de"],
+    },
+  },
+  {
+    word: "complejo", definition: "complex; (noun) complex, facility", category: "Academic",
+    example: "Es un tema más complejo de lo que parece.",
+    synonyms: ["complicado", "difícil"],
+    usage: {
+      note: "Adj.: complex/intricate. Noun: a hang-up ('tener complejo de...') or a facility ('complejo deportivo').",
+      collocations: ["un tema complejo", "tener complejos"],
+    },
+  },
+  {
+    word: "evidente", definition: "obvious, evident", category: "Academic",
+    example: "Era evidente que estaba nervioso.",
+    synonyms: ["obvio", "claro"],
+    usage: {
+      note: "Obvious; 'es evidente que' + indicative. 'poner en evidencia' = to expose / show up someone.",
+      collocations: ["es evidente que", "poner en evidencia"],
+    },
+  },
+  {
+    word: "razonable", definition: "reasonable", category: "Daily Life",
+    example: "Me parece un precio razonable.",
+    synonyms: ["sensato", "justo"],
+    usage: {
+      note: "Reasonable (price, request, person). From razón; sensato = sensible.",
+      collocations: ["precio razonable", "plazo razonable"],
+    },
+  },
+  {
+    word: "disponible", definition: "available", category: "Business",
+    example: "El producto ya está disponible en tiendas.",
+    synonyms: ["libre", "accesible"],
+    usage: {
+      note: "Available (products, people, time). Noun: disponibilidad ('disponibilidad inmediata' in job ads).",
+      collocations: ["estar disponible", "disponibilidad inmediata"],
+    },
+  },
+  {
+    word: "provisional", definition: "temporary, provisional", category: "Business",
+    example: "Nos han dado una solución provisional.",
+    synonyms: ["temporal", "transitorio"],
+    usage: {
+      note: "Temporary until something definitive arrives ('carné provisional', 'lista provisional'). Opposite: definitivo.",
+      collocations: ["de forma provisional", "solución provisional"],
+    },
+  },
+  {
+    word: "eficiente", definition: "efficient", category: "Business",
+    example: "Necesitamos un sistema más eficiente.",
+    synonyms: ["productivo", "eficaz"],
+    usage: {
+      note: "Gets results without wasting time/resources; eficaz only means it works. Noun: eficiencia ('eficiencia energética').",
+      collocations: ["eficiente energéticamente", "uso eficiente"],
+    },
+  },
+  {
+    word: "fiable", definition: "reliable, trustworthy", category: "Technology",
+    example: "No es una fuente muy fiable.",
+    synonyms: ["seguro", "confiable"],
+    usage: {
+      note: "Reliable (sources, machines, people); confiable is the LatAm-preferred equivalent. Noun: fiabilidad.",
+      collocations: ["fuente fiable", "poco fiable"],
+    },
+  },
+  {
+    word: "sin embargo", definition: "however, nevertheless", category: "Academic",
+    example: "Estudió mucho; sin embargo, suspendió.",
+    synonyms: ["no obstante", "aun así"],
+    usage: {
+      note: "The standard 'however', usually set off by commas/semicolon. More formal than pero; no obstante is more formal still.",
+      collocations: ["; sin embargo,"],
+    },
+  },
+  {
+    word: "además", definition: "besides, furthermore, also", category: "Academic",
+    example: "Es barato y, además, está cerca.",
+    synonyms: ["también", "asimismo"],
+    usage: {
+      note: "Adds a further point; 'además de + noun/inf.' = as well as / apart from ('además de caro, es feo').",
+      collocations: ["además de", "y además"],
+    },
+  },
+  {
+    word: "en cambio", definition: "on the other hand, whereas", category: "Academic",
+    example: "A él le encanta el mar; a mí, en cambio, me gusta la montaña.",
+    synonyms: ["por el contrario", "mientras que"],
+    usage: {
+      note: "Contrasts two people/things; softer than sin embargo (no surprise implied). 'a cambio (de)' = in exchange (for) — different!",
+      collocations: ["en cambio", "a cambio de"],
+    },
+  },
+  {
+    word: "de hecho", definition: "in fact, actually", category: "Academic",
+    example: "No es caro; de hecho, es bastante barato.",
+    synonyms: ["en realidad", "efectivamente"],
+    usage: {
+      note: "Reinforces or corrects with a fact — the natural translation of 'actually' in many contexts.",
+      collocations: ["de hecho,"],
+    },
+  },
+  {
+    word: "a pesar de", definition: "despite, in spite of", category: "Academic",
+    example: "Salimos a pesar de la lluvia.",
+    synonyms: ["pese a", "aunque"],
+    usage: {
+      note: "'a pesar de + noun/inf.'; 'a pesar de que' + indicative (fact) or subjunctive (concession). pese a is more formal.",
+      collocations: ["a pesar de todo", "a pesar de que"],
+    },
+  },
+  {
+    word: "por lo tanto", definition: "therefore, so", category: "Academic",
+    example: "Ha llovido mucho; por lo tanto, el partido se cancela.",
+    synonyms: ["por consiguiente", "así que"],
+    usage: {
+      note: "Introduces a logical consequence; more formal than así que, less than por consiguiente. Also 'por tanto'.",
+      collocations: ["por lo tanto,"],
+    },
+  },
+  {
+    word: "aun así", definition: "even so, still", category: "Academic",
+    example: "Estaba cansado y, aun así, siguió trabajando.",
+    synonyms: ["sin embargo", "con todo"],
+    usage: {
+      note: "Even so / nonetheless, after mentioning an obstacle. 'aun' without accent = even; 'aún' with accent = still/yet.",
+      collocations: ["y aun así"],
+    },
+  },
+  {
+    word: "en cuanto", definition: "as soon as; as for", category: "Daily Life",
+    example: "Te llamo en cuanto llegue a casa.",
+    synonyms: ["tan pronto como", "nada más"],
+    usage: {
+      grammar: "+ subjunctive (future)",
+      note: "'en cuanto' + subjunctive = as soon as (future); 'en cuanto a' = as for / regarding ('en cuanto al precio...').",
+      collocations: ["en cuanto pueda", "en cuanto a"],
+    },
+  },
+  {
+    word: "a menudo", definition: "often", category: "Daily Life",
+    example: "Nos vemos a menudo los fines de semana.",
+    synonyms: ["con frecuencia", "frecuentemente"],
+    usage: {
+      note: "Often — sounds natural and slightly more elegant than 'muchas veces'. Never 'a menuda'.",
+      collocations: ["muy a menudo"],
+    },
+  },
+  {
+    word: "en realidad", definition: "actually, in reality", category: "Daily Life",
+    example: "En realidad no me apetece salir.",
+    synonyms: ["realmente", "de hecho"],
+    usage: {
+      note: "The go-to for 'actually' when correcting an impression ('actualmente' = currently — a classic false friend).",
+      collocations: ["en realidad,"],
+    },
+  },
+  {
+    word: "incluso", definition: "even, including", category: "Daily Life",
+    example: "Trabaja incluso los domingos.",
+    synonyms: ["hasta", "aun"],
+    usage: {
+      note: "'even' for something surprising ('incluso él lo sabía'); 'ni siquiera' = not even. hasta is a colloquial equivalent.",
+      collocations: ["incluso si", "e incluso"],
+    },
+  },
+  {
+    word: "a medida que", definition: "as (gradually), as … progressively", category: "Academic",
+    example: "A medida que pasa el tiempo, todo mejora.",
+    synonyms: ["conforme", "según"],
+    usage: {
+      note: "Two things progressing together: 'a medida que crece, ...'. Present/past = indicative; future = subjunctive. 'a medida' = custom-made.",
+      collocations: ["a medida que avanza"],
+    },
+  },
+  {
+    word: "medir", definition: "to measure; to weigh (words)", category: "Science",
+    example: "Hay que medir bien cada palabra en una entrevista.",
+    synonyms: ["calcular", "evaluar"],
+    usage: {
+      grammar: "e→i: mido",
+      note: "To measure (size, height: '¿cuánto mides?'); 'medir las palabras' = to choose words carefully; 'medirse con' = to take on (a rival).",
+      examples: ["Mide casi dos metros."],
+      collocations: ["medir las palabras", "medir el impacto"],
+    },
+  },
+  {
+    word: "probar", definition: "to try, to taste; to try on; to prove", category: "Daily Life",
+    example: "¿Puedo probar el vino antes de pedirlo?",
+    synonyms: ["intentar", "degustar"],
+    usage: {
+      grammar: "o→ue: pruebo",
+      note: "To try/taste (food), test (a product); 'probarse' = to try on clothes; also to prove (a fact). 'probar a + inf.' = to try doing.",
+      examples: ["Me probé tres pantalones."],
+      collocations: ["probar suerte", "probarse ropa"],
+    },
+  },
+  {
+    word: "molestar", definition: "to bother, to disturb", category: "Daily Life",
+    example: "Perdona, no quería molestar.",
+    synonyms: ["fastidiar", "incomodar"],
+    usage: {
+      note: "To bother/annoy; works like gustar ('me molesta el humo'). 'No molestar' = Do not disturb; '¿le molesta si...?' = do you mind if...?",
+      examples: ["¿Te molesta si abro la ventana?"],
+      collocations: ["no molestar", "¿te molesta si...?"],
+    },
+  },
+  {
+    word: "echar", definition: "to throw; to throw out; to pour", category: "Daily Life",
+    example: "Lo van a echar del bar si sigue gritando.",
+    synonyms: ["tirar", "expulsar"],
+    usage: {
+      note: "Hugely polysemic: throw, kick out, pour, post ('echar una carta'), sack. 'echar una mano' = give a hand; 'echar de menos' = to miss.",
+      examples: ["¿Me echas una mano con la mudanza?"],
+      collocations: ["echar una mano", "echar un vistazo", "echar la culpa"],
+    },
+  },
+  {
+    word: "ponerse", definition: "to become (temporarily); to put on", category: "Emotions",
+    example: "Suele ponerse nervioso antes de hablar en público.",
+    synonyms: ["volverse", "quedarse"],
+    usage: {
+      grammar: "irregular: me pongo, me puse",
+      note: "Sudden/temporary change of state: 'ponerse rojo / triste / enfermo'. Also to put on clothes and 'ponerse a + inf.' = to start doing.",
+      examples: ["Se puso a llorar."],
+      collocations: ["ponerse nervioso", "ponerse a + inf."],
+    },
+  },
+  {
+    word: "volverse", definition: "to become (lasting change); to turn around", category: "Society",
+    example: "Con la fama puede volverse muy arrogante.",
+    synonyms: ["convertirse", "hacerse"],
+    usage: {
+      grammar: "o→ue; reflexive",
+      note: "A deeper, often involuntary change of character: 'volverse loco / egoísta'. ponerse = temporary; hacerse = through effort.",
+      examples: ["Se ha vuelto muy desconfiado."],
+      collocations: ["volverse loco"],
+    },
+  },
+  {
+    word: "quedarse", definition: "to stay; to end up; to keep", category: "Daily Life",
+    example: "Esta noche prefiere quedarse en casa.",
+    synonyms: ["permanecer"],
+    usage: {
+      grammar: "reflexive",
+      note: "To stay; to end up in a state ('quedarse sin batería / dormido'); 'quedarse con' = to keep. Different from quedar (to meet up).",
+      examples: ["Me quedé sin batería."],
+      collocations: ["quedarse sin", "quedarse con algo", "quedarse dormido"],
+    },
+  },
+  {
+    word: "fracasar", definition: "to fail", category: "Business",
+    example: "Nadie quiere fracasar en su primer negocio.",
+    synonyms: ["frustrarse", "malograrse"],
+    usage: {
+      note: "To fail (a plan, project, person). Not for exams — that's suspender. Noun: fracaso.",
+      examples: ["El proyecto fracasó por falta de fondos."],
+      collocations: ["fracasar en el intento"],
+    },
+  },
+  {
+    word: "comportamiento", definition: "behaviour, conduct", category: "Society",
+    example: "Su comportamiento en la reunión fue impecable.",
+    synonyms: ["conducta", "actitud"],
+    usage: {
+      grammar: "m.",
+      note: "Behaviour of people, animals or systems; conducta is more formal/moral. Verb: comportarse.",
+      collocations: ["mal comportamiento", "comportamiento del mercado"],
+    },
+  },
 ];
