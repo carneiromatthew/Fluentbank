@@ -133,6 +133,10 @@ scripts/export-vocab.mjs  # regenerates the SQL/JSON seed from the TS data
 - Vercel CLI is authenticated (`carneiromateus12-3618`); project is linked
   (`.vercel/` gitignored). Deploy: `npx vercel deploy --prod --yes`. Zero-config
   (no env vars needed for the local-first build).
+  **`--prod` deploys are NOT auto-aliased to fluentbank.vercel.app** (found
+  2026-12: the alias was still on a 55-day-old build). After deploying, run
+  `npx vercel alias set <deployment-url> fluentbank.vercel.app` and confirm with
+  `npx vercel inspect fluentbank.vercel.app`.
 - Git remote `origin` → GitHub; push with `git push origin main` (Git Credential
   Manager has auth). End commit messages with the Co-Authored-By trailer.
 
