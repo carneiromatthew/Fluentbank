@@ -103,11 +103,15 @@ function buildSynonymDistractors(word: VocabularyWord, pool: VocabularyWord[]): 
   const candidates = pool.filter(
     (w) => w.id !== word.id && !word.synonyms.includes(w.word),
   );
-  const picks = sample(candidates, 6);
+  // Any of the target's own synonyms would be a second correct answer (and
+  // synonyms[0] is the answer itself), so a distractor may never match one.
+  const taken = new Set([word.word, ...word.synonyms].map((s) => s.toLowerCase()));
   const out: string[] = [];
-  for (const w of picks) {
+  for (const w of shuffle(candidates)) {
     const opt = w.synonyms[0] ?? w.word;
-    if (!out.includes(opt) && opt !== word.word) out.push(opt);
+    if (taken.has(opt.toLowerCase())) continue;
+    taken.add(opt.toLowerCase());
+    out.push(opt);
     if (out.length === 3) break;
   }
   return out;

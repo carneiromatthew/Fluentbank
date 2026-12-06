@@ -1233,4 +1233,1054 @@ export const C1_WORDS: RawWord[] = [
       collocations: ["una negativa tajante", "un tono tajante"],
     },
   },
+  // ── Expansion batch (2026-12): C1 verbs of argument and procedure, law/
+  // politics/economy nouns, precise adjectives and formal connectors.
+  // APPEND ONLY: ids are index-derived.
+  {
+    word: "agilizar", definition: "to speed up, to streamline", category: "Business",
+    example: "La nueva plataforma busca agilizar los trámites.",
+    synonyms: ["acelerar", "simplificar"],
+    usage: {
+      note: "To make a process quicker and less cumbersome (procedures, payments, justice). acelerar is plain speed; agilizar implies removing friction.",
+      examples: ["Agilizaron la entrega de los pedidos."],
+      collocations: ["agilizar los trámites", "agilizar el proceso"],
+    },
+  },
+  {
+    word: "acarrear", definition: "to entail, to bring about (usually negative)", category: "Society",
+    example: "Esa decisión puede acarrear graves consecuencias.",
+    synonyms: ["conllevar", "ocasionar"],
+    usage: {
+      note: "To bring with it (problems, costs, consequences) — mostly negative. Literal sense: to haul/carry. conllevar is neutral.",
+      examples: ["La sequía acarreó pérdidas millonarias."],
+      collocations: ["acarrear consecuencias", "acarrear problemas"],
+    },
+  },
+  {
+    word: "conllevar", definition: "to entail, to involve", category: "Academic",
+    example: "Todo cambio suele conllevar cierto riesgo.",
+    synonyms: ["implicar", "suponer"],
+    usage: {
+      note: "Neutral 'to entail/carry with it' — a register step up from implicar/suponer. Very frequent in formal writing.",
+      examples: ["El puesto conlleva mucha responsabilidad."],
+      collocations: ["conllevar un riesgo", "conllevar un coste"],
+    },
+  },
+  {
+    word: "atribuir", definition: "to attribute, to ascribe", category: "Academic",
+    example: "Es difícil atribuir el éxito a una sola causa.",
+    synonyms: ["achacar", "imputar"],
+    usage: {
+      grammar: "-uir: atribuyo",
+      note: "To attribute (a cause, authorship, quality) to something; also to assign powers ('atribuir competencias'). achacar = blame-tinged.",
+      examples: ["Se le atribuye el cuadro a Goya."],
+      collocations: ["atribuir la culpa", "atribuir competencias"],
+    },
+  },
+  {
+    word: "achacar", definition: "to blame, to put down to", category: "Society",
+    example: "Suelen achacar el fracaso a la mala suerte.",
+    synonyms: ["atribuir", "imputar"],
+    usage: {
+      note: "To put something (usually negative) down to a cause or person, often unfairly: 'achacar algo a alguien'.",
+      examples: ["Achacó el retraso al tráfico."],
+      collocations: ["achacar la culpa a", "achacar algo a"],
+    },
+  },
+  {
+    word: "aunar", definition: "to combine, to pool, to unite", category: "Society",
+    example: "Hay que aunar esfuerzos para salir de la crisis.",
+    synonyms: ["unir", "conjugar"],
+    usage: {
+      grammar: "accent: aúno, aúnan",
+      note: "To bring together (efforts, wills, qualities); 'aunar esfuerzos' is the near-fixed phrase. Note the written accent in aúna.",
+      examples: ["Su obra aúna tradición y modernidad."],
+      collocations: ["aunar esfuerzos", "aunar voluntades"],
+    },
+  },
+  {
+    word: "cerciorarse", definition: "to make sure, to ascertain", category: "Academic",
+    example: "Antes de firmar conviene cerciorarse de cada cláusula.",
+    synonyms: ["asegurarse", "comprobar"],
+    usage: {
+      grammar: "reflexive, + de",
+      note: "Formal 'asegurarse de': to make certain by checking. 'cerciorarse de que' + indicative.",
+      examples: ["Se cercioró de que la puerta estaba cerrada."],
+      collocations: ["cerciorarse de que"],
+    },
+  },
+  {
+    word: "constar", definition: "to be on record, to be stated; to consist of", category: "Law",
+    example: "Quiero que conste en acta mi desacuerdo.",
+    synonyms: ["figurar", "componerse"],
+    usage: {
+      note: "'constar en' = to appear/be recorded in (a document); 'me consta que' = I know for a fact; 'constar de' = to consist of.",
+      examples: ["El curso consta de tres módulos."],
+      collocations: ["que conste", "me consta que", "constar de"],
+    },
+  },
+  {
+    word: "contrarrestar", definition: "to counteract, to offset", category: "Science",
+    example: "El fármaco ayuda a contrarrestar los efectos secundarios.",
+    synonyms: ["compensar", "neutralizar"],
+    usage: {
+      note: "To counter or offset an effect (side effects, inflation, a campaign). compensar = to make up for.",
+      examples: ["Contrarrestaron la subida con descuentos."],
+      collocations: ["contrarrestar los efectos", "contrarrestar una tendencia"],
+    },
+  },
+  {
+    word: "desempeñar", definition: "to perform, to carry out (a role)", category: "Business",
+    example: "Va a desempeñar el cargo de directora financiera.",
+    synonyms: ["ejercer", "realizar"],
+    usage: {
+      note: "To hold/perform (a post, function, role): 'desempeñar un papel fundamental'. Noun: desempeño (performance).",
+      examples: ["Desempeñó un papel clave en las negociaciones."],
+      collocations: ["desempeñar un papel", "desempeñar un cargo"],
+    },
+  },
+  {
+    word: "desestimar", definition: "to dismiss, to reject (a claim)", category: "Law",
+    example: "El juez decidió desestimar la demanda.",
+    synonyms: ["rechazar", "denegar"],
+    usage: {
+      note: "Legal/administrative: to dismiss (a claim, appeal, proposal). Also 'to underestimate' is subestimar — don't confuse.",
+      examples: ["Desestimaron el recurso por falta de pruebas."],
+      collocations: ["desestimar una demanda", "desestimar un recurso"],
+    },
+  },
+  {
+    word: "divulgar", definition: "to disclose; to popularize", category: "Science",
+    example: "No está autorizado a divulgar esa información.",
+    synonyms: ["difundir", "revelar"],
+    usage: {
+      note: "To make known (secrets, data) or to popularize knowledge ('divulgar la ciencia'). divulgación científica = popular science.",
+      examples: ["Divulgó los datos sin permiso."],
+      collocations: ["divulgar información", "divulgación científica"],
+    },
+  },
+  {
+    word: "entorpecer", definition: "to hinder, to obstruct", category: "Business",
+    example: "La burocracia puede entorpecer cualquier proyecto.",
+    synonyms: ["obstaculizar", "dificultar"],
+    usage: {
+      grammar: "irregular: entorpezco",
+      note: "To get in the way of, slow down (an investigation, traffic, progress). obstaculizar is near-identical; dificultar = make harder.",
+      examples: ["Las obras entorpecen el tráfico."],
+      collocations: ["entorpecer la investigación", "entorpecer el tráfico"],
+    },
+  },
+  {
+    word: "erradicar", definition: "to eradicate, to stamp out", category: "Society",
+    example: "El objetivo es erradicar la pobreza extrema.",
+    synonyms: ["eliminar", "extirpar"],
+    usage: {
+      note: "To wipe out completely (diseases, poverty, violence). Noun: erradicación.",
+      examples: ["Erradicaron la enfermedad en una década."],
+      collocations: ["erradicar la pobreza", "erradicar la violencia"],
+    },
+  },
+  {
+    word: "escatimar", definition: "to skimp on, to spare", category: "Finance",
+    example: "No hay que escatimar en seguridad.",
+    synonyms: ["racanear", "regatear"],
+    usage: {
+      note: "Mostly negative: 'no escatimar (en) esfuerzos/gastos' = to spare no effort/expense.",
+      examples: ["No escatimaron en detalles."],
+      collocations: ["no escatimar esfuerzos", "escatimar en gastos"],
+    },
+  },
+  {
+    word: "estipular", definition: "to stipulate", category: "Law",
+    example: "El contrato debe estipular el plazo de entrega.",
+    synonyms: ["establecer", "fijar"],
+    usage: {
+      note: "To lay down as a condition in a contract, law or agreement; 'lo estipulado' = what was agreed.",
+      examples: ["La ley estipula una multa de 300 euros."],
+      collocations: ["según lo estipulado", "estipular un plazo"],
+    },
+  },
+  {
+    word: "evidenciar", definition: "to show, to make evident", category: "Academic",
+    example: "Los datos vuelven a evidenciar la brecha salarial.",
+    synonyms: ["demostrar", "poner de manifiesto"],
+    usage: {
+      note: "Formal 'to reveal/show clearly' (data, a crisis, a flaw). poner de manifiesto is an equally common formal alternative.",
+      examples: ["La crisis evidenció las carencias del sistema."],
+      collocations: ["evidenciar un problema"],
+    },
+  },
+  {
+    word: "imperar", definition: "to prevail, to reign", category: "Society",
+    example: "En la sala parecía imperar el desconcierto.",
+    synonyms: ["predominar", "reinar"],
+    usage: {
+      note: "Of a mood, rule or idea: to prevail/dominate ('impera la ley del silencio'). Adj.: imperante.",
+      examples: ["Imperó el sentido común."],
+      collocations: ["imperar el caos", "la opinión imperante"],
+    },
+  },
+  {
+    word: "infringir", definition: "to infringe, to break (a rule)", category: "Law",
+    example: "No pretendía infringir ninguna norma.",
+    synonyms: ["violar", "quebrantar"],
+    usage: {
+      grammar: "g→j: infrinjo",
+      note: "To break a law/rule/regulation; formal. Don't confuse with infligir (to inflict). Noun: infracción.",
+      examples: ["Infringió el reglamento de tráfico."],
+      collocations: ["infringir la ley", "infringir una norma"],
+    },
+  },
+  {
+    word: "instar", definition: "to urge, to press", category: "Politics",
+    example: "La ONU volvió a instar a ambas partes a negociar.",
+    synonyms: ["exhortar", "apremiar"],
+    usage: {
+      grammar: "+ a + inf. / que + subj.",
+      note: "Diplomatic/news register: 'instar a alguien a + inf.' = to urge someone to. Stronger than pedir, softer than exigir.",
+      examples: ["Instaron al Gobierno a que actuara."],
+      collocations: ["instar a negociar"],
+    },
+  },
+  {
+    word: "mermar", definition: "to diminish, to erode", category: "Finance",
+    example: "La inflación va a mermar el poder adquisitivo.",
+    synonyms: ["reducir", "menguar"],
+    usage: {
+      note: "To shrink or erode (purchasing power, health, credibility). menguar is literary; mermar common in news. Noun: merma.",
+      examples: ["La lesión mermó su rendimiento."],
+      collocations: ["mermar el poder adquisitivo", "mermar la confianza"],
+    },
+  },
+  {
+    word: "obviar", definition: "to omit, to leave aside; to avoid", category: "Academic",
+    example: "No podemos obviar los riesgos del plan.",
+    synonyms: ["omitir", "pasar por alto"],
+    usage: {
+      note: "Treacherous: means to skip/leave out (because it's obvious or inconvenient), NOT 'to make obvious'. Also 'to get around' an obstacle.",
+      examples: ["Obvió los detalles técnicos en su charla."],
+      collocations: ["obviar un detalle", "obviar los problemas"],
+    },
+  },
+  {
+    word: "otorgar", definition: "to grant, to award", category: "Law",
+    example: "El comité decidió otorgar el premio a una joven poeta.",
+    synonyms: ["conceder", "conferir"],
+    usage: {
+      note: "To grant (a prize, permission, power, a licence) formally. conceder is near-identical; conferir for honours/powers.",
+      examples: ["Le otorgaron la nacionalidad."],
+      collocations: ["otorgar un premio", "otorgar un permiso"],
+    },
+  },
+  {
+    word: "padecer", definition: "to suffer from", category: "Health",
+    example: "Muchas personas suelen padecer insomnio en invierno.",
+    synonyms: ["sufrir", "aquejar"],
+    usage: {
+      grammar: "irregular: padezco",
+      note: "To suffer from (an illness, condition, consequences); more formal/clinical than sufrir. Noun: padecimiento.",
+      examples: ["Padece una enfermedad crónica."],
+      collocations: ["padecer una enfermedad", "padecer las consecuencias"],
+    },
+  },
+  {
+    word: "percatarse", definition: "to notice, to realize", category: "Academic",
+    example: "Nadie llegó a percatarse del error.",
+    synonyms: ["darse cuenta", "advertir"],
+    usage: {
+      grammar: "reflexive, + de",
+      note: "Formal/literary 'darse cuenta de': to become aware of. 'sin percatarse' = without noticing.",
+      examples: ["Se percató de que lo seguían."],
+      collocations: ["percatarse de algo", "sin percatarse"],
+    },
+  },
+  {
+    word: "plasmar", definition: "to capture, to express, to set down", category: "Arts",
+    example: "El pintor logró plasmar la luz del Mediterráneo.",
+    synonyms: ["reflejar", "materializar"],
+    usage: {
+      note: "To give concrete form to (an idea on paper, a feeling in art); 'plasmar por escrito' = put in writing; 'plasmarse en' = to materialize as.",
+      examples: ["El acuerdo se plasmó en un documento."],
+      collocations: ["plasmar por escrito", "plasmar una idea"],
+    },
+  },
+  {
+    word: "postergar", definition: "to defer, to postpone; to sideline", category: "Business",
+    example: "No conviene postergar más la reforma.",
+    synonyms: ["aplazar", "relegar"],
+    usage: {
+      note: "To put off (often indefinitely) or to push someone down the line. Common in LatAm for aplazar; carries a sense of neglect.",
+      examples: ["Postergaron la decisión hasta después de las elecciones."],
+      collocations: ["postergar una decisión"],
+    },
+  },
+  {
+    word: "precisar", definition: "to specify; to need", category: "Academic",
+    example: "¿Podría precisar a qué se refiere?",
+    synonyms: ["especificar", "necesitar"],
+    usage: {
+      note: "Two senses: to specify/pin down ('cabe precisar que...') and, formally, to need ('se precisa camarero' in ads).",
+      examples: ["Se precisa experiencia previa."],
+      collocations: ["cabe precisar", "se precisa"],
+    },
+  },
+  {
+    word: "prescindir", definition: "to do without, to dispense with", category: "Business",
+    example: "Hoy es difícil prescindir del móvil.",
+    synonyms: ["renunciar", "privarse"],
+    usage: {
+      grammar: "+ de",
+      note: "'prescindir de' = to do without / dispense with; euphemism for firing ('prescindir de sus servicios'). Adj.: imprescindible.",
+      examples: ["La empresa prescindió de veinte empleados."],
+      collocations: ["prescindir de algo", "prescindir de los servicios de"],
+    },
+  },
+  {
+    word: "recabar", definition: "to gather, to collect (information, support)", category: "Academic",
+    example: "El equipo sigue intentando recabar datos fiables.",
+    synonyms: ["reunir", "recopilar"],
+    usage: {
+      note: "To gather/obtain through effort (information, signatures, support, opinions). Not 'recavar' — common misspelling.",
+      examples: ["Recabaron más de mil firmas."],
+      collocations: ["recabar información", "recabar apoyos"],
+    },
+  },
+  {
+    word: "recalcar", definition: "to stress, to emphasize", category: "Academic",
+    example: "Quiero recalcar la importancia de la prevención.",
+    synonyms: ["subrayar", "enfatizar"],
+    usage: {
+      note: "To stress verbally and insistently, often repeating; subrayar is more neutral/written.",
+      examples: ["Recalcó que no habría excepciones."],
+      collocations: ["recalcar la importancia", "recalcar que"],
+    },
+  },
+  {
+    word: "remitir", definition: "to send, to refer; to subside", category: "Business",
+    example: "Le pedimos remitir la documentación por correo.",
+    synonyms: ["enviar", "derivar"],
+    usage: {
+      note: "Formal 'to send' (documents) or 'refer to' ('me remito a los hechos'); intransitive: to subside (a fever, a storm). Noun: remitente (sender).",
+      examples: ["La fiebre remitió por la noche."],
+      collocations: ["remitir un documento", "me remito a"],
+    },
+  },
+  {
+    word: "sopesar", definition: "to weigh up", category: "Business",
+    example: "Hay que sopesar los pros y los contras.",
+    synonyms: ["ponderar", "evaluar"],
+    usage: {
+      note: "To weigh up options carefully before deciding; ponderar is more formal.",
+      examples: ["Sopesó la oferta durante días."],
+      collocations: ["sopesar los pros y los contras", "sopesar las opciones"],
+    },
+  },
+  {
+    word: "solventar", definition: "to resolve, to settle (a problem, debt)", category: "Finance",
+    example: "Lograron solventar el problema en pocas horas.",
+    synonyms: ["resolver", "saldar"],
+    usage: {
+      note: "To sort out (a difficulty, an issue) or settle (a debt). Adj. solvente = solvent/reliable.",
+      examples: ["Solventaron la deuda antes de fin de año."],
+      collocations: ["solventar un problema", "solventar una deuda"],
+    },
+  },
+  {
+    word: "sortear", definition: "to get around, to dodge; to draw lots", category: "Daily Life",
+    example: "Tuvimos que sortear varios obstáculos burocráticos.",
+    synonyms: ["esquivar", "rifar"],
+    usage: {
+      note: "To skilfully avoid (obstacles, traffic, a question) or to raffle/draw lots. Noun: sorteo (draw, raffle).",
+      examples: ["Sortearon un viaje entre los clientes."],
+      collocations: ["sortear un obstáculo", "sortear un premio"],
+    },
+  },
+  {
+    word: "tergiversar", definition: "to distort, to twist (words, facts)", category: "Politics",
+    example: "Los medios suelen tergiversar sus declaraciones.",
+    synonyms: ["distorsionar", "manipular"],
+    usage: {
+      note: "To misrepresent someone's words or facts, usually deliberately. Classic in political rebuttals: 'han tergiversado mis palabras'.",
+      examples: ["Tergiversaron mis palabras."],
+      collocations: ["tergiversar los hechos", "tergiversar las palabras"],
+    },
+  },
+  {
+    word: "truncar", definition: "to cut short, to dash (hopes)", category: "Emotions",
+    example: "La lesión llegó a truncar su carrera deportiva.",
+    synonyms: ["frustrar", "interrumpir"],
+    usage: {
+      note: "To cut short abruptly (a career, life, hopes, plans). Adj. truncado.",
+      examples: ["Sus sueños se truncaron de golpe."],
+      collocations: ["truncar una carrera", "truncar las esperanzas"],
+    },
+  },
+  {
+    word: "vincular", definition: "to link, to connect", category: "Academic",
+    example: "Varios estudios suelen vincular el estrés con el insomnio.",
+    synonyms: ["relacionar", "asociar"],
+    usage: {
+      note: "To link two things or people ('vincular A con/a B'); 'vinculante' = binding (legal). Noun: vínculo.",
+      examples: ["Lo vinculan con la trama de corrupción."],
+      collocations: ["estar vinculado a", "acuerdo vinculante"],
+    },
+  },
+  {
+    word: "acaparar", definition: "to hoard, to monopolize", category: "Society",
+    example: "Siempre intenta acaparar toda la atención.",
+    synonyms: ["acumular", "monopolizar"],
+    usage: {
+      note: "To grab more than one's share (goods, attention, headlines). 'acaparar las miradas' = to be the centre of attention.",
+      examples: ["La gente acaparó papel higiénico."],
+      collocations: ["acaparar la atención", "acaparar titulares"],
+    },
+  },
+  {
+    word: "agravar", definition: "to aggravate, to worsen", category: "Health",
+    example: "El frío puede agravar los síntomas.",
+    synonyms: ["empeorar", "recrudecer"],
+    usage: {
+      note: "To make worse (a situation, illness, crime). Legal: 'circunstancia agravante' = aggravating factor. Opposite: atenuar.",
+      examples: ["La crisis se agravó en otoño."],
+      collocations: ["agravar la situación", "agravarse"],
+    },
+  },
+  {
+    word: "amparar", definition: "to protect, to shelter, to cover (legally)", category: "Law",
+    example: "La ley debe amparar a los más vulnerables.",
+    synonyms: ["proteger", "resguardar"],
+    usage: {
+      note: "To protect/shield; 'ampararse en' = to invoke (a law, a right) as cover. Noun: amparo ('al amparo de' = under the protection of).",
+      examples: ["Se amparó en su derecho a no declarar."],
+      collocations: ["ampararse en", "al amparo de"],
+    },
+  },
+  {
+    word: "ceder", definition: "to give in, to yield; to hand over", category: "Politics",
+    example: "El Gobierno no piensa ceder ante la presión.",
+    synonyms: ["transigir", "traspasar"],
+    usage: {
+      note: "To give way/give in, to hand over (rights, a seat: 'ceder el asiento'), or to give way physically (a floor, a bridge).",
+      examples: ["Cedió el paso al peatón."],
+      collocations: ["ceder el paso", "ceder ante la presión"],
+    },
+  },
+  {
+    word: "emprender", definition: "to undertake, to embark on; to start a business", category: "Business",
+    example: "Decidió emprender un viaje por Sudamérica.",
+    synonyms: ["iniciar", "acometer"],
+    usage: {
+      note: "To embark on (a journey, reform, project) and — absolutely — to start one's own business. emprendedor = entrepreneur.",
+      examples: ["Emprendió su propio negocio a los 25."],
+      collocations: ["emprender un viaje", "emprender acciones legales"],
+    },
+  },
+  {
+    word: "encauzar", definition: "to channel, to steer", category: "Society",
+    example: "Le ayudaron a encauzar su energía hacia el deporte.",
+    synonyms: ["canalizar", "orientar"],
+    usage: {
+      note: "To channel or steer (a debate, a life, a river) in the right direction. Literal root: cauce (riverbed).",
+      examples: ["Por fin encauzaron las negociaciones."],
+      collocations: ["encauzar un conflicto", "encauzar su vida"],
+    },
+  },
+  {
+    word: "enmendar", definition: "to amend, to correct, to make amends", category: "Politics",
+    example: "Aún está a tiempo de enmendar su error.",
+    synonyms: ["corregir", "rectificar"],
+    usage: {
+      grammar: "e→ie: enmiendo",
+      note: "To correct/amend (a law, mistake, behaviour). Noun: enmienda (parliamentary amendment). 'enmendarle la plana a alguien' = to correct someone.",
+      examples: ["El Senado enmendó el proyecto de ley."],
+      collocations: ["enmendar un error", "presentar una enmienda"],
+    },
+  },
+  {
+    word: "entrever", definition: "to glimpse; to hint at", category: "Arts",
+    example: "Sus palabras dejaban entrever cierta tristeza.",
+    synonyms: ["vislumbrar", "intuir"],
+    usage: {
+      grammar: "irregular like ver",
+      note: "'dejar entrever' = to let slip / hint at is the dominant use; literally to half-see.",
+      examples: ["Entreví su silueta tras la cortina."],
+      collocations: ["dejar entrever"],
+    },
+  },
+  {
+    word: "trascender", definition: "to transcend; to leak out, to become known", category: "Society",
+    example: "La noticia acabó por trascender a la prensa.",
+    synonyms: ["difundirse", "superar"],
+    usage: {
+      grammar: "e→ie",
+      note: "To go beyond ('trascender fronteras') or for private info to become public. Adj. trascendental = momentous.",
+      examples: ["Su obra trasciende su época."],
+      collocations: ["trascender fronteras", "trascender a los medios"],
+    },
+  },
+  {
+    word: "avalar", definition: "to endorse, to back; to guarantee", category: "Finance",
+    example: "Sus resultados vienen a avalar la teoría.",
+    synonyms: ["respaldar", "garantizar"],
+    usage: {
+      note: "To back up (evidence avalar una tesis) or guarantee a loan as guarantor. Noun: aval (guarantee).",
+      examples: ["Sus padres le avalaron la hipoteca."],
+      collocations: ["avalar un préstamo", "avalado por"],
+    },
+  },
+  {
+    word: "desglosar", definition: "to break down, to itemize", category: "Finance",
+    example: "Necesito desglosar los gastos por departamento.",
+    synonyms: ["detallar", "pormenorizar"],
+    usage: {
+      note: "To break down into parts (a budget, a bill, a topic). Noun: desglose ('desglose del IVA').",
+      examples: ["La factura desglosa el IVA."],
+      collocations: ["desglosar los gastos", "desglose del presupuesto"],
+    },
+  },
+  {
+    word: "apaciguar", definition: "to appease, to calm down", category: "Emotions",
+    example: "Intentó apaciguar los ánimos con una broma.",
+    synonyms: ["calmar", "sosegar"],
+    usage: {
+      grammar: "ü: apacigüe",
+      note: "To calm (tempers, a crowd, pain). 'apaciguar los ánimos' is the stock phrase. Subjunctive takes diaeresis: apacigüe.",
+      examples: ["La tormenta se apaciguó al amanecer."],
+      collocations: ["apaciguar los ánimos"],
+    },
+  },
+  {
+    word: "demorar", definition: "to delay; to take (time)", category: "Business",
+    example: "No quiero demorar más la respuesta.",
+    synonyms: ["retrasar", "tardar"],
+    usage: {
+      note: "In Spain mainly 'to delay' (noun demora: 'sin demora' = without delay); in LatAm also = tardar ('demora una hora').",
+      examples: ["El vuelo se demoró dos horas."],
+      collocations: ["sin demora", "demorarse"],
+    },
+  },
+  {
+    word: "altibajos", definition: "ups and downs", category: "Emotions",
+    example: "Toda relación tiene sus altibajos.",
+    synonyms: ["vaivenes", "fluctuaciones"],
+    usage: {
+      grammar: "m. pl.",
+      note: "Always plural: the ups and downs (of moods, markets, a career).",
+      collocations: ["tener altibajos", "altibajos emocionales"],
+    },
+  },
+  {
+    word: "baza", definition: "trump card, asset", category: "Business",
+    example: "Su experiencia es su mejor baza en la entrevista.",
+    synonyms: ["ventaja", "as en la manga"],
+    usage: {
+      grammar: "f.",
+      note: "An advantage you can play; 'jugar sus bazas' = to play one's cards; 'meter baza' = to butt into a conversation.",
+      collocations: ["su mejor baza", "jugar sus bazas", "meter baza"],
+    },
+  },
+  {
+    word: "carencia", definition: "lack, deficiency", category: "Health",
+    example: "Sufría una carencia de vitamina D.",
+    synonyms: ["falta", "escasez"],
+    usage: {
+      grammar: "f.",
+      note: "A lack/shortcoming (nutritional, emotional, structural); 'carencias' plural = gaps/weaknesses. Verb: carecer de.",
+      collocations: ["carencia de recursos", "carencias afectivas"],
+    },
+  },
+  {
+    word: "contratiempo", definition: "setback, mishap", category: "Daily Life",
+    example: "Si no hay ningún contratiempo, llegaremos a las diez.",
+    synonyms: ["imprevisto", "percance"],
+    usage: {
+      grammar: "m.",
+      note: "A minor setback that delays plans; percance can be an accident; imprevisto stresses unexpectedness.",
+      collocations: ["sufrir un contratiempo", "sin contratiempos"],
+    },
+  },
+  {
+    word: "desenlace", definition: "outcome, ending", category: "Arts",
+    example: "El desenlace de la novela me sorprendió.",
+    synonyms: ["final", "resolución"],
+    usage: {
+      grammar: "m.",
+      note: "The resolution of a story or situation ('desenlace fatal' = fatal outcome). Literary/journalistic.",
+      collocations: ["desenlace fatal", "desenlace inesperado"],
+    },
+  },
+  {
+    word: "desfase", definition: "gap, lag, mismatch", category: "Society",
+    example: "Hay un desfase entre los salarios y los precios.",
+    synonyms: ["desajuste", "brecha"],
+    usage: {
+      grammar: "m.",
+      note: "A mismatch or lag (time zones = desfase horario, between data, between generations). Adj. desfasado = outdated.",
+      collocations: ["desfase horario", "desfase entre"],
+    },
+  },
+  {
+    word: "entramado", definition: "network, web, framework", category: "Society",
+    example: "La policía desmanteló un entramado de empresas fantasma.",
+    synonyms: ["red", "estructura"],
+    usage: {
+      grammar: "m.",
+      note: "An interwoven structure — often a shady network ('entramado societario') or the fabric of something ('entramado social').",
+      collocations: ["entramado empresarial", "entramado social"],
+    },
+  },
+  {
+    word: "escollo", definition: "stumbling block, pitfall", category: "Business",
+    example: "La financiación sigue siendo el principal escollo.",
+    synonyms: ["obstáculo", "dificultad"],
+    usage: {
+      grammar: "m.",
+      note: "The key difficulty in reaching an agreement or goal (literally a reef). News-staple in negotiations.",
+      collocations: ["salvar un escollo", "el principal escollo"],
+    },
+  },
+  {
+    word: "hito", definition: "milestone, landmark", category: "Science",
+    example: "La vacuna supuso un hito en la medicina.",
+    synonyms: ["acontecimiento", "logro"],
+    usage: {
+      grammar: "m.",
+      note: "A milestone (historic, in a project). 'mirar de hito en hito' = to stare at.",
+      collocations: ["un hito histórico", "marcar un hito"],
+    },
+  },
+  {
+    word: "lastre", definition: "burden, dead weight", category: "Society",
+    example: "La deuda se ha convertido en un lastre para el país.",
+    synonyms: ["carga", "rémora"],
+    usage: {
+      grammar: "m.",
+      note: "Something holding back progress (literal: ballast). Verb: lastrar ('la crisis lastra el crecimiento').",
+      collocations: ["ser un lastre", "soltar lastre"],
+    },
+  },
+  {
+    word: "pauta", definition: "guideline, pattern", category: "Academic",
+    example: "El médico nos dio una pauta clara de tratamiento.",
+    synonyms: ["norma", "patrón"],
+    usage: {
+      grammar: "f.",
+      note: "A guideline to follow or a recurring pattern ('pautas de conducta'). 'marcar la pauta' = to set the standard/tone.",
+      collocations: ["marcar la pauta", "seguir unas pautas"],
+    },
+  },
+  {
+    word: "pormenor", definition: "detail, particular", category: "Academic",
+    example: "Nos explicó el plan con todo pormenor.",
+    synonyms: ["detalle", "particularidad"],
+    usage: {
+      grammar: "m.",
+      note: "Usually plural: 'los pormenores' = the finer details/ins and outs. Formal.",
+      collocations: ["los pormenores del caso", "con todo pormenor"],
+    },
+  },
+  {
+    word: "primicia", definition: "scoop, exclusive", category: "Culture",
+    example: "El periódico publicó la primicia antes que nadie.",
+    synonyms: ["exclusiva", "novedad"],
+    usage: {
+      grammar: "f.",
+      note: "A news scoop or first look ('en primicia' = as an exclusive / first time).",
+      collocations: ["en primicia", "dar la primicia"],
+    },
+  },
+  {
+    word: "rédito", definition: "return, yield; benefit", category: "Finance",
+    example: "La inversión apenas dio rédito.",
+    synonyms: ["rendimiento", "beneficio"],
+    usage: {
+      grammar: "m.",
+      note: "Financial return/interest, and figuratively political gain ('sacar rédito político').",
+      collocations: ["sacar rédito", "rédito político"],
+    },
+  },
+  {
+    word: "trasfondo", definition: "background, underlying context", category: "Society",
+    example: "Detrás de la protesta hay un trasfondo económico.",
+    synonyms: ["fondo", "contexto"],
+    usage: {
+      grammar: "m.",
+      note: "What lies beneath the surface of a conflict or story ('trasfondo político'); also a character's backstory.",
+      collocations: ["trasfondo político", "trasfondo social"],
+    },
+  },
+  {
+    word: "viabilidad", definition: "viability, feasibility", category: "Business",
+    example: "Encargaron un estudio de viabilidad.",
+    synonyms: ["factibilidad"],
+    usage: {
+      grammar: "f.",
+      note: "Feasibility of a plan or business. Adj. viable. 'plan de viabilidad' = rescue/feasibility plan.",
+      collocations: ["estudio de viabilidad", "viabilidad económica"],
+    },
+  },
+  {
+    word: "demanda", definition: "lawsuit; demand", category: "Law",
+    example: "Presentó una demanda contra la constructora.",
+    synonyms: ["querella", "reclamación"],
+    usage: {
+      grammar: "f.",
+      note: "Legal: a (civil) lawsuit — 'demandar a alguien' = to sue. Economic: demand (oferta y demanda). querella = criminal complaint.",
+      collocations: ["presentar una demanda", "oferta y demanda"],
+    },
+  },
+  {
+    word: "fallo", definition: "ruling, verdict; fault, failure", category: "Law",
+    example: "El fallo del tribunal fue unánime.",
+    synonyms: ["sentencia", "error"],
+    usage: {
+      grammar: "m.",
+      note: "A court ruling (fallar = to rule) and a mistake/malfunction ('fallo técnico', 'fallo humano').",
+      collocations: ["fallo judicial", "fallo técnico"],
+    },
+  },
+  {
+    word: "indemnización", definition: "compensation, severance pay", category: "Law",
+    example: "Recibió una indemnización por despido.",
+    synonyms: ["compensación", "resarcimiento"],
+    usage: {
+      grammar: "f.",
+      note: "Compensation for damage or dismissal. Verb: indemnizar.",
+      collocations: ["indemnización por despido", "reclamar una indemnización"],
+    },
+  },
+  {
+    word: "litigio", definition: "litigation, legal dispute", category: "Law",
+    example: "Las dos empresas están en litigio desde 2020.",
+    synonyms: ["pleito", "contencioso"],
+    usage: {
+      grammar: "m.",
+      note: "A legal dispute; 'en litigio' = in dispute (also territories). pleito is more colloquial.",
+      collocations: ["en litigio", "resolver un litigio"],
+    },
+  },
+  {
+    word: "cláusula", definition: "clause", category: "Law",
+    example: "La cláusula de rescisión es muy alta.",
+    synonyms: ["estipulación", "condición"],
+    usage: {
+      grammar: "f.",
+      note: "A contract clause; 'cláusula abusiva' = unfair term (huge in Spanish mortgage cases), 'cláusula suelo' = mortgage floor clause.",
+      collocations: ["cláusula abusiva", "cláusula de rescisión"],
+    },
+  },
+  {
+    word: "comicios", definition: "elections", category: "Politics",
+    example: "Los comicios se celebrarán en mayo.",
+    synonyms: ["elecciones"],
+    usage: {
+      grammar: "m. pl.",
+      note: "Formal/journalistic synonym of elecciones, always plural.",
+      collocations: ["celebrar comicios", "comicios generales"],
+    },
+  },
+  {
+    word: "escaño", definition: "seat (in parliament)", category: "Politics",
+    example: "El partido perdió un escaño en Madrid.",
+    synonyms: ["acta", "asiento"],
+    usage: {
+      grammar: "m.",
+      note: "A parliamentary seat; 'obtener escaño' = to be elected.",
+      collocations: ["obtener un escaño", "reparto de escaños"],
+    },
+  },
+  {
+    word: "soborno", definition: "bribe, bribery", category: "Law",
+    example: "Fue acusado de aceptar un soborno.",
+    synonyms: ["cohecho", "mordida"],
+    usage: {
+      grammar: "m.",
+      note: "A bribe; verb sobornar. Legal term: cohecho; Mexican slang: mordida.",
+      collocations: ["aceptar un soborno", "intento de soborno"],
+    },
+  },
+  {
+    word: "malversación", definition: "embezzlement, misappropriation", category: "Law",
+    example: "Lo juzgan por malversación de fondos públicos.",
+    synonyms: ["desfalco", "peculado"],
+    usage: {
+      grammar: "f.",
+      note: "Misuse of (public) funds by those managing them — a recurring term in corruption news.",
+      collocations: ["malversación de fondos públicos"],
+    },
+  },
+  {
+    word: "arancel", definition: "tariff, duty", category: "Finance",
+    example: "El Gobierno impuso un arancel a las importaciones.",
+    synonyms: ["impuesto", "tasa"],
+    usage: {
+      grammar: "m.",
+      note: "A customs tariff; also an official fee scale (aranceles notariales). Adj. arancelario ('barreras arancelarias').",
+      collocations: ["imponer aranceles", "guerra arancelaria"],
+    },
+  },
+  {
+    word: "recesión", definition: "recession", category: "Finance",
+    example: "Los expertos temen una recesión el próximo año.",
+    synonyms: ["crisis", "contracción"],
+    usage: {
+      grammar: "f.",
+      note: "Economic contraction (technically two quarters of negative growth); 'entrar en recesión'.",
+      collocations: ["entrar en recesión", "recesión técnica"],
+    },
+  },
+  {
+    word: "contraproducente", definition: "counterproductive", category: "Business",
+    example: "Castigarle sería contraproducente.",
+    synonyms: ["perjudicial", "dañino"],
+    usage: {
+      note: "Having the opposite of the intended effect; 'resultar contraproducente' is the typical frame.",
+      collocations: ["resultar contraproducente"],
+    },
+  },
+  {
+    word: "desmesurado", definition: "excessive, disproportionate", category: "Society",
+    example: "Fue una reacción desmesurada.",
+    synonyms: ["excesivo", "desproporcionado"],
+    usage: {
+      note: "Out of all proportion (ambition, reaction, price). From mesura (moderation).",
+      collocations: ["ambición desmesurada", "de forma desmesurada"],
+    },
+  },
+  {
+    word: "fidedigno", definition: "reliable, trustworthy (source)", category: "Academic",
+    example: "Necesitamos datos fidedignos para el informe.",
+    synonyms: ["fiable", "creíble"],
+    usage: {
+      note: "Formal 'fiable', used almost only of information and sources ('fuentes fidedignas').",
+      collocations: ["fuentes fidedignas", "datos fidedignos"],
+    },
+  },
+  {
+    word: "idóneo", definition: "ideal, most suitable", category: "Business",
+    example: "Es el candidato idóneo para el puesto.",
+    synonyms: ["adecuado", "apropiado"],
+    usage: {
+      note: "The right/ideal fit for a purpose ('el momento idóneo'); a step up from adecuado. Noun: idoneidad.",
+      collocations: ["el candidato idóneo", "el momento idóneo"],
+    },
+  },
+  {
+    word: "incipiente", definition: "incipient, emerging", category: "Science",
+    example: "Detectaron una incipiente recuperación económica.",
+    synonyms: ["naciente", "inicial"],
+    usage: {
+      note: "In its very early stage (a recovery, an illness, a beard). Often placed before the noun.",
+      collocations: ["una incipiente recuperación", "en fase incipiente"],
+    },
+  },
+  {
+    word: "lícito", definition: "lawful, legitimate", category: "Law",
+    example: "Es lícito protestar de forma pacífica.",
+    synonyms: ["legal", "legítimo"],
+    usage: {
+      note: "Allowed by law or morally acceptable ('¿es lícito preguntarse...?'). Opposite: ilícito.",
+      collocations: ["es lícito que", "actividad ilícita"],
+    },
+  },
+  {
+    word: "nocivo", definition: "harmful, noxious", category: "Health",
+    example: "El tabaco es nocivo para la salud.",
+    synonyms: ["perjudicial", "dañino"],
+    usage: {
+      note: "Harmful to health or the environment; 'nocivo para' is the frame. Formal; perjudicial is more general.",
+      collocations: ["nocivo para la salud", "sustancias nocivas"],
+    },
+  },
+  {
+    word: "obsoleto", definition: "obsolete, outdated", category: "Technology",
+    example: "Ese sistema operativo ya es obsoleto.",
+    synonyms: ["anticuado", "desfasado"],
+    usage: {
+      note: "No longer in use or superseded (technology, laws, ideas). 'quedarse obsoleto' = to become obsolete.",
+      collocations: ["quedarse obsoleto", "tecnología obsoleta"],
+    },
+  },
+  {
+    word: "palpable", definition: "palpable, tangible, evident", category: "Emotions",
+    example: "La tensión en la sala era palpable.",
+    synonyms: ["evidente", "tangible"],
+    usage: {
+      note: "So evident you can almost touch it (tension, results, improvement).",
+      collocations: ["tensión palpable", "resultados palpables"],
+    },
+  },
+  {
+    word: "precario", definition: "precarious, insecure", category: "Society",
+    example: "Tiene un empleo precario y mal pagado.",
+    synonyms: ["inestable", "inseguro"],
+    usage: {
+      note: "Insecure/poor in quality (jobs, health, balance). Noun precariedad ('precariedad laboral') — a key Spanish social issue.",
+      collocations: ["empleo precario", "precariedad laboral"],
+    },
+  },
+  {
+    word: "primordial", definition: "essential, of prime importance", category: "Academic",
+    example: "La seguridad es primordial en este trabajo.",
+    synonyms: ["fundamental", "esencial"],
+    usage: {
+      note: "Of the highest priority; 'es primordial que' + subjunctive.",
+      collocations: ["de importancia primordial", "es primordial que"],
+    },
+  },
+  {
+    word: "reacio", definition: "reluctant, unwilling", category: "Emotions",
+    example: "Se mostró reacio a dar explicaciones.",
+    synonyms: ["remiso", "renuente"],
+    usage: {
+      grammar: "+ a",
+      note: "'reacio a + noun/inf.' = reluctant to; 'mostrarse reacio' is the stock phrase. Similar to reticente.",
+      collocations: ["mostrarse reacio a", "reacio al cambio"],
+    },
+  },
+  {
+    word: "somero", definition: "brief, cursory, superficial", category: "Academic",
+    example: "Hizo un análisis somero del problema.",
+    synonyms: ["superficial", "breve"],
+    usage: {
+      note: "Brief and without depth ('un repaso somero'); adverb someramente.",
+      collocations: ["un análisis somero", "de forma somera"],
+    },
+  },
+  {
+    word: "vertiginoso", definition: "dizzying, breakneck", category: "Society",
+    example: "La ciudad ha crecido a un ritmo vertiginoso.",
+    synonyms: ["rapidísimo", "acelerado"],
+    usage: {
+      note: "Of speed or change: dizzyingly fast ('ritmo vertiginoso', 'caída vertiginosa').",
+      collocations: ["ritmo vertiginoso", "caída vertiginosa"],
+    },
+  },
+  {
+    word: "asequible", definition: "affordable; attainable", category: "Finance",
+    example: "Buscan una vivienda a un precio asequible.",
+    synonyms: ["económico", "accesible"],
+    usage: {
+      note: "Affordable (prices) or achievable/accessible ('un objetivo asequible'). Opposite: inasequible.",
+      collocations: ["precio asequible", "vivienda asequible"],
+    },
+  },
+  {
+    word: "desfasado", definition: "outdated, out of touch", category: "Technology",
+    example: "Sus ideas sobre la educación están desfasadas.",
+    synonyms: ["anticuado", "obsoleto"],
+    usage: {
+      note: "Out of step with the times (people, ideas, data); obsoleto = no longer usable. Noun: desfase.",
+      collocations: ["datos desfasados", "quedarse desfasado"],
+    },
+  },
+  {
+    word: "polifacético", definition: "versatile, multi-talented", category: "Arts",
+    example: "Es un artista polifacético: canta, pinta y escribe.",
+    synonyms: ["versátil", "multifacético"],
+    usage: {
+      note: "Of people with many talents or roles; versátil works for objects too.",
+      collocations: ["un artista polifacético"],
+    },
+  },
+  {
+    word: "implícito", definition: "implicit, implied", category: "Academic",
+    example: "En su respuesta había una crítica implícita.",
+    synonyms: ["tácito", "sobreentendido"],
+    usage: {
+      note: "Implied without being stated; 'llevar implícito' = to carry implicitly. Opposite: explícito.",
+      collocations: ["de forma implícita", "llevar implícito"],
+    },
+  },
+  {
+    word: "inherente", definition: "inherent", category: "Academic",
+    example: "El riesgo es inherente a cualquier inversión.",
+    synonyms: ["intrínseco", "propio"],
+    usage: {
+      grammar: "+ a",
+      note: "'inherente a' = intrinsic to; formal register.",
+      collocations: ["inherente a", "riesgo inherente"],
+    },
+  },
+  {
+    word: "inaudito", definition: "unprecedented, outrageous", category: "Society",
+    example: "Es inaudito que nadie haya dimitido.",
+    synonyms: ["insólito", "increíble"],
+    usage: {
+      note: "Unheard of — often expressing outrage ('¡es inaudito!'). 'es inaudito que' + subjunctive.",
+      collocations: ["es inaudito que", "algo inaudito"],
+    },
+  },
+  {
+    word: "no obstante", definition: "however, nevertheless", category: "Academic",
+    example: "El plan es bueno; no obstante, es caro.",
+    synonyms: ["sin embargo", "con todo"],
+    usage: {
+      note: "Formal 'sin embargo', typical of written reports and speeches. Also prepositional: 'no obstante lo anterior' = notwithstanding the above.",
+      collocations: ["no obstante,", "no obstante lo anterior"],
+    },
+  },
+  {
+    word: "a raíz de", definition: "as a result of, following", category: "Academic",
+    example: "A raíz de la crisis, cambió de profesión.",
+    synonyms: ["como consecuencia de", "tras"],
+    usage: {
+      note: "Introduces the triggering event: 'as a result of / in the wake of'. Very common in journalism.",
+      collocations: ["a raíz de ello"],
+    },
+  },
+  {
+    word: "en aras de", definition: "for the sake of, in the interest of", category: "Politics",
+    example: "Renunció a su puesto en aras de la unidad del partido.",
+    synonyms: ["en pro de", "en beneficio de"],
+    usage: {
+      note: "Formal 'for the sake of' a value or goal ('en aras de la transparencia / la paz').",
+      collocations: ["en aras de la transparencia", "en aras de la paz"],
+    },
+  },
+  {
+    word: "con creces", definition: "amply, more than enough", category: "Daily Life",
+    example: "Superó las expectativas con creces.",
+    synonyms: ["sobradamente", "de sobra"],
+    usage: {
+      note: "By a wide margin: 'cumplir / superar / compensar con creces'.",
+      collocations: ["superar con creces", "compensar con creces"],
+    },
+  },
+  {
+    word: "a todas luces", definition: "clearly, by any standard", category: "Academic",
+    example: "La medida es a todas luces insuficiente.",
+    synonyms: ["claramente", "evidentemente"],
+    usage: {
+      note: "Emphatic 'obviously / by any measure', usually before an adjective of judgement.",
+      collocations: ["a todas luces insuficiente"],
+    },
+  },
+  {
+    word: "de antemano", definition: "in advance, beforehand", category: "Daily Life",
+    example: "Gracias de antemano por tu ayuda.",
+    synonyms: ["por adelantado", "con antelación"],
+    usage: {
+      note: "Beforehand; 'gracias de antemano' = thanks in advance (emails). 'saber de antemano' = to know already.",
+      collocations: ["gracias de antemano", "saber de antemano"],
+    },
+  },
+  {
+    word: "en vilo", definition: "on tenterhooks, in suspense", category: "Emotions",
+    example: "La noticia tuvo al país en vilo toda la noche.",
+    synonyms: ["en suspenso", "con el alma en un hilo"],
+    usage: {
+      note: "'tener / mantener en vilo' = to keep in suspense; 'estar en vilo' = to be on edge.",
+      collocations: ["tener en vilo", "mantener en vilo"],
+    },
+  },
+  {
+    word: "a grandes rasgos", definition: "broadly speaking, in outline", category: "Academic",
+    example: "A grandes rasgos, el proyecto va bien.",
+    synonyms: ["en líneas generales", "grosso modo"],
+    usage: {
+      note: "In broad strokes, skipping detail — great for summarizing in meetings.",
+      collocations: ["explicar a grandes rasgos"],
+    },
+  },
 ];
